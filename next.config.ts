@@ -130,6 +130,8 @@ const nextConfig: NextConfig = {
       "full-and-final-calculator",
     ];
     return [
+      // The tour file itself duplicates /tour (audit SEO-06).
+      { source: "/tour/index.html", destination: "/tour", permanent: true },
       // Single canonical host: apex -> www (the canonical tags use www).
       {
         source: "/:path*",

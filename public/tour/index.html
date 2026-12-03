@@ -110,7 +110,7 @@ h3{font-size:34px;font-weight:700;letter-spacing:-.015em}
 .frame .bar i{width:13px;height:13px;border-radius:50%;background:#d9d7e8}
 .frame .bar i:nth-child(1){background:#ff6058}.frame .bar i:nth-child(2){background:#ffbd2e}.frame .bar i:nth-child(3){background:#28c840}
 .frame .bar span{margin-left:18px;flex:1;max-width:420px;height:24px;border-radius:8px;background:#fff;font:500 13px var(--font);color:#8b8aa6;display:flex;align-items:center;padding-left:12px}
-.frame img{display:block;width:100%}
+.frame img{display:block;width:100%;height:auto}
 .tilt{transform:perspective(2200px) rotateY(-14deg) rotateX(6deg);transition:transform 1.4s var(--ease)}
 .slide.active .tilt{animation:float 9s ease-in-out infinite 1.6s}
 @keyframes float{0%,100%{transform:perspective(2200px) rotateY(-14deg) rotateX(6deg) translateY(0)}50%{transform:perspective(2200px) rotateY(-11deg) rotateX(4deg) translateY(-16px)}}
@@ -278,7 +278,7 @@ h3{font-size:34px;font-weight:700;letter-spacing:-.015em}
 .phones{position:relative;height:880px;width:900px}
 .phone{position:absolute;top:50%;left:50%;width:330px;height:714px;margin:-357px 0 0 -165px;border-radius:52px;padding:12px;background:#0e0d2e;box-shadow:0 70px 120px -40px rgba(0,0,0,.7),inset 0 0 0 2px rgba(255,255,255,.12);transition:transform 1.4s var(--spring),opacity 1s}
 .phone .scr{width:100%;height:100%;border-radius:42px;overflow:hidden;background:#fff}
-.phone .scr img{width:100%;display:block}
+.phone .scr img{width:100%;height:auto;display:block}
 .phone::before{content:"";position:absolute;top:24px;left:50%;width:96px;height:28px;margin-left:-48px;border-radius:20px;background:#0e0d2e;z-index:2}
 .phone{transform:translateY(200px) scale(.7);opacity:0}
 .active .phone{opacity:1}
@@ -462,7 +462,7 @@ a.cta{text-decoration:none}
         </div>
       </div>
       <div style="position:relative">
-        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/dashboard</span></div><img src="img/dashboard.jpg" alt="NeevHR dashboard"><div class="shine"></div></div>
+        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/dashboard</span></div><img src="img/dashboard.webp" alt="NeevHR dashboard" width="1800" height="1125" decoding="async" fetchpriority="high"><div class="shine"></div></div>
         <div class="callout a" style="--d:1.2;left:-50px;top:200px"><span class="pulse"></span>Needs you today</div>
         <div class="callout a" style="--d:1.4;right:-30px;bottom:120px"><span class="pulse"></span>Workforce pulse <b>vs target</b></div>
       </div>
@@ -473,8 +473,8 @@ a.cta{text-decoration:none}
   <section class="slide light" data-tr="slide" data-name="Core HR">
     <div class="split" style="grid-template-columns:1fr 600px">
       <div style="position:relative;height:760px">
-        <div class="frame a l" style="--d:.25;position:absolute;left:0;top:0;width:900px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/employees</span></div><img src="img/employees.jpg" alt="Employee directory"></div>
-        <div class="frame a r" style="--d:.55;position:absolute;left:300px;top:300px;width:760px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/org-chart</span></div><img src="img/org-chart.jpg" alt="Org chart"><div class="shine"></div></div>
+        <div class="frame a l" style="--d:.25;position:absolute;left:0;top:0;width:900px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/employees</span></div><img src="img/employees.webp" alt="Employee directory" width="1800" height="1125" decoding="async" loading="lazy"></div>
+        <div class="frame a r" style="--d:.55;position:absolute;left:300px;top:300px;width:760px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/org-chart</span></div><img src="img/org-chart.webp" alt="Org chart" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
       </div>
       <div>
         <div class="eyebrow a">Core HR</div>
@@ -504,7 +504,7 @@ a.cta{text-decoration:none}
         </div>
       </div>
       <div style="position:relative">
-        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/attendance</span></div><img src="img/attendance.jpg" alt="Attendance"><div class="shine"></div></div>
+        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/attendance</span></div><img src="img/attendance.webp" alt="Attendance" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
         <div class="callout a" style="--d:1.3;left:-40px;bottom:90px"><span class="pulse"></span>Biometric · Geofence · QR · Web</div>
       </div>
     </div>
@@ -531,8 +531,8 @@ a.cta{text-decoration:none}
   <section class="slide light" data-tr="slide" data-name="Payroll on screen">
     <div class="split" style="grid-template-columns:1fr 560px">
       <div style="position:relative;height:780px">
-        <div class="frame a l" style="--d:.25;position:absolute;left:0;top:30px;width:920px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/payroll</span></div><img src="img/payroll.jpg" alt="Payroll"><div class="shine"></div></div>
-        <div class="frame a r" style="--d:.6;position:absolute;left:380px;top:360px;width:700px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/tax</span></div><img src="img/tax.jpg" alt="Income tax"></div>
+        <div class="frame a l" style="--d:.25;position:absolute;left:0;top:30px;width:920px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/payroll</span></div><img src="img/payroll.webp" alt="Payroll" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
+        <div class="frame a r" style="--d:.6;position:absolute;left:380px;top:360px;width:700px"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/tax</span></div><img src="img/tax.webp" alt="Income tax" width="1800" height="1125" decoding="async" loading="lazy"></div>
         <div class="callout a" style="--d:1.3;left:40px;top:330px"><span class="pulse"></span>Draft → Computed → Verified → Published</div>
       </div>
       <div>
@@ -584,7 +584,7 @@ a.cta{text-decoration:none}
           <div class="a" style="--d:.8"><span><b>Succession</b> and compensation planning.</span></div>
         </div>
       </div>
-      <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/performance</span></div><img src="img/performance.jpg" alt="Performance"><div class="shine"></div></div>
+      <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/performance</span></div><img src="img/performance.webp" alt="Performance" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
     </div>
   </section>
 
@@ -602,7 +602,7 @@ a.cta{text-decoration:none}
         </div>
       </div>
       <div style="position:relative">
-        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/expenses</span></div><img src="img/expenses.jpg" alt="Expenses"><div class="shine"></div></div>
+        <div class="frame tilt a r" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/expenses</span></div><img src="img/expenses.webp" alt="Expenses" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
         <div class="callout a" style="--d:1.3;right:-20px;top:160px"><span class="pulse"></span>AI reads the receipt</div>
       </div>
     </div>
@@ -663,11 +663,11 @@ a.cta{text-decoration:none}
         <p class="a" style="--d:.9;margin-top:40px;font-size:19px;color:rgba(255,255,255,.5)">Built and running on Android builds. App store listing is in progress.</p>
       </div>
       <div class="phones">
-        <div class="phone p1"><div class="scr"><img src="img/m-attendance.jpg" alt=""></div></div>
-        <div class="phone p2"><div class="scr"><img src="img/m-leave.jpg" alt=""></div></div>
-        <div class="phone p4"><div class="scr"><img src="img/m-pay.jpg" alt=""></div></div>
-        <div class="phone p5"><div class="scr"><img src="img/m-expenses.jpg" alt=""></div></div>
-        <div class="phone p3"><div class="scr"><img src="img/m-home.jpg" alt="Employee app home"></div></div>
+        <div class="phone p1"><div class="scr"><img src="img/m-attendance.webp" alt="" width="600" height="1300" decoding="async" loading="lazy"></div></div>
+        <div class="phone p2"><div class="scr"><img src="img/m-leave.webp" alt="" width="600" height="1300" decoding="async" loading="lazy"></div></div>
+        <div class="phone p4"><div class="scr"><img src="img/m-pay.webp" alt="" width="600" height="1300" decoding="async" loading="lazy"></div></div>
+        <div class="phone p5"><div class="scr"><img src="img/m-expenses.webp" alt="" width="600" height="1300" decoding="async" loading="lazy"></div></div>
+        <div class="phone p3"><div class="scr"><img src="img/m-home.webp" alt="Employee app home" width="600" height="1300" decoding="async" loading="lazy"></div></div>
       </div>
     </div>
   </section>
@@ -675,7 +675,7 @@ a.cta{text-decoration:none}
   <!-- 17 ANALYTICS -->
   <section class="slide light" data-tr="slide" data-name="Reports and analytics">
     <div class="split" style="grid-template-columns:1fr 600px">
-      <div class="frame tilt a l" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/reports</span></div><img src="img/reports.jpg" alt="Reports"><div class="shine"></div></div>
+      <div class="frame tilt a l" style="--d:.3"><div class="bar"><i></i><i></i><i></i><span>app.neevhr.com/reports</span></div><img src="img/reports.webp" alt="Reports" width="1800" height="1125" decoding="async" loading="lazy"><div class="shine"></div></div>
       <div>
         <div class="eyebrow a">Reports and analytics</div>
         <h2 class="a" style="--d:.15;margin-top:28px">Every number <span class="grad">drills down.</span></h2>

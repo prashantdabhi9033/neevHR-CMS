@@ -7,7 +7,7 @@ import { getPayload } from "payload";
 import config from "@payload-config";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/site/PageHeader";
-import { BlogCover } from "@/components/blog/BlogCover";
+import { BlogCover, BlogCoverSprite } from "@/components/blog/BlogCover";
 import { readMins } from "@/lib/blog";
 import type { Post } from "@/payload-types";
 
@@ -64,6 +64,7 @@ export default async function BlogPage() {
             </div>
           ) : (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <BlogCoverSprite categories={docs.map((p) => p.category)} />
               {docs.map((post) => {
                 const cover =
                   typeof post.coverImage === "object" && post.coverImage
@@ -87,7 +88,7 @@ export default async function BlogPage() {
                           className="aspect-[16/10] h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                         />
                       ) : (
-                        <BlogCover category={post.category} />
+                        <BlogCover category={post.category} sprite />
                       )}
                     </div>
                     <div className="flex flex-1 flex-col p-5">

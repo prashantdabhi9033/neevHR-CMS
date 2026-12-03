@@ -97,14 +97,59 @@ function Motif({ category }: { category: string }) {
   }
 }
 
+const keyOf = (label: string) => label.replace(/\W/g, "");
+
+// The artwork for one category, drawn in a 400 x 170 box.
+function CoverArt({ category }: { category?: string | null }) {
+  const c = categoryOf(category);
+  const k = keyOf(c.label);
+  return (
+    <>
+      <defs>
+        <linearGradient id={`bg-${k}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor={c.from} />
+          <stop offset="1" stopColor={c.to} />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="170" fill={`url(#bg-${k})`} />
+      <circle cx="360" cy="20" r="70" fill="rgba(255,255,255,0.08)" />
+      <circle cx="30" cy="160" r="60" fill="rgba(255,255,255,0.06)" />
+      <Motif category={category ?? "hr-strategy"} />
+    </>
+  );
+}
+
+// On list pages, each category's artwork is drawn once here and every card
+// points to it with <use>, instead of repeating the full SVG per card (audit
+// PF-01). Hidden by size, not display:none, so the gradients still paint.
+export function BlogCoverSprite({ categories }: { categories: (string | null | undefined)[] }) {
+  const seen = new Map<string, string | null | undefined>();
+  for (const cat of categories) {
+    const k = keyOf(categoryOf(cat).label);
+    if (!seen.has(k)) seen.set(k, cat);
+  }
+  return (
+    <svg aria-hidden="true" focusable="false" width="0" height="0" style={{ position: "absolute", overflow: "hidden" }}>
+      {[...seen.entries()].map(([k, cat]) => (
+        <symbol key={k} id={`cover-${k}`} viewBox="0 0 400 170">
+          <CoverArt category={cat} />
+        </symbol>
+      ))}
+    </svg>
+  );
+}
+
 export function BlogCover({
   category,
   title,
   banner = false,
+  sprite = false,
 }: {
   category?: string | null;
   title?: string;
   banner?: boolean;
+  /** true when a BlogCoverSprite on the page already holds this category's art */
+  sprite?: boolean;
 }) {
   const c = categoryOf(category);
   return (
@@ -118,16 +163,7 @@ export function BlogCover({
         role="img"
         aria-label={`${c.label} illustration`}
       >
-        <defs>
-          <linearGradient id={`bg-${c.label.replace(/\W/g, "")}`} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor={c.from} />
-            <stop offset="1" stopColor={c.to} />
-          </linearGradient>
-        </defs>
-        <rect width="400" height="170" fill={`url(#bg-${c.label.replace(/\W/g, "")})`} />
-        <circle cx="360" cy="20" r="70" fill="rgba(255,255,255,0.08)" />
-        <circle cx="30" cy="160" r="60" fill="rgba(255,255,255,0.06)" />
-        <Motif category={category ?? "hr-strategy"} />
+        {sprite ? <use href={`#cover-${keyOf(c.label)}`} /> : <CoverArt category={category} />}
       </svg>
       <span className="absolute bottom-4 left-4 rounded-full bg-white/25 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
         {c.label}

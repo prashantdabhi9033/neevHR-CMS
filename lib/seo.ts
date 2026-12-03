@@ -33,7 +33,8 @@ export function clampDescription(d: string, max = 160): string {
   return `${cut.slice(0, cut.lastIndexOf(" ", max - 3)).replace(/[,;:]$/, "")}...`;
 }
 
-const TITLE_MAX = 65;
+// Google usually cuts titles past about 60 characters (audit SEO-03).
+const TITLE_MAX = 60;
 
 export function pageMeta({
   title,

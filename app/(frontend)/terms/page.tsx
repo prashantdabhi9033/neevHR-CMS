@@ -5,7 +5,7 @@ import { PageHeader } from "@/components/site/PageHeader";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 
 export const metadata: Metadata = pageMeta({
-  title: "Terms of Use",
+  title: "Website Terms of Use",
   description:
     "The terms that govern use of the NeevHR website, its free HR and payroll calculators and its other public content.",
   path: "/terms",

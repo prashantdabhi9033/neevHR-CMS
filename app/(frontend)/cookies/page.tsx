@@ -9,7 +9,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { CookieSettingsButton } from "@/components/site/CookieConsent";
 
 export const metadata: Metadata = pageMeta({
-  title: "Cookie Policy",
+  title: "Cookie Policy: Analytics Cookies and Your Choices",
   description:
     "The cookies and browser storage the NeevHR website uses, why, for how long, and how to refuse or withdraw consent under the DPDP Act 2023.",
   path: "/cookies",

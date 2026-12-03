@@ -9,7 +9,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { aiDataRows } from "@/lib/ai-features";
 
 export const metadata: Metadata = pageMeta({
-  title: "Privacy Policy",
+  title: "Privacy Policy for the Website and Platform",
   description:
     "How NeevHR collects, uses, shares and protects personal data across the NeevHR website, web application and mobile app, and how to exercise your rights under the DPDP Act 2023.",
   path: "/privacy",

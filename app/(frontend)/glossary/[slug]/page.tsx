@@ -21,12 +21,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const g = glossaryBySlug[slug];
   if (!g) return { title: "Term not found", robots: { index: false } };
-  // Expanded name in the title only when it still fits in ~60 characters.
+  // Expanded name in the title only when it still fits in 60 characters with
+  // the " | NeevHR" suffix (audit SEO-03, SEO-07).
   // "Formula" only for terms whose explanation actually contains one (audit TECH-05).
   const hasFormula = [g.definition, ...(g.howItWorks ?? [])].some((t) => /[=×÷]/.test(t));
   const long = g.full ? `What is ${g.term} (${g.full})? Meaning & Example` : "";
   const short = `What is ${g.term}? Meaning${hasFormula ? ", Formula" : ""} & Example`;
-  const title = [long, short, `What is ${g.term}? Meaning & Example`].find((t) => t && t.length <= 58) ?? `${g.term}: meaning and example`;
+  const title = [long, short, `What is ${g.term}? Meaning & Example`].find((t) => t && t.length <= 51) ?? `${g.term}: meaning and example`;
   return pageMeta({
     title,
     description: g.short,
