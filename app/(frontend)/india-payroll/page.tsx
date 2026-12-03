@@ -124,28 +124,28 @@ const sections: Section[] = [
   },
   {
     id: "form-24q",
-    title: "Form 24Q",
+    title: "Form 138 (earlier Form 24Q)",
     rule: [
-      "The quarterly TDS return for salary, filed through the e-TDS system.",
+      "The quarterly statement of TDS on salary. From Tax Year 2026-27 it is Form 138 under the Income-tax Act, 2025; Form 24Q still applies to 2025-26 and earlier.",
       "Commonly due by 31 July, 31 October, 31 January and 31 May for the four quarters.",
       "The fourth-quarter return carries annual salary details (Annexure II).",
     ],
     neevhr: [
-      "Prepares the Form 24Q return text file for validation with the Protean FVU utility, with Annexure II in Q4 and Form 27A.",
+      "Prepares the quarterly statement text file (Form 138 from Tax Year 2026-27, Form 24Q before) for validation with the Protean FVU utility, with the annual salary details in Q4 and Form 27A.",
       "Validate the file with the government file validation utility before filing.",
     ],
     links: [{ label: "Form 16 explained", href: "/blog/form-16-explained" }],
   },
   {
     id: "form-16",
-    title: "Form 16",
+    title: "Form 130 (earlier Form 16)",
     rule: [
-      "The annual certificate of salary and tax deducted, issued to employees after the financial year, commonly by 15 June.",
-      "Part A reflects tax deposited as per TRACES; Part B details salary and deductions.",
+      "The annual certificate of salary and tax deducted, issued to employees after the year, commonly by 15 June. From Tax Year 2026-27 it is Form 130, in Parts A, B and C; Form 16 still applies to 2025-26 and earlier.",
+      "Form 16 has Part A (tax deposited as per TRACES) and Part B (salary and deductions). Form 130 adds a quarterly summary with challan details in Part B and the salary and tax computation in Part C.",
     ],
     neevhr: [
-      "Generates Form 16 Part A and Part B as employer-issued PDFs, with Form 12BA for perquisites.",
-      "Employees download Form 16 from self-service.",
+      "Generates the certificate as an employer-issued PDF in the layout for its year (Form 130 or Form 16), with the perquisites statement (Form 123, earlier Form 12BA).",
+      "Employees download the certificate from self-service.",
     ],
     links: [{ label: "Form 16 explained", href: "/blog/form-16-explained" }],
   },

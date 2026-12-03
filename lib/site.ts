@@ -214,7 +214,7 @@ export const faqGroups: { group: string; items: FaqItem[] }[] = [
       },
       {
         q: "Does NeevHR generate Form 16 and Form 24Q?",
-        a: "Yes. NeevHR generates Form 16 (Part A and Part B) as employer-issued PDFs, and the Form 24Q quarterly return as a text file with Annexure II in the fourth quarter. The return file should be validated with the government's file validation utility before filing.",
+        a: "Yes, under the names that apply to each year. From Tax Year 2026-27 the Income-tax Act, 2025 renames them: the salary certificate is Form 130 (earlier Form 16) and the quarterly statement is Form 138 (earlier Form 24Q). NeevHR generates the certificate as an employer-issued PDF and the quarterly statement as a text file with the annual salary details in the fourth quarter. The return file should be validated with the government's file validation utility before filing.",
       },
       {
         q: "Does NeevHR generate bank payment files?",

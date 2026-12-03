@@ -103,8 +103,8 @@ export const CONTENT_UPDATED_ISO = "2026-11-01";
 export const PAGE_UPDATED_ISO: Record<string, string> = {
   "": "2026-11-03",
   "/hrms": "2026-11-03",
-  "/payroll": "2026-11-03",
-  "/india-payroll": "2026-11-03",
+  "/payroll": "2026-12-03",
+  "/india-payroll": "2026-12-03",
   "/pricing": "2026-11-03",
   "/demo": "2026-11-03",
   "/contact": "2026-11-03",
@@ -134,8 +134,10 @@ export const PAGE_UPDATED_ISO: Record<string, string> = {
   "/glossary/hra": "2026-11-03",
   "/mobile": "2026-11-03",
   "/privacy": "2026-11-03",
-  "/faq": "2026-11-03",
+  "/faq": "2026-12-03",
   "/resources": "2026-11-03",
+  // Audit Phase 5, 03 Dec 2026: Form 130 / 138 names; ESI notification cited.
+  "/tools/esi-calculator": "2026-12-03",
   // Audit Phase 4, 03 Dec 2026: hub intros, glossary questions, compare review.
   "/tools": "2026-12-03",
   "/compare": "2026-12-03",

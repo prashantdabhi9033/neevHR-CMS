@@ -27,8 +27,8 @@ const capabilities: { name: string; detail: string; href?: string }[] = [
   { name: "Professional Tax", detail: "Per-state slabs from configurable tables, applied by work location.", href: "/glossary/pt" },
   { name: "Labour Welfare Fund", detail: "Monthly, half-yearly or annual deductions per state, with LWF challan.", href: "/glossary/lwf" },
   { name: "TDS", detail: "Old and new regime projection with declarations, proofs, HRA, previous-employer income, surcharge and marginal relief." },
-  { name: "Form 16", detail: "Part A and Part B generated as employer-issued PDFs, with Form 12BA." },
-  { name: "Form 24Q", detail: "Quarterly return text file prepared for the Protean FVU utility, with Annexure II in Q4 and Form 27A. Validate with the government utility before filing." },
+  { name: "Form 130 (earlier Form 16)", detail: "Salary TDS certificate as an employer-issued PDF: Form 130 in Parts A, B and C from Tax Year 2026-27, Form 16 Part A and B for earlier years, with the perquisites statement." },
+  { name: "Form 138 (earlier Form 24Q)", detail: "Quarterly statement text file prepared for the Protean FVU utility (Form 138 from Tax Year 2026-27), with the annual salary details in Q4 and Form 27A. Validate with the government utility before filing." },
   { name: "ECR", detail: "EPFO ECR text file generated from the published payroll run." },
   { name: "Bank response", detail: "Import your bank's response file with a column mapping you set, to record UTRs and failed transfers, then re-pay from one list." },
   { name: "Challans", detail: "PF challan by account, TDS challan (ITNS 281) with challan-number capture, PT and LWF challans. Payment itself is made on the government portals." },
@@ -74,8 +74,8 @@ const payrollFaqs = [
     a: "No. NeevHR generates the files and challans (ECR, ESI contribution file, Form 24Q return file, challans). Your team uploads them and makes payments on the government portals.",
   },
   {
-    q: "Does NeevHR generate Form 16?",
-    a: "Yes. Form 16 Part A and Part B are generated as employer-issued PDFs. Part A downloaded from TRACES remains the official source for tax deposited.",
+    q: "Does NeevHR generate Form 16 and Form 130?",
+    a: "Yes. From Tax Year 2026-27 the salary TDS certificate is Form 130, generated in Parts A, B and C; for 2025-26 and earlier it is Form 16 Part A and Part B. Both are employer-issued PDFs. Part A downloaded from TRACES remains the official source for tax deposited.",
   },
   {
     q: "Can we pay salaries directly from NeevHR?",

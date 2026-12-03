@@ -27,6 +27,7 @@ export type Tool = {
 const EPFO = { label: "EPFO", href: "https://www.epfindia.gov.in/" };
 const ESIC = { label: "ESIC", href: "https://www.esic.gov.in/" };
 const ITD = { label: "Income Tax Department", href: "https://www.incometax.gov.in/" };
+const EGAZETTE = { label: "eGazette of India (notification text)", href: "https://egazette.gov.in/" };
 const MOLE = { label: "Ministry of Labour & Employment", href: "https://labour.gov.in/" };
 
 export const tools: Tool[] = [
@@ -218,7 +219,7 @@ export const tools: Tool[] = [
     metaDesc:
       "Free ESI calculator for India. Check eligibility against the ₹21,000 gross wage limit and estimate employee (0.75%) and employer (3.25%) ESI contributions.",
     explanation: [
-      "Employees' State Insurance (ESI) is a health and social security scheme run by ESIC. Employees in covered establishments whose gross wages are up to ₹21,000 a month (₹25,000 for persons with disability) are covered.",
+      "Employees' State Insurance (ESI) is a health and social security scheme run by ESIC. Employees in covered establishments whose gross wages are up to ₹21,000 a month (₹25,000 for persons with disability) are covered. These limits were re-notified under the Code on Social Security, 2020 by S.O. 6339(E), dated 20 November 2026, so the coverage test itself did not change.",
       "Eligibility is assessed for a contribution period. An employee who is covered at the start of a period stays covered until it ends, even if pay rises above the limit.",
     ],
     formula: [
@@ -267,7 +268,7 @@ export const tools: Tool[] = [
       { label: "India payroll", href: "/india-payroll" },
       { label: "Payroll software", href: "/payroll" },
     ],
-    sources: [ESIC],
+    sources: [ESIC, EGAZETTE],
     statutory: true,
   },
   {

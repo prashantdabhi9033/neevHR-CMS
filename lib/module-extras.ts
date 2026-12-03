@@ -272,8 +272,8 @@ export const moduleExtras: Record<string, ModuleExtra> = {
         a: "No. NeevHR generates the files and challans; filing and payment are done on the EPFO, ESIC and income tax portals.",
       },
       {
-        q: "Is the Form 24Q file ready to upload?",
-        a: "NeevHR prepares the Form 24Q text file for the Protean FVU utility. Validate it with the government file validation utility before filing.",
+        q: "Is the Form 24Q or Form 138 file ready to upload?",
+        a: "NeevHR prepares the quarterly statement text file for the Protean FVU utility: Form 138 from Tax Year 2026-27, Form 24Q for earlier years. Validate it with the government file validation utility before filing.",
       },
     ],
   },

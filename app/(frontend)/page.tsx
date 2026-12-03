@@ -36,11 +36,11 @@ const features: Feature[] = [
   {
     eyebrow: "Payroll",
     title: "Run payroll with statutory checks in every cycle",
-    body: "Attendance, leave and salary inputs flow into a run that moves from compute to verify, approve and publish, and the person who computed a run cannot approve it. PF with the ₹25,000 wage ceiling, ESI on gross up to ₹21,000, state PT, LWF and TDS are calculated in the same run, with an audit trail behind every change.",
+    body: "Attendance, leave and salary inputs flow into a run that moves from compute to verify, approve and publish, and the person who computed a run cannot approve it. PF with the ₹25,000 wage ceiling from 17 Sep 2026, ESI on gross up to ₹21,000, state PT, LWF and TDS are calculated in the same run, with an audit trail behind every change.",
     highlights: [
       "Configurable pay structures assigned to employee groups",
       "LOP, arrears and loan EMIs flow in automatically",
-      "Bank files, salary register, ECR, challans, Form 24Q and Form 16",
+      "Bank files, salary register, ECR, challans, Form 138 (24Q) and Form 130 (16)",
     ],
     href: "/payroll",
     Visual: PayrollVisual,
