@@ -69,7 +69,7 @@ export function DocumentsVisual() {
               <Avatar initials="AB" size={28} />
               <div className="min-w-0">
                 <p className="truncate text-[12px] font-semibold text-ink">Aman Bhatt</p>
-                <p className="text-[10.5px] text-slate-500">EMP-0231</p>
+                <p className="text-[10.5px] text-slate-600">EMP-0231</p>
               </div>
             </div>
           </Card>
@@ -85,7 +85,7 @@ export function DocumentsVisual() {
           <Paper rotate={1.5} className="px-6 pb-7 pt-5" style={{ width: SHEET_W }}>
             <div className="flex items-center justify-between">
               <p className="text-[12px] font-bold text-[#15147B]">Aikyora Pvt Ltd</p>
-              <p className="text-[10.5px] text-slate-400">Baner, Pune</p>
+              <p className="text-[10.5px] text-slate-600">Baner, Pune</p>
             </div>
             <div className="mt-4 space-y-3 text-[11.5px] leading-[1.75] text-slate-600">
               <p>
@@ -102,7 +102,7 @@ export function DocumentsVisual() {
                 You will continue to report to <Val>Meera Krishnan</Val>.
               </p>
             </div>
-            <div className="mt-5 border-t border-slate-100 pt-2 text-[10.5px] text-slate-400">For Aikyora Pvt Ltd · Human Resources</div>
+            <div className="mt-5 border-t border-slate-100 pt-2 text-[10.5px] text-slate-600">For Aikyora Pvt Ltd · Human Resources</div>
           </Paper>
 
           <Card className="-mt-3 mr-3 w-[276px] p-3.5">
@@ -112,7 +112,7 @@ export function DocumentsVisual() {
             </div>
             <div className="mt-2 rounded-lg bg-slate-50 px-2.5 py-2">
               <div className="flex items-baseline justify-between gap-2">
-                <p className="text-[10.5px] text-slate-500">SHA-256 verify code</p>
+                <p className="text-[10.5px] text-slate-600">SHA-256 verify code</p>
                 <p className="tnum whitespace-nowrap font-mono text-[12px] font-semibold text-ink">7F3A-91C2-0D4E</p>
               </div>
               <p className="mt-1 flex items-center gap-1 text-[10.5px] font-semibold text-emerald-700">
@@ -125,7 +125,7 @@ export function DocumentsVisual() {
       </div>
 
       <div className="mt-7 flex flex-wrap items-center gap-2">
-        <span className="mr-1 text-[11px] font-semibold text-slate-500">Letter types</span>
+        <span className="mr-1 text-[11px] font-semibold text-slate-600">Letter types</span>
         {["Offer", "Appointment", "Confirmation", "Increment", "Transfer", "Relieving", "Experience", "Warning", "Asset handover"].map((t) => (
           <span
             key={t}

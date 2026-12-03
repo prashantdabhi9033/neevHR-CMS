@@ -27,11 +27,11 @@ export function Feedback360Visual() {
       <div className="mb-4 flex items-end justify-between">
         <div>
           <p className="text-[18px] font-bold text-ink">360 round, Rohan Shah</p>
-          <p className="text-[12px] text-slate-500">Standard 360 · Closes 30 Nov 2026 · Anonymity threshold 3</p>
+          <p className="text-[12px] text-slate-600">Standard 360 · Closes 30 Nov 2026 · Anonymity threshold 3</p>
         </div>
         <div className="rounded-xl bg-white px-4 py-2 text-center shadow-[0_1px_2px_rgba(15,23,42,0.06)]">
           <p className="tnum text-[20px] font-bold leading-none text-ink">3.6 / 5</p>
-          <p className="mt-1 text-[10px] text-slate-500">Combined result</p>
+          <p className="mt-1 text-[10px] text-slate-600">Combined result</p>
         </div>
       </div>
       <div className="grid grid-cols-[1.2fr_1fr] gap-3">
@@ -58,12 +58,12 @@ export function Feedback360Visual() {
             <div key={n} className="flex items-center justify-between border-t border-[#EDEDF4] py-2 first:border-0">
               <div>
                 <p className="text-[12.5px] font-medium text-ink">{n}</p>
-                <p className="text-[11px] text-slate-500">{r}</p>
+                <p className="text-[11px] text-slate-600">{r}</p>
               </div>
               <span className={`text-[11px] font-semibold ${s === "Answered" ? "text-[#1F7A4D]" : "text-[#8a4a10]"}`}>{s}</span>
             </div>
           ))}
-          <p className="mt-1 text-[10.5px] text-slate-500">Status only. No person&apos;s rating is shown.</p>
+          <p className="mt-1 text-[10.5px] text-slate-600">Status only. No person&apos;s rating is shown.</p>
         </Card>
       </div>
     </VisualStage>

@@ -30,7 +30,7 @@ function Respond() {
     <Card className="p-5">
       <div className="flex items-center justify-between">
         <p className="text-[14px] font-bold text-ink">Q3 pulse</p>
-        <span className="text-[11px] text-slate-400">closes 30 Sep 2026</span>
+        <span className="text-[11px] text-slate-600">closes 30 Sep 2026</span>
       </div>
       <p className="mt-4 text-[13px] font-semibold leading-snug text-ink">
         1. How likely are you to recommend Aikyora as a place to work? <span className="text-red-500">*</span>
@@ -61,7 +61,7 @@ function Respond() {
       </div>
 
       <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-3.5">
-        <span className="flex items-center gap-1.5 text-[11.5px] text-slate-500">
+        <span className="flex items-center gap-1.5 text-[11.5px] text-slate-600">
           <Lock size={11} color="#64748B" />
           Your response is anonymous.
         </span>
@@ -98,7 +98,7 @@ function Results() {
 
       <div className="mt-4 flex items-center gap-4">
         <div>
-          <p className="text-[11px] text-slate-500">eNPS</p>
+          <p className="text-[11px] text-slate-600">eNPS</p>
           <p className="tnum text-[36px] font-bold leading-none text-emerald-600">+42</p>
         </div>
         <div className="flex-1">
@@ -107,7 +107,7 @@ function Results() {
             <span className="grid place-items-center bg-slate-200 text-slate-600" style={{ width: "22%" }}>22%</span>
             <span className="grid place-items-center bg-emerald-500 text-white" style={{ width: "60%" }}>60%</span>
           </div>
-          <div className="mt-1.5 flex justify-between text-[10.5px] text-slate-500">
+          <div className="mt-1.5 flex justify-between text-[10.5px] text-slate-600">
             <span>Detractors 31</span>
             <span>Passives 39</span>
             <span>Promoters 105</span>
@@ -117,23 +117,23 @@ function Results() {
 
       <div className="mt-5 flex items-center justify-between">
         <p className="text-[12.5px] font-semibold text-ink">By department</p>
-        <span className="text-[10.5px] text-slate-400">Responses · eNPS</span>
+        <span className="text-[10.5px] text-slate-600">Responses · eNPS</span>
       </div>
       <div className="mt-2 divide-y divide-slate-100 rounded-xl ring-1 ring-slate-100">
         {segments.map((s) => (
           <div key={s.dept} className={`flex items-center gap-3 px-3 py-2 text-[12px] ${s.hidden ? "bg-slate-50" : ""}`}>
-            <span className={`w-[82px] shrink-0 ${s.hidden ? "text-slate-400" : "text-slate-700"}`}>{s.dept}</span>
+            <span className={`w-[82px] shrink-0 ${s.hidden ? "text-slate-600" : "text-slate-700"}`}>{s.dept}</span>
             {s.hidden ? (
               <>
-                <span className="tnum w-7 text-right text-slate-400">&lt;5</span>
-                <span className="ml-1 flex items-center gap-1.5 rounded-md bg-slate-200/70 px-2 py-0.5 text-[10.5px] font-semibold text-slate-500">
+                <span className="tnum w-7 text-right text-slate-600">&lt;5</span>
+                <span className="ml-1 flex items-center gap-1.5 rounded-md bg-slate-200/70 px-2 py-0.5 text-[10.5px] font-semibold text-slate-600">
                   <Lock size={10} color="#64748B" />
                   Hidden, below threshold
                 </span>
               </>
             ) : (
               <>
-                <span className="tnum w-7 text-right text-slate-500">{s.n}</span>
+                <span className="tnum w-7 text-right text-slate-600">{s.n}</span>
                 <span className="tnum ml-1 w-8 font-bold text-emerald-600">+{s.enps}</span>
                 <span className="h-1.5 flex-1 rounded-full bg-slate-100">
                   <span className="block h-full rounded-full bg-emerald-500" style={{ width: `${(s.enps + 100) / 2}%` }} />
@@ -143,7 +143,7 @@ function Results() {
           </div>
         ))}
       </div>
-      <p className="mt-2.5 text-[11px] text-slate-500">Anonymity threshold 5: a group with fewer responses is never shown.</p>
+      <p className="mt-2.5 text-[11px] text-slate-600">Anonymity threshold 5: a group with fewer responses is never shown.</p>
     </Card>
   );
 }

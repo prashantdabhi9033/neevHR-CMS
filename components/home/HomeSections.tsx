@@ -194,7 +194,7 @@ export function WhyNeevhrSection() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-xs leading-relaxed text-white/50">
+              <p className="mt-4 text-xs leading-relaxed text-white/75">
                 Built to the rules published by{" "}
                 <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer" className="text-accent underline-offset-2 hover:underline">EPFO</a>,{" "}
                 <a href="https://www.esic.gov.in/" target="_blank" rel="noopener noreferrer" className="text-accent underline-offset-2 hover:underline">ESIC</a>, the{" "}
@@ -270,7 +270,7 @@ export function IntegrationsSecuritySection() {
             </ul>
             <div className="mt-6 flex flex-wrap gap-4 text-sm font-semibold">
               <Link href="/security" className="text-white hover:text-accent">Security & compliance →</Link>
-              <Link href="/dpdp" className="text-white hover:text-accent">DPDP Act 2023 →</Link>
+              <Link href="/dpdp" className="text-white hover:text-accent">NeevHR and the DPDP Act →</Link>
             </div>
           </div>
         </Reveal>

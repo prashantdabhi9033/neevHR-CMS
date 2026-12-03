@@ -90,6 +90,8 @@ export default function FrontendLayout({
       width: 512,
       height: 512,
     },
+    // Optional "image" flagged by Google's Rich Results Test (03 Dec 2026); the logo is the brand image.
+    image: `${site.url}/logo.png`,
     email: site.email,
     telephone: site.phone,
     description: site.entity,

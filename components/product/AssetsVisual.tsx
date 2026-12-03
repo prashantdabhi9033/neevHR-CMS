@@ -39,7 +39,7 @@ function Tag() {
             ["Category", "Laptop"],
           ].map(([k, v]) => (
             <div key={k}>
-              <p className="text-[10.5px] uppercase tracking-wider text-slate-400">{k}</p>
+              <p className="text-[10.5px] uppercase tracking-wider text-slate-600">{k}</p>
               <p className="font-mono text-[12.5px] font-semibold text-ink">{v}</p>
             </div>
           ))}
@@ -55,7 +55,7 @@ function Now() {
       <div className="flex items-center gap-3">
         <Avatar initials="RN" size={40} />
         <div className="min-w-0 flex-1">
-          <p className="text-[11px] text-slate-500">With</p>
+          <p className="text-[11px] text-slate-600">With</p>
           <p className="text-[15px] font-bold text-ink">Rohan Nair</p>
         </div>
         <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700 ring-1 ring-blue-200">Assigned</span>
@@ -63,22 +63,22 @@ function Now() {
       </div>
       <div className="mt-4 grid grid-cols-3 gap-3 border-t border-slate-100 pt-4">
         <div>
-          <p className="text-[10.5px] uppercase tracking-wider text-slate-400">Warranty</p>
+          <p className="text-[10.5px] uppercase tracking-wider text-slate-600">Warranty</p>
           <p className="mt-0.5 text-[12.5px] font-semibold text-emerald-600">In warranty</p>
-          <p className="tnum text-[11px] text-slate-500">till 17 Mar 2028</p>
+          <p className="tnum text-[11px] text-slate-600">till 17 Mar 2028</p>
         </div>
         <div>
-          <p className="text-[10.5px] uppercase tracking-wider text-slate-400">Cost</p>
+          <p className="text-[10.5px] uppercase tracking-wider text-slate-600">Cost</p>
           <p className="tnum mt-0.5 text-[12.5px] font-semibold text-ink">₹1,80,000</p>
-          <p className="text-[11px] text-slate-500">3 yrs · straight-line</p>
+          <p className="text-[11px] text-slate-600">3 yrs · straight-line</p>
         </div>
         <div>
-          <p className="text-[10.5px] uppercase tracking-wider text-slate-400">Book value</p>
+          <p className="text-[10.5px] uppercase tracking-wider text-slate-600">Book value</p>
           <p className="tnum mt-0.5 text-[18px] font-bold leading-tight text-[#15147B]">₹90,000</p>
-          <p className="tnum text-[11px] text-slate-500">after 18 months</p>
+          <p className="tnum text-[11px] text-slate-600">after 18 months</p>
         </div>
       </div>
-      <p className="tnum mt-3 text-[11px] text-slate-500">Lifetime repair cost ₹0 · 1 repair under warranty</p>
+      <p className="tnum mt-3 text-[11px] text-slate-600">Lifetime repair cost ₹0 · 1 repair under warranty</p>
     </Card>
   );
 }
@@ -128,7 +128,7 @@ function Chain() {
               }`}
               style={{ left: x - 72, width: 144, ...(up ? { bottom: AREA_H - LINE_Y + 18 } : { top: LINE_Y + 18 }) }}
             >
-              <p className="tnum text-[10.5px] font-semibold text-slate-400">{e.date}</p>
+              <p className="tnum text-[10.5px] font-semibold text-slate-600">{e.date}</p>
               <p className="text-[12px] font-bold leading-snug text-ink">{e.title}</p>
               {e.person && (
                 <p className="mt-1 flex items-center gap-1.5 text-[11.5px] font-semibold text-ink">
@@ -136,12 +136,12 @@ function Chain() {
                   {e.person}
                 </p>
               )}
-              <p className="mt-0.5 text-[11px] leading-snug text-slate-500">{e.note}</p>
+              <p className="mt-0.5 text-[11px] leading-snug text-slate-600">{e.note}</p>
               {e.photos && (
                 <div className="mt-2 flex items-center gap-1">
                   <Photo tilt={-4} />
                   <Photo tilt={3} />
-                  <span className="ml-1 text-[10.5px] text-slate-400">2 photos</span>
+                  <span className="ml-1 text-[10.5px] text-slate-600">2 photos</span>
                 </div>
               )}
             </div>

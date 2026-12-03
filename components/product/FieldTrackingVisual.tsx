@@ -142,11 +142,11 @@ function LivePanel() {
         {tiles.map(([l, v, c]) => (
           <div key={l} className="rounded-lg bg-slate-50 px-2.5 py-2">
             <p className={`tnum text-[18px] font-bold leading-none ${c}`}>{v}</p>
-            <p className="mt-1 text-[10.5px] text-slate-500">{l}</p>
+            <p className="mt-1 text-[10.5px] text-slate-600">{l}</p>
           </div>
         ))}
       </div>
-      <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-slate-500">
+      <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-slate-600">
         <span className="h-2 w-2 rounded-full bg-slate-400" /> 1 stale · duty hours 09:30-18:30
       </p>
     </Card>
@@ -160,7 +160,7 @@ function BoundaryAlert() {
         <div>
           <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#DC2626]">Out of boundary</p>
           <p className="mt-1 text-[14px] font-bold text-ink">Manish Patel left Naroda GIDC</p>
-          <p className="text-[11px] text-slate-500">Crossed 11:42 · 1.8 km outside at 12:05</p>
+          <p className="text-[11px] text-slate-600">Crossed 11:42 · 1.8 km outside at 12:05</p>
         </div>
         <span className="rounded-full bg-red-50 px-2 py-0.5 text-[10.5px] font-semibold text-[#DC2626]">Open</span>
       </div>
@@ -179,7 +179,7 @@ function OverstayAlert() {
       <div className="min-w-0">
         <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#B45309]">Over-stay</p>
         <p className="text-[12.5px] font-semibold text-ink">Kiran Solanki · one spot 52 min</p>
-        <p className="text-[11px] text-slate-500">Max stay at one spot 45 min · Vatva</p>
+        <p className="text-[11px] text-slate-600">Max stay at one spot 45 min · Vatva</p>
       </div>
     </Card>
   );

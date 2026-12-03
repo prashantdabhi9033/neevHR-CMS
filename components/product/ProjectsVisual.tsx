@@ -50,9 +50,9 @@ function ProjectCard({ p }: { p: P }) {
     <div className={`h-full rounded-2xl border border-white bg-white p-4 shadow-[0_1px_2px_rgba(15,23,42,0.06),0_12px_32px_-12px_rgba(21,20,123,0.25)] ${hold ? "opacity-80" : ""}`}>
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
-          <p className="tnum text-[10.5px] font-semibold tracking-wider text-slate-400">{p.code}</p>
+          <p className="tnum text-[10.5px] font-semibold tracking-wider text-slate-600">{p.code}</p>
           <p className="truncate text-[15px] font-bold text-ink">{p.name}</p>
-          <p className="text-[11px] text-slate-500">{p.client}</p>
+          <p className="text-[11px] text-slate-600">{p.client}</p>
         </div>
         <div className="flex flex-col items-end gap-1">
           <span className={`rounded-full px-2 py-0.5 text-[10.5px] font-semibold ${p.billable ? "bg-[#E4E8FF] text-[#15147B]" : "bg-slate-100 text-slate-600"}`}>
@@ -63,19 +63,19 @@ function ProjectCard({ p }: { p: P }) {
       </div>
       <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2 rounded-xl bg-slate-50 p-2.5 text-[11px]">
         <div>
-          <p className="text-slate-400">Budget hours</p>
+          <p className="text-slate-600">Budget hours</p>
           <p className="tnum font-semibold text-ink">{p.budgetH}</p>
         </div>
         <div>
-          <p className="text-slate-400">Budget amount</p>
+          <p className="text-slate-600">Budget amount</p>
           <p className="tnum font-semibold text-ink">{p.budgetAmt ?? "-"}</p>
         </div>
         <div>
-          <p className="text-slate-400">Bill rate / hour</p>
+          <p className="text-slate-600">Bill rate / hour</p>
           <p className="tnum font-semibold text-ink">{p.bill ?? "-"}</p>
         </div>
         <div>
-          <p className="text-slate-400">Cost rate / hour</p>
+          <p className="text-slate-600">Cost rate / hour</p>
           <p className="tnum font-semibold text-ink">{p.cost}</p>
         </div>
       </div>
@@ -86,7 +86,7 @@ function ProjectCard({ p }: { p: P }) {
               <Avatar initials={m} size={24} ring />
             </span>
           ))}
-          <span className="ml-1.5 text-[10.5px] text-slate-500">+{p.more} members</span>
+          <span className="ml-1.5 text-[10.5px] text-slate-600">+{p.more} members</span>
         </div>
         <span className="tnum text-[12px] font-bold" style={{ color: !p.sepH ? "#94A3B8" : p.billable ? p.color : "#475569" }}>
           {p.sepH} h in Sep
@@ -119,7 +119,7 @@ function Hub() {
       <div className="relative text-center">
         <p className="tnum text-[30px] font-bold leading-none tracking-tight text-[#15147B]">82.9%</p>
         <p className="mt-1 text-[11px] font-semibold text-ink">Billable share</p>
-        <p className="tnum text-[10.5px] text-slate-500">
+        <p className="tnum text-[10.5px] text-slate-600">
           {BILL_H} of {TOTAL_H} h · Sep 2026
         </p>
       </div>
@@ -141,7 +141,7 @@ export function ProjectsVisual() {
           <Eyebrow>Projects · Aikyora Pvt Ltd</Eyebrow>
           <p className="mt-1 text-[22px] font-bold tracking-tight text-ink">Where September&apos;s hours went</p>
         </div>
-        <p className="pb-1 text-[11.5px] text-slate-500">Lines sized by hours from submitted and approved timesheets</p>
+        <p className="pb-1 text-[11.5px] text-slate-600">Lines sized by hours from submitted and approved timesheets</p>
       </div>
       <div className="relative" style={{ width: BOARD_W, height: BOARD_H }}>
         <svg className="absolute inset-0" width={BOARD_W} height={BOARD_H} fill="none" aria-hidden>

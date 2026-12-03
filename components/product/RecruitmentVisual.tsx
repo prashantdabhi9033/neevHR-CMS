@@ -74,11 +74,11 @@ function CandCard({ c, ghost = false, className = "", style }: { c: Cand; ghost?
       style={style}
     >
       <p className="truncate text-[12.5px] font-semibold text-ink">{c.name}</p>
-      <p className="truncate text-[11px] text-slate-500">{c.req}</p>
+      <p className="truncate text-[11px] text-slate-600">{c.req}</p>
       <div className="mt-2 flex items-center gap-1.5">
         <span className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-medium text-slate-600">{c.source}</span>
         <span className={`tnum rounded-md px-1.5 py-0.5 text-[10.5px] font-semibold ring-1 ${scoreTone(c.score)}`}>{c.score}%</span>
-        <span className={`tnum ml-auto flex items-center gap-1 text-[11px] ${stalled ? "font-semibold text-red-600" : "text-slate-400"}`}>
+        <span className={`tnum ml-auto flex items-center gap-1 text-[11px] ${stalled ? "font-semibold text-red-600" : "text-slate-600"}`}>
           {stalled && (
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden>
               <circle cx="6" cy="6.5" r="4.6" stroke="currentColor" strokeWidth="1.4" />
@@ -112,7 +112,7 @@ function Header() {
     <div className="flex items-center gap-3">
       <div className="mr-auto">
         <p className="text-[19px] font-bold tracking-tight text-ink">Hiring pipeline</p>
-        <p className="text-[12px] text-slate-500">77 active candidates · 3 open requisitions · Aikyora Pvt Ltd</p>
+        <p className="text-[12px] text-slate-600">77 active candidates · 3 open requisitions · Aikyora Pvt Ltd</p>
       </div>
       <span className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-[12px] text-slate-600">
         Requisition <b className="font-semibold text-ink">All open</b>
@@ -121,7 +121,7 @@ function Header() {
         Source <b className="font-semibold text-ink">All</b>
       </span>
       <span className="flex rounded-lg bg-slate-200/70 p-0.5 text-[12px] font-semibold">
-        <span className="rounded-md px-3 py-1 text-slate-500">Table</span>
+        <span className="rounded-md px-3 py-1 text-slate-600">Table</span>
         <span className="rounded-md bg-white px-3 py-1 text-ink shadow-sm">Board</span>
       </span>
     </div>
@@ -207,7 +207,7 @@ export function RecruitmentVisual() {
             <Avatar initials="RD" size={26} />
             <div className="min-w-0 flex-1">
               <p className="text-[12px] font-semibold text-ink">Rohan Desai</p>
-              <p className="text-[10.5px] text-slate-500">Interviewer · 26 Sep 2026</p>
+              <p className="text-[10.5px] text-slate-600">Interviewer · 26 Sep 2026</p>
             </div>
             <Stars n={5} />
           </div>

@@ -23,8 +23,8 @@ const tone: Record<S, string> = {
   WFH: "bg-[#0EA5E9] text-white",
   L: "bg-[#F59E0B] text-white",
   H: "bg-[#5B45E8] text-white",
-  W: "bg-[#E2E8F0] text-slate-500",
-  F: "border border-dashed border-slate-300 bg-white/60 text-slate-300",
+  W: "bg-[#E2E8F0] text-slate-600",
+  F: "border border-dashed border-slate-300 bg-white/60 text-slate-500",
 };
 const legend: [S, string, number][] = [
   ["P", "Present", 17],
@@ -53,11 +53,11 @@ function SourceTag({ kind }: { kind: "Biometric" | "Web" | "Mobile" }) {
 function PunchRow({ dir, time, kind, where, y }: { dir: "IN" | "OUT"; time: string; kind: "Biometric" | "Web" | "Mobile"; where: string; y: number }) {
   return (
     <div className="absolute inset-x-5 flex items-center gap-3" style={{ top: y - 22, height: 44 }}>
-      <span className={`w-9 text-[10.5px] font-bold tracking-wider ${dir === "IN" ? "text-[#047857]" : "text-slate-500"}`}>{dir}</span>
+      <span className={`w-9 text-[10.5px] font-bold tracking-wider ${dir === "IN" ? "text-[#047857]" : "text-slate-600"}`}>{dir}</span>
       <span className="tnum w-[52px] text-[17px] font-bold text-ink">{time}</span>
       <div className="min-w-0 flex-1">
         <SourceTag kind={kind} />
-        <p className="mt-0.5 truncate text-[11px] text-slate-500">{where}</p>
+        <p className="mt-0.5 truncate text-[11px] text-slate-600">{where}</p>
       </div>
     </div>
   );
@@ -78,7 +78,7 @@ function BiometricCard() {
       </svg>
       <div className="min-w-0">
         <p className="text-[13px] font-semibold text-ink">eSSL · Gate 1</p>
-        <p className="text-[11px] text-slate-500">Biometric · ADMS push</p>
+        <p className="text-[11px] text-slate-600">Biometric · ADMS push</p>
         <p className="mt-1.5 flex items-center gap-1.5 text-[10.5px] font-medium text-[#047857]">
           <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" /> Last seen 09:52
         </p>
@@ -94,11 +94,11 @@ function WebCard() {
         {[0, 1, 2].map((i) => (
           <span key={i} className="h-1.5 w-1.5 rounded-full bg-slate-300" />
         ))}
-        <span className="ml-2 text-[10.5px] text-slate-400">Self-service · web</span>
+        <span className="ml-2 text-[10.5px] text-slate-600">Self-service · web</span>
       </div>
       <div className="px-4 py-2.5">
         <span className="inline-flex rounded-lg bg-[#15147B] px-3 py-1.5 text-[11.5px] font-semibold text-white">Check out</span>
-        <p className="mt-1.5 text-[10.5px] leading-snug text-slate-500">Browser location + office IP allowlist</p>
+        <p className="mt-1.5 text-[10.5px] leading-snug text-slate-600">Browser location + office IP allowlist</p>
       </div>
     </Card>
   );
@@ -110,9 +110,9 @@ function RecordCard() {
       <div className="px-5 pt-5">
         <Eyebrow>Day record</Eyebrow>
         <p className="mt-1 text-[16px] font-bold text-ink">Aarav Shah · AIK042</p>
-        <p className="text-[11px] text-slate-500">General 09:30-18:30 · Late-in grace 15 min</p>
+        <p className="text-[11px] text-slate-600">General 09:30-18:30 · Late-in grace 15 min</p>
       </div>
-      <p className="absolute left-5 top-[100px] text-[11px] font-semibold text-slate-400">Fri 25 Sep 2026</p>
+      <p className="absolute left-5 top-[100px] text-[11px] font-semibold text-slate-600">Fri 25 Sep 2026</p>
       <PunchRow dir="IN" time="09:32" kind="Biometric" where="eSSL · Gate 1" y={rowY.in25} />
       <PunchRow dir="OUT" time="18:41" kind="Web" where="Check out · office IP" y={rowY.out25} />
       <div className="absolute inset-x-5 rounded-xl bg-[#F4F3FE] p-3.5" style={{ top: 244 }}>
@@ -130,16 +130,16 @@ function RecordCard() {
         </div>
       </div>
       <div className="absolute inset-x-5 border-t border-dashed border-slate-200" style={{ top: rowY.in28 - 56 }} />
-      <p className="absolute left-5 text-[11px] font-semibold text-slate-400" style={{ top: rowY.in28 - 44 }}>
+      <p className="absolute left-5 text-[11px] font-semibold text-slate-600" style={{ top: rowY.in28 - 44 }}>
         Mon 28 Sep 2026 · today
       </p>
       <PunchRow dir="IN" time="09:12" kind="Mobile" where="Punch in · Hinjewadi geofence" y={rowY.in28} />
       <div className="absolute inset-x-5 flex items-center justify-between" style={{ top: rowY.in28 + 30 }}>
-        <span className="text-[11px] text-slate-500">Out · awaiting punch</span>
+        <span className="text-[11px] text-slate-600">Out · awaiting punch</span>
         <span className="rounded-full bg-[#ECFDF5] px-2 py-0.5 text-[10.5px] font-semibold text-[#047857]">Checked in</span>
       </div>
       <div className="absolute inset-x-5 bottom-5 rounded-xl border border-dashed border-slate-200 px-3 py-2.5">
-        <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">Also lands in the same record</p>
+        <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">Also lands in the same record</p>
         <div className="mt-1.5 flex gap-1.5">
           {["Regularization", "Admin entry", "Offline sync"].map((t) => (
             <span key={t} className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-semibold text-slate-600">{t}</span>
@@ -155,9 +155,9 @@ function MonthCard() {
     <Card className="p-5">
       <div className="flex items-baseline justify-between">
         <p className="text-[15px] font-bold text-ink">September 2026</p>
-        <p className="text-[11px] text-slate-400">Pune</p>
+        <p className="text-[11px] text-slate-600">Pune</p>
       </div>
-      <div className="mt-3 grid grid-cols-7 gap-1.5 text-center text-[10.5px] font-semibold text-slate-400">
+      <div className="mt-3 grid grid-cols-7 gap-1.5 text-center text-[10.5px] font-semibold text-slate-600">
         {["M", "T", "W", "T", "F", "S", "S"].map((d, i) => (
           <span key={i}>{d}</span>
         ))}
@@ -190,7 +190,7 @@ function MonthCard() {
           <b className="tnum ml-auto font-semibold text-ink">1</b>
         </span>
       </div>
-      <p className="mt-3 text-[11px] text-slate-500">
+      <p className="mt-3 text-[11px] text-slate-600">
         <b className="font-semibold text-[#5B45E8]">14 Sep</b> Ganesh Chaturthi · Pune calendar
       </p>
       <div className="mt-3 rounded-xl bg-[#FFF7ED] p-3 ring-1 ring-[#F59E0B]/30">

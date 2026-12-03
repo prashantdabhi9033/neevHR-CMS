@@ -36,7 +36,7 @@ function Lane({ label, owner, children }: { label: string; owner: string; childr
     <div className="flex border-t border-emerald-900/[0.07]" style={{ height: LANE_H }}>
       <div className="flex w-[142px] shrink-0 flex-col justify-center pr-3">
         <p className="text-[12px] font-semibold leading-tight text-ink">{label}</p>
-        <p className="text-[10.5px] text-slate-500">{owner}</p>
+        <p className="text-[10.5px] text-slate-600">{owner}</p>
       </div>
       <div className="relative" style={{ width: TRACK }}>
         {children}
@@ -82,7 +82,7 @@ export function ExitVisual() {
           <div>
             <Eyebrow>Separation · resignation</Eyebrow>
             <p className="mt-0.5 text-[18px] font-bold tracking-tight text-ink">Vikram Shah</p>
-            <p className="text-[12px] text-slate-500">Regional Sales Manager · Sales · EMP-0087</p>
+            <p className="text-[12px] text-slate-600">Regional Sales Manager · Sales · EMP-0087</p>
           </div>
         </div>
         <div className="flex gap-2.5">
@@ -93,7 +93,7 @@ export function ExitVisual() {
             ["Clearances", "4 / 4"],
           ].map(([k, v]) => (
             <Card key={k} className="px-3.5 py-2">
-              <p className="text-[10.5px] text-slate-500">{k}</p>
+              <p className="text-[10.5px] text-slate-600">{k}</p>
               <p className="tnum text-[13.5px] font-semibold text-ink">{v}</p>
             </Card>
           ))}
@@ -107,7 +107,7 @@ export function ExitVisual() {
             <div className="w-[142px] shrink-0" />
             <div className="relative h-6" style={{ width: TRACK }}>
               {ticks.map((t) => (
-                <span key={t.l} className="tnum absolute -translate-x-1/2 text-[10.5px] text-slate-400" style={{ left: px(t.d) }}>
+                <span key={t.l} className="tnum absolute -translate-x-1/2 text-[10.5px] text-slate-600" style={{ left: px(t.d) }}>
                   {t.l}
                 </span>
               ))}
@@ -171,7 +171,7 @@ export function ExitVisual() {
             </Lane>
           </div>
 
-          <div className="mt-1 flex gap-4 pl-[142px] text-[10.5px] text-slate-500">
+          <div className="mt-1 flex gap-4 pl-[142px] text-[10.5px] text-slate-600">
             <span className="flex items-center gap-1.5">
               <span className="h-3 w-0 border-l-2 border-dashed border-[#5B45E8]/60" /> Clearance dispatched 13 Oct · parallel
             </span>
@@ -188,7 +188,7 @@ export function ExitVisual() {
           <Card className="p-4">
             <p className="text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#5B45E8]">Full & final</p>
             <p className="tnum mt-1 text-[22px] font-bold text-[#15147B]">₹1,63,033</p>
-            <p className="text-[10.5px] text-slate-500">Net settlement · October F&F run</p>
+            <p className="text-[10.5px] text-slate-600">Net settlement · October F&F run</p>
             <ol className="mt-3 space-y-2 border-l-2 border-[#10B981]/40 pl-3 text-[11px]">
               {[
                 ["Computed", "22 Oct", "From the sealed worksheet"],
@@ -199,13 +199,13 @@ export function ExitVisual() {
                   <span className="absolute -left-[17px] top-[4px] h-2 w-2 rounded-full bg-[#10B981] ring-2 ring-white" />
                   <p className="flex justify-between gap-2">
                     <span className="font-semibold text-ink">{k}</span>
-                    <span className="tnum text-slate-500">{v}</span>
+                    <span className="tnum text-slate-600">{v}</span>
                   </p>
-                  <p className="text-[10.5px] text-slate-500">{who}</p>
+                  <p className="text-[10.5px] text-slate-600">{who}</p>
                 </li>
               ))}
             </ol>
-            <p className="mt-2.5 text-[10.5px] leading-snug text-slate-500">The approver who signs off cannot also settle.</p>
+            <p className="mt-2.5 text-[10.5px] leading-snug text-slate-600">The approver who signs off cannot also settle.</p>
           </Card>
 
           <div className="relative mt-4 h-[168px]">
@@ -216,7 +216,7 @@ export function ExitVisual() {
               <Letter title="Relieving letter" />
             </Paper>
           </div>
-          <p className="mt-1 text-[10.5px] text-slate-500">Generated from the exit record, filed to the vault.</p>
+          <p className="mt-1 text-[10.5px] text-slate-600">Generated from the exit record, filed to the vault.</p>
         </div>
       </div>
     </VisualStage>
@@ -233,7 +233,7 @@ function Letter({ title }: { title: string }) {
           <span key={i} className="block h-[3px] rounded bg-slate-200" style={{ width: `${w}%` }} />
         ))}
       </div>
-      <p className="mt-2 text-[10.5px] text-slate-500">Vikram Shah · 20 Oct 2026</p>
+      <p className="mt-2 text-[10.5px] text-slate-600">Vikram Shah · 20 Oct 2026</p>
     </>
   );
 }

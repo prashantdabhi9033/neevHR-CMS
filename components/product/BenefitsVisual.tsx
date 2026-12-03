@@ -66,7 +66,7 @@ function Wallet() {
           <span className="text-[#DAD9FA]">5 components picked</span>
           <span className="tnum text-white/60">₹{inr(CASH)} stays taxable cash</span>
         </div>
-        <p className="mt-3 text-[10.5px] text-white/50">Inside CTC · picks open in the FBP selection window</p>
+        <p className="mt-3 text-[10.5px] text-white/75">Inside CTC · picks open in the FBP selection window</p>
       </div>
     </div>
   );
@@ -77,7 +77,7 @@ function YearCard() {
     ["Declared for the year", "₹1,06,800", "text-ink"],
     ["Proofs verified", "₹25,800", "text-[#047857]"],
     ["Awaiting verification", "₹7,250", "text-[#B45309]"],
-    ["Still to claim", "₹73,750", "text-slate-500"],
+    ["Still to claim", "₹73,750", "text-slate-600"],
   ];
   const proofs: [string, string, "verified" | "submitted" | "declared"][] = [
     ["Meal card", "₹13,200", "verified"],
@@ -87,7 +87,7 @@ function YearCard() {
     ["Books & periodicals", "₹1,850", "submitted"],
     ["LTA", "No claim yet", "declared"],
   ];
-  const tone = { verified: "bg-[#ECFDF5] text-[#047857]", submitted: "bg-[#FFF4EA] text-[#B45309]", declared: "bg-slate-100 text-slate-500" };
+  const tone = { verified: "bg-[#ECFDF5] text-[#047857]", submitted: "bg-[#FFF4EA] text-[#B45309]", declared: "bg-slate-100 text-slate-600" };
   return (
     <Card className="p-5">
       <Eyebrow>Rohan Nair · FY 2026-27</Eyebrow>
@@ -96,7 +96,7 @@ function YearCard() {
         {stats.map(([k, v, c]) => (
           <div key={k} className="rounded-xl bg-slate-50 px-3 py-2.5">
             <p className={`tnum text-[18px] font-bold leading-none ${c}`}>{v}</p>
-            <p className="mt-1 text-[11px] text-slate-500">{k}</p>
+            <p className="mt-1 text-[11px] text-slate-600">{k}</p>
           </div>
         ))}
       </div>

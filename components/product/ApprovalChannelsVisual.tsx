@@ -12,7 +12,7 @@ function Message({ app, line, sub, children }: { app: string; line: string; sub:
     <Card className="px-4 py-3.5">
       <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#5B45E8]">{app}</p>
       <p className="mt-1.5 text-[14px] font-semibold leading-snug text-ink">{line}</p>
-      <p className="mt-0.5 text-[12px] text-slate-500">{sub}</p>
+      <p className="mt-0.5 text-[12px] text-slate-600">{sub}</p>
       <div className="mt-3 flex flex-wrap gap-1.5">{children}</div>
     </Card>
   );
@@ -55,7 +55,7 @@ export function ApprovalChannelsVisual() {
           ].map(([k, v]) => (
             <div key={k} className="rounded-lg bg-[#F7F7FB] px-3 py-2">
               <p className="font-semibold text-ink">{k}</p>
-              <p className="text-slate-500">{v}</p>
+              <p className="text-slate-600">{v}</p>
               <p className="mt-1 font-medium text-[#4A34D1]">Setup guide</p>
             </div>
           ))}

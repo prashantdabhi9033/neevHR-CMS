@@ -52,7 +52,7 @@ function ShiftChip({ c, swap }: { c: Cell; swap: boolean }) {
   const s = SHIFT[c];
   if (c === "O") {
     return (
-      <div className="flex h-full items-center justify-center rounded-lg border border-dashed border-slate-300 text-[10.5px] font-medium text-slate-400">
+      <div className="flex h-full items-center justify-center rounded-lg border border-dashed border-slate-300 text-[10.5px] font-medium text-slate-600">
         Off
       </div>
     );
@@ -116,14 +116,14 @@ export function RosteringVisual() {
 
       {/* Day header */}
       <div className="mt-6 grid items-end" style={{ gridTemplateColumns: COLS, columnGap: GAP }}>
-        <span className="text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">Team · 8</span>
+        <span className="text-[10.5px] font-semibold uppercase tracking-wider text-slate-600">Team · 8</span>
         {days.map((d, i) => (
-          <div key={d} className={`text-center ${i === SWAP_DAY ? "text-[#4A34D1]" : i > 4 ? "text-slate-400" : "text-slate-600"}`}>
+          <div key={d} className={`text-center ${i === SWAP_DAY ? "text-[#4A34D1]" : i > 4 ? "text-slate-600" : "text-slate-600"}`}>
             <p className="text-[10.5px] font-semibold uppercase tracking-wider">{d}</p>
             <p className="tnum text-[15px] font-bold leading-tight">{21 + i}</p>
           </div>
         ))}
-        <span className="pl-3 text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">Weekly hours</span>
+        <span className="pl-3 text-[10.5px] font-semibold uppercase tracking-wider text-slate-600">Weekly hours</span>
       </div>
 
       {/* Rows + swap overlay */}
@@ -135,7 +135,7 @@ export function RosteringVisual() {
                 <Avatar initials={p.ini} size={30} />
                 <div className="min-w-0">
                   <p className="truncate text-[12.5px] font-semibold text-ink">{p.name}</p>
-                  <p className="tnum text-[10.5px] text-slate-400">{p.code}</p>
+                  <p className="tnum text-[10.5px] text-slate-600">{p.code}</p>
                 </div>
               </div>
               {p.week.map((c, d) => (
@@ -179,7 +179,7 @@ export function RosteringVisual() {
       <div className="mt-4 grid items-center border-t border-[#15147B]/10 pt-3" style={{ gridTemplateColumns: COLS, columnGap: GAP }}>
         <div>
           <p className="text-[12px] font-semibold text-ink">Coverage</p>
-          <p className="text-[10.5px] text-slate-400">assigned / required</p>
+          <p className="text-[10.5px] text-slate-600">assigned / required</p>
         </div>
         {assigned.map((a, i) => (
           <span

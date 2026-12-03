@@ -117,18 +117,18 @@ function KudoCard({ k, big = false }: { k: Kudo; big?: boolean }) {
       <div className="flex gap-3">
         <Avatar initials={k.fi} size={big ? 38 : 32} />
         <div className="min-w-0 flex-1">
-          <p className="text-[12.5px] leading-snug text-slate-500">
+          <p className="text-[12.5px] leading-snug text-slate-600">
             <b className="font-semibold text-ink">{k.from}</b> → <b className="font-semibold text-ink">{k.to}</b>
           </p>
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             <span className={`rounded-md px-1.5 py-0.5 text-[10.5px] font-semibold ring-1 ${k.tone}`}>{k.badge}</span>
-            {k.period && <span className="text-[11px] text-slate-400">{k.period}</span>}
+            {k.period && <span className="text-[11px] text-slate-600">{k.period}</span>}
           </div>
           <p className={`mt-2 leading-relaxed text-ink ${big ? "text-[14px]" : "text-[12.5px]"}`}>{k.note}</p>
         </div>
       </div>
       <div className="mt-3 flex items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
-        <span className="text-[10.5px] text-slate-400">
+        <span className="text-[10.5px] text-slate-600">
           {k.when} · {k.vis}
         </span>
         <span className="flex items-center gap-1">
@@ -143,7 +143,7 @@ function KudoCard({ k, big = false }: { k: Kudo; big?: boolean }) {
               {r.n}
             </span>
           ))}
-          <span className="grid h-[22px] w-[22px] place-items-center rounded-full border border-dashed border-slate-300 text-[12px] leading-none text-slate-400">+</span>
+          <span className="grid h-[22px] w-[22px] place-items-center rounded-full border border-dashed border-slate-300 text-[12px] leading-none text-slate-600">+</span>
         </span>
       </div>
     </Card>
@@ -161,12 +161,12 @@ const path = series.map((v, i) => `${i ? "L" : "M"} ${cx(i)} ${cy(v)}`).join(" "
 function Enps() {
   return (
     <Card className="p-4">
-      <p className="text-[11px] font-semibold text-slate-500">eNPS · monthly pulse</p>
+      <p className="text-[11px] font-semibold text-slate-600">eNPS · monthly pulse</p>
       <div className="mt-1 flex items-baseline gap-2">
         <span className="tnum text-[30px] font-bold leading-none text-[#15147B]">+42</span>
         <span className="tnum text-[11.5px] font-semibold text-emerald-600">+4 vs Aug</span>
       </div>
-      <p className="tnum mt-1 text-[10.5px] text-slate-500">promoters 60% · detractors 18%</p>
+      <p className="tnum mt-1 text-[10.5px] text-slate-600">promoters 60% · detractors 18%</p>
       <svg width={CW} height={CH + 18} viewBox={`0 0 ${CW} ${CH + 18}`} className="mt-2" role="img" aria-label="eNPS from +22 in April to +42 in September">
         {[10, 30, 50].map((g) => (
           <line key={g} x1={0} x2={CW} y1={cy(g)} y2={cy(g)} stroke="#E2E8F0" strokeDasharray="3 4" />
@@ -227,10 +227,10 @@ export function EngagementVisual() {
               ["Announcement reach", "91%", "average read rate"],
             ].map(([k, v, sub]) => (
               <div key={k} className="py-3">
-                <p className="text-[11px] font-semibold text-slate-500">{k}</p>
+                <p className="text-[11px] font-semibold text-slate-600">{k}</p>
                 <div className="mt-0.5 flex items-baseline justify-between">
                   <span className="tnum text-[22px] font-bold leading-tight text-ink">{v}</span>
-                  <span className="text-[10.5px] text-slate-400">{sub}</span>
+                  <span className="text-[10.5px] text-slate-600">{sub}</span>
                 </div>
               </div>
             ))}

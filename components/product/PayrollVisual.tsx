@@ -61,7 +61,7 @@ function RunCard() {
         <div>
           <Eyebrow>September 2026 run</Eyebrow>
           <p className="mt-1 text-[20px] font-bold tracking-tight text-ink">Aikyora Pvt Ltd</p>
-          <p className="text-[12px] text-slate-500">201 employees · pay date 30 Sep 2026</p>
+          <p className="text-[12px] text-slate-600">201 employees · pay date 30 Sep 2026</p>
         </div>
         <span className="rounded-full bg-[#FFF4EA] px-2.5 py-1 text-[11px] font-semibold text-[#B45309]">Approve</span>
       </div>
@@ -84,7 +84,7 @@ function RunCard() {
             <span key={i} className={`h-2 flex-1 rounded-full ${i === 11 ? "bg-[#F59E0B]" : "bg-[#10B981]"}`} />
           ))}
         </div>
-        <p className="mt-2 text-[11px] text-slate-500">17 passed · 1 reviewed: new joiner paid 12 of 30 days</p>
+        <p className="mt-2 text-[11px] text-slate-600">17 passed · 1 reviewed: new joiner paid 12 of 30 days</p>
       </div>
       <div className="mt-5 flex gap-2">
         <span className="flex-1 rounded-xl bg-[#15147B] py-2.5 text-center text-[13px] font-semibold text-white">Approve run</span>
@@ -101,7 +101,7 @@ function Artifact({ kind, name, meta, children }: { kind: string; name: string; 
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-3">
           <p className="truncate text-[13px] font-semibold text-ink">{name}</p>
-          <p className="shrink-0 text-[10.5px] text-slate-400">{meta}</p>
+          <p className="shrink-0 text-[10.5px] text-slate-600">{meta}</p>
         </div>
         <div className="mt-2">{children}</div>
       </div>
@@ -109,7 +109,7 @@ function Artifact({ kind, name, meta, children }: { kind: string; name: string; 
   );
 }
 
-const mono = "font-mono text-[10.5px] leading-[1.55] text-slate-500";
+const mono = "font-mono text-[10.5px] leading-[1.55] text-slate-600";
 
 export function PayrollVisual() {
   return (
@@ -139,9 +139,9 @@ export function PayrollVisual() {
         <div className="flex flex-col" style={{ gap: OUT_GAP }}>
           <Artifact kind="PDF" name="Payslips · 201" meta="Ishita Gandhi">
             <div className="grid grid-cols-3 gap-2 text-[11px]">
-              <span className="text-slate-500">Gross <b className="tnum block text-ink">₹1,35,000</b></span>
-              <span className="text-slate-500">Deductions <b className="tnum block text-ink">₹18,340</b></span>
-              <span className="text-slate-500">Net pay <b className="tnum block text-[#15147B]">₹1,16,660</b></span>
+              <span className="text-slate-600">Gross <b className="tnum block text-ink">₹1,35,000</b></span>
+              <span className="text-slate-600">Deductions <b className="tnum block text-ink">₹18,340</b></span>
+              <span className="text-slate-600">Net pay <b className="tnum block text-[#15147B]">₹1,16,660</b></span>
             </div>
           </Artifact>
           <Artifact kind="NEFT" name="HDFC_SAL_SEP2026.csv" meta="201 transfers">
@@ -154,7 +154,7 @@ export function PayrollVisual() {
           </Artifact>
           <Artifact kind="TDS" name="TDS challan · Sep 2026" meta="due 07 Oct 2026">
             <div className="flex items-center justify-between text-[11px]">
-              <span className="text-slate-500">TDS on salaries · 201 deductees</span>
+              <span className="text-slate-600">TDS on salaries · 201 deductees</span>
               <span className="tnum font-semibold text-ink">₹12,88,600</span>
             </div>
           </Artifact>

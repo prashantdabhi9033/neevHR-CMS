@@ -97,10 +97,10 @@ export function TimesheetsVisual() {
           </div>
         </div>
         <div className="flex items-baseline gap-5 pb-1">
-          <p className="text-[12px] text-slate-500">
+          <p className="text-[12px] text-slate-600">
             Total <b className="tnum text-[22px] font-bold text-ink">{TOTAL} h</b>
           </p>
-          <p className="text-[12px] text-slate-500">
+          <p className="text-[12px] text-slate-600">
             Billable <b className="tnum text-[22px] font-bold text-[#15147B]">{billable} h</b>
             <span className="tnum ml-1 text-[12px]">· 82.5%</span>
           </p>
@@ -144,13 +144,13 @@ export function TimesheetsVisual() {
                 <Card className={`flex-1 px-3.5 py-2.5 ${s.state === "active" ? "ring-2 ring-[#10B981]" : ""}`}>
                   <div className="flex items-baseline justify-between">
                     <p className="text-[13px] font-semibold text-ink">{s.name}</p>
-                    <p className="tnum text-[10.5px] text-slate-400">{s.when}</p>
+                    <p className="tnum text-[10.5px] text-slate-600">{s.when}</p>
                   </div>
-                  <p className="text-[11px] text-slate-500">{s.note}</p>
+                  <p className="text-[11px] text-slate-600">{s.note}</p>
                 </Card>
               </div>
             ))}
-            <p className="mt-1 rounded-xl bg-white/70 px-3.5 py-2.5 text-[11px] leading-snug text-slate-500 ring-1 ring-[#15147B]/[0.06]">
+            <p className="mt-1 rounded-xl bg-white/70 px-3.5 py-2.5 text-[11px] leading-snug text-slate-600 ring-1 ring-[#15147B]/[0.06]">
               A rejected sheet goes back to <b className="font-semibold text-ink">Draft</b> for revision, never lost.
             </p>
           </div>

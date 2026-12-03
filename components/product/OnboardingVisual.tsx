@@ -58,8 +58,8 @@ function TaskRow({ t }: { t: Task }) {
         <Tick state={t.state} />
       </span>
       <div className="min-w-0 flex-1">
-        <p className={`text-[11.5px] leading-tight ${t.state === "done" ? "text-slate-500" : "font-medium text-ink"}`}>{t.label}</p>
-        {t.note && <p className="text-[10.5px] leading-tight text-slate-400">{t.note}</p>}
+        <p className={`text-[11.5px] leading-tight ${t.state === "done" ? "text-slate-600" : "font-medium text-ink"}`}>{t.label}</p>
+        {t.note && <p className="text-[10.5px] leading-tight text-slate-600">{t.note}</p>}
       </div>
       <span className={`shrink-0 rounded px-1.5 py-px text-[10px] font-semibold ${OWNER[t.owner]}`}>{t.owner}</span>
     </li>
@@ -187,7 +187,7 @@ export function OnboardingVisual() {
           <div>
             <Eyebrow>Joining journey</Eyebrow>
             <p className="mt-0.5 text-[19px] font-bold tracking-tight text-ink">Khushi Trivedi</p>
-            <p className="text-[12px] text-slate-500">Executive · Sales · Pune · joins 01 Oct 2026</p>
+            <p className="text-[12px] text-slate-600">Executive · Sales · Pune · joins 01 Oct 2026</p>
           </div>
         </div>
         <div className="flex items-center gap-4">
@@ -204,7 +204,7 @@ export function OnboardingVisual() {
               <p className="tnum text-[13px] font-semibold text-ink">
                 {doneCount} of {all.length} tasks
               </p>
-              <p className="text-[11px] text-slate-500">Pre-join readiness 6 / 8</p>
+              <p className="text-[11px] text-slate-600">Pre-join readiness 6 / 8</p>
             </div>
           </Card>
         </div>
@@ -215,7 +215,7 @@ export function OnboardingVisual() {
 
         <div className="absolute left-0" style={{ bottom: `calc(100% - ${TOP}px)`, width: 200 }}>
           <Stop when="12 Sep 2026" title="Offer accepted">
-            <p className="text-[11px] leading-snug text-slate-500">Hired from the Sales Executive requisition. The onboarding case opens with the offer&apos;s details.</p>
+            <p className="text-[11px] leading-snug text-slate-600">Hired from the Sales Executive requisition. The onboarding case opens with the offer&apos;s details.</p>
             <span className={`mt-2 inline-block rounded px-1.5 py-px text-[10px] font-semibold ${OWNER.HR}`}>HR</span>
           </Stop>
         </div>
@@ -258,7 +258,7 @@ export function OnboardingVisual() {
               ))}
             </ul>
           </Stop>
-          <p className="mt-3 px-1 text-[11px] leading-snug text-slate-500">
+          <p className="mt-3 px-1 text-[11px] leading-snug text-slate-600">
             Overdue blocking tasks can be chased from the list; every owner sees only their own queue.
           </p>
         </div>

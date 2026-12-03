@@ -91,7 +91,8 @@ export default function HomePage() {
     applicationSubCategory: "Human Resource Management Software",
     operatingSystem: "Web",
     description: site.description,
-    areaServed: { "@type": "Country", name: "India" },
+    // countriesSupported is the SoftwareApplication property; areaServed is not valid here (validator.schema.org).
+    countriesSupported: "IN",
     inLanguage: "en-IN",
     publisher: { "@id": `${site.url}/#organization` },
     featureList: [
@@ -244,8 +245,8 @@ export default function HomePage() {
           </Reveal>
           <ol className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {implementationSteps.map((s, i) => (
-              <Reveal key={s.title} delay={i * 60}>
-                <li className="relative h-full rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)]">
+              <Reveal as="li" key={s.title} delay={i * 60}>
+                <div className="relative h-full rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)]">
                   <span className="text-xs font-semibold uppercase tracking-wider text-accent-dark">
                     {s.week}
                   </span>
@@ -260,7 +261,7 @@ export default function HomePage() {
                   <p className="mt-3 text-sm leading-relaxed text-body">
                     {s.body}
                   </p>
-                </li>
+                </div>
               </Reveal>
             ))}
           </ol>

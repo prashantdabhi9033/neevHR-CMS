@@ -54,7 +54,7 @@ function DeptBlock({ d, lens }: { d: (typeof depts)[number]; lens?: [number, num
     <Card className="p-4">
       <div className="flex items-baseline justify-between">
         <p className="text-[13.5px] font-semibold text-ink">{d.name}</p>
-        <p className="tnum text-[12px] text-slate-500">
+        <p className="tnum text-[12px] text-slate-600">
           <b className="text-ink">{d.filled}</b> / {total} seats filled
         </p>
       </div>
@@ -77,7 +77,7 @@ function DeptBlock({ d, lens }: { d: (typeof depts)[number]; lens?: [number, num
           />
         )}
       </div>
-      <p className="tnum mt-2.5 text-[10.5px] text-slate-500">
+      <p className="tnum mt-2.5 text-[10.5px] text-slate-600">
         {d.notice} on notice · {d.open} open{d.frozen ? ` · ${d.frozen} frozen` : ""}
       </p>
     </Card>
@@ -114,7 +114,7 @@ function ZoomSeat({ z }: { z: (typeof zoom)[number] }) {
         )}
       </div>
       <p className="tnum mt-1 text-[10.5px] font-semibold text-ink">{z.code}</p>
-      <p className={`text-[10.5px] ${z.state === "notice" ? "text-[#B45309]" : "text-slate-500"}`}>{z.note}</p>
+      <p className={`text-[10.5px] ${z.state === "notice" ? "text-[#B45309]" : "text-slate-600"}`}>{z.note}</p>
     </div>
   );
 }
@@ -132,7 +132,7 @@ export function PositionsVisual() {
         <div>
           <Eyebrow>Establishment · Aikyora Pvt Ltd</Eyebrow>
           <p className="mt-1 text-[20px] font-bold tracking-tight text-ink">216 approved seats</p>
-          <p className="tnum text-[12px] text-slate-500">201 filled · 12 open · 3 frozen · vacancy 5.6%</p>
+          <p className="tnum text-[12px] text-slate-600">201 filled · 12 open · 3 frozen · vacancy 5.6%</p>
         </div>
         <div className="flex gap-4 text-[11px] text-slate-600">
           {(
@@ -163,14 +163,14 @@ export function PositionsVisual() {
                 ["Filled", "bg-[#EEEAFE] text-[#4A34D1]"],
                 ["On notice", "bg-amber-50 text-amber-800"],
                 ["Frozen", "bg-slate-100 text-slate-600"],
-                ["Closed", "bg-slate-100 text-slate-500"],
+                ["Closed", "bg-slate-100 text-slate-600"],
               ].map(([l, c]) => (
                 <span key={l} className={`rounded px-1.5 py-0.5 ${c}`}>
                   {l}
                 </span>
               ))}
             </div>
-            <p className="mt-2 text-[10.5px] leading-snug text-slate-500">Freeze puts an open seat on budget hold; unfreeze reopens it.</p>
+            <p className="mt-2 text-[10.5px] leading-snug text-slate-600">Freeze puts an open seat on budget hold; unfreeze reopens it.</p>
           </Card>
         </div>
         <div className="flex flex-col gap-5">
@@ -186,7 +186,7 @@ export function PositionsVisual() {
           </svg>
           <Card className="mt-[40px] p-4">
             <p className="text-[12.5px] font-semibold text-ink">Sales · last row</p>
-            <p className="text-[10.5px] text-slate-500">Budgeted seat by seat, whoever holds it</p>
+            <p className="text-[10.5px] text-slate-600">Budgeted seat by seat, whoever holds it</p>
             <div className="mt-3 grid grid-cols-3 gap-x-2 gap-y-3">
               {zoom.map((z) => (
                 <ZoomSeat key={z.code} z={z} />
@@ -217,7 +217,7 @@ export function PositionsVisual() {
                 ["Pipeline", "9 candidates"],
               ].map(([k, v]) => (
                 <p key={k} className="flex justify-between gap-2">
-                  <span className="text-slate-500">{k}</span>
+                  <span className="text-slate-600">{k}</span>
                   <span className="tnum font-medium text-ink">{v}</span>
                 </p>
               ))}

@@ -23,7 +23,7 @@ export function DevelopmentPlanVisual() {
           <Avatar initials="RS" size={44} />
           <div className="min-w-0 flex-1">
             <p className="text-[17px] font-bold leading-tight text-ink">Rohan Shah</p>
-            <p className="text-[12.5px] text-slate-500">Assistant Manager, Operations · FY 2026-27 plan</p>
+            <p className="text-[12.5px] text-slate-600">Assistant Manager, Operations · FY 2026-27 plan</p>
           </div>
           <span className="rounded-full bg-[#E4F1E9] px-3 py-1 text-[12px] font-semibold text-[#1F7A4D]">Approved by manager</span>
         </div>
@@ -40,7 +40,7 @@ export function DevelopmentPlanVisual() {
           <Card key={t} className="px-4 py-3">
             <p className="text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#5B45E8]">{k}</p>
             <p className="mt-0.5 text-[14px] font-semibold text-ink">{t}</p>
-            <p className="mt-0.5 text-[11.5px] text-slate-500">{s}</p>
+            <p className="mt-0.5 text-[11.5px] text-slate-600">{s}</p>
           </Card>
         ))}
       </div>
@@ -54,7 +54,7 @@ export function DevelopmentPlanVisual() {
                 <span className="mr-2 rounded bg-[#EEEAFE] px-1.5 py-0.5 text-[10.5px] font-semibold text-[#15147B]">{a.type}</span>
                 {a.title}
               </p>
-              <p className="tnum shrink-0 text-[11.5px] text-slate-500">Due {a.due}</p>
+              <p className="tnum shrink-0 text-[11.5px] text-slate-600">Due {a.due}</p>
             </div>
             <div className="mt-1.5 flex items-center gap-2">
               <div className="h-[7px] flex-1 overflow-hidden rounded-full bg-[#EDEDF4]">

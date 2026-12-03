@@ -20,6 +20,7 @@ export function NumberField({
         <span className="pl-3 text-sm text-muted">{suffix}</span>
         <input
           inputMode="numeric"
+          aria-label={label}
           value={value}
           onChange={(e) => onChange(e.target.value.replace(/[^0-9.]/g, ""))}
           className="h-11 w-full rounded-xl bg-transparent px-2 text-sm text-ink outline-none"

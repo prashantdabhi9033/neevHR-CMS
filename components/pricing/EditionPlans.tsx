@@ -70,7 +70,7 @@ function FeatureRow({ f, edition }: { f: Item; edition: string }) {
           {f.desc}
           {f.href && (
             <Link href={f.href} className="mt-1.5 flex items-center gap-1 text-xs font-semibold text-brand hover:underline">
-              Learn more <Icon name="arrow" className="h-3.5 w-3.5" />
+              Learn more<span className="sr-only"> about {f.name}</span> <Icon name="arrow" className="h-3.5 w-3.5" />
             </Link>
           )}
         </div>

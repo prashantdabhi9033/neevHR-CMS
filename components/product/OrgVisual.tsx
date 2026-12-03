@@ -29,7 +29,7 @@ function PersonNode({ initials, name, role, reports, pos, root = false, target =
       <Avatar initials={initials} size={36} />
       <div className="min-w-0">
         <p className="truncate text-[13px] font-semibold text-ink">{name}</p>
-        <p className="truncate text-[11px] text-slate-500">{role}</p>
+        <p className="truncate text-[11px] text-slate-600">{role}</p>
         <span className="tnum mt-1 inline-block rounded-md bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-semibold text-slate-600">{reports}</span>
       </div>
     </div>
@@ -46,7 +46,7 @@ function Mgr({ name, role, pos, kind = "person" }: { name: string; role: string;
   return (
     <div className={`absolute w-[150px] rounded-xl border px-3 py-2 ${look}`} style={{ ...pos, height: MGR_H }}>
       <p className={`truncate text-[12px] font-semibold ${kind === "open" ? "text-[#B45309]" : kind === "drop" ? "text-[#4A34D1]" : "text-ink"}`}>{name}</p>
-      <p className={`truncate text-[10.5px] ${kind === "open" ? "text-[#B45309]/80" : kind === "drop" ? "text-[#4A34D1]/80" : "text-slate-500"}`}>{role}</p>
+      <p className={`truncate text-[10.5px] ${kind === "open" ? "text-[#B45309]/80" : kind === "drop" ? "text-[#4A34D1]/80" : "text-slate-600"}`}>{role}</p>
     </div>
   );
 }
@@ -136,7 +136,7 @@ export function OrgVisual() {
             <Avatar initials="NR" size={30} />
             <div className="min-w-0">
               <p className="text-[12.5px] font-semibold text-ink">Nikhil Rao</p>
-              <p className="text-[10.5px] text-slate-500">Pre-sales lead · 3 reports</p>
+              <p className="text-[10.5px] text-slate-600">Pre-sales lead · 3 reports</p>
             </div>
           </div>
           <svg className="absolute -bottom-4 right-3" width="18" height="22" viewBox="0 0 18 22" aria-hidden>
@@ -151,7 +151,7 @@ export function OrgVisual() {
             ["4.2", "avg span"],
             ["26", "open seats"],
           ].map(([v, l]) => (
-            <p key={l} className="text-[11px] text-slate-500">
+            <p key={l} className="text-[11px] text-slate-600">
               <b className="tnum mr-1 text-[14px] text-ink">{v}</b>
               {l}
             </p>

@@ -94,19 +94,19 @@ function LoanCard() {
       <div className="mt-3 flex items-baseline gap-2 rounded-xl bg-[#F4F3FE] px-3 py-2">
         <span className="text-[11px] font-semibold text-[#4A34D1]">EMI</span>
         <span className="tnum text-[18px] font-bold text-[#15147B]">₹{inr(EMI)}</span>
-        <span className="text-[11px] text-slate-500">/ month</span>
+        <span className="text-[11px] text-slate-600">/ month</span>
       </div>
       <div className="mt-3 space-y-1.5">
         {rows.map(([k, v]) => (
           <div key={k} className="flex justify-between gap-3 text-[11.5px]">
-            <span className="text-slate-500">{k}</span>
+            <span className="text-slate-600">{k}</span>
             <span className="tnum text-right font-medium text-ink">{v}</span>
           </div>
         ))}
       </div>
       <div className="mt-3.5">
         <div className="flex justify-between text-[11px]">
-          <span className="text-slate-500">Paid 1 of 12</span>
+          <span className="text-slate-600">Paid 1 of 12</span>
           <span className="tnum font-semibold text-[#047857]">₹7,885 principal</span>
         </div>
         <div className="mt-1.5 flex gap-[3px]">
@@ -129,9 +129,9 @@ function PayslipSlice() {
     <Paper rotate={-2} className="p-4">
       <div className="flex items-baseline justify-between">
         <p className="text-[12.5px] font-bold text-ink">Payslip · Sep 2026</p>
-        <p className="text-[10.5px] text-slate-400">Rohan Nair · AIK071</p>
+        <p className="text-[10.5px] text-slate-600">Rohan Nair · AIK071</p>
       </div>
-      <p className="mt-2.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">Deductions</p>
+      <p className="mt-2.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">Deductions</p>
       <div className="mt-1 space-y-1">
         {ded.map(([k, v, hi]) => (
           <div key={k} className={`flex justify-between rounded px-1.5 py-0.5 text-[11.5px] ${hi ? "bg-[#FFF4EA] font-semibold text-[#B45309]" : "text-slate-600"}`}>
@@ -144,11 +144,11 @@ function PayslipSlice() {
         <span>Net pay</span>
         <span className="tnum">₹33,755</span>
       </div>
-      <p className="mt-2.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">Loan details</p>
+      <p className="mt-2.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">Loan details</p>
       <div className="mt-1 grid grid-cols-3 gap-1 text-[10.5px]">
-        <span className="text-slate-400">Principal</span>
-        <span className="text-slate-400">EMI</span>
-        <span className="text-slate-400">Balance</span>
+        <span className="text-slate-600">Principal</span>
+        <span className="text-slate-600">EMI</span>
+        <span className="text-slate-600">Balance</span>
         <span className="tnum font-semibold text-ink">1,00,000</span>
         <span className="tnum font-semibold text-ink">8,885</span>
         <span className="tnum font-semibold text-ink">92,115</span>

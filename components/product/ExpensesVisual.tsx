@@ -14,12 +14,12 @@ function Receipt() {
   return (
     <Paper rotate={-4} className="px-5 pb-5 pt-4">
       <p className="whitespace-nowrap text-center text-[12.5px] font-bold text-ink">HARBOUR CREST HOTEL</p>
-      <p className="text-center text-[10.5px] text-slate-400">Fort, Mumbai</p>
-      <p className="text-center text-[10.5px] text-slate-400">GSTIN 27AAB•••••1Z5</p>
-      <p className="mt-3 border-y border-dashed border-slate-300 py-1.5 text-center text-[10.5px] font-semibold uppercase tracking-[0.2em] text-slate-500">
+      <p className="text-center text-[10.5px] text-slate-600">Fort, Mumbai</p>
+      <p className="text-center text-[10.5px] text-slate-600">GSTIN 27AAB•••••1Z5</p>
+      <p className="mt-3 border-y border-dashed border-slate-300 py-1.5 text-center text-[10.5px] font-semibold uppercase tracking-[0.2em] text-slate-600">
         Tax invoice
       </p>
-      <div className="mt-2 space-y-0.5 font-mono text-[10.5px] text-slate-500">
+      <div className="mt-2 space-y-0.5 font-mono text-[10.5px] text-slate-600">
         <p>Guest: RUPAL SHARMA</p>
         <p>19 Aug to 21 Aug 2026</p>
       </div>
@@ -56,7 +56,7 @@ function Check({ ok, title, sub }: { ok: boolean; title: string; sub: string }) 
       </span>
       <div>
         <p className={`text-[12px] font-semibold ${ok ? "text-ink" : "text-[#92400E]"}`}>{title}</p>
-        <p className="text-[11px] text-slate-500">{sub}</p>
+        <p className="text-[11px] text-slate-600">{sub}</p>
       </div>
     </div>
   );
@@ -70,11 +70,11 @@ function ClaimCard() {
         <div>
           <Eyebrow>Claim · Accommodation</Eyebrow>
           <p className="mt-1 whitespace-nowrap text-[15px] font-bold text-ink">Hotel, Mumbai · 2 nights</p>
-          <p className="text-[11px] text-slate-500">Rupal Sharma · statutory audit · 21 Aug 2026</p>
+          <p className="text-[11px] text-slate-600">Rupal Sharma · statutory audit · 21 Aug 2026</p>
         </div>
         <span className="tnum text-[18px] font-bold text-ink">₹6,800</span>
       </div>
-      <p className="mt-4 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">Policy checks</p>
+      <p className="mt-4 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">Policy checks</p>
       <div className="mt-2.5 space-y-3">
         <Check ok title="Receipt attached" sub="Tax invoice · required above ₹500" />
         <Check ok title="Within submission window" sub="Submitted 22 Aug · 1 day after, window 30 days" />

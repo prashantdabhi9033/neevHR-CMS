@@ -38,18 +38,18 @@ export function PoshVisual() {
             {members.map(([n, r]) => (
               <li key={n} className="flex items-center justify-between gap-3 text-[12.5px]">
                 <span className="text-ink">{n}</span>
-                <span className="text-slate-500">{r}</span>
+                <span className="text-slate-600">{r}</span>
               </li>
             ))}
           </ul>
           <span className="mt-4 inline-block rounded-lg bg-[#15147B] px-3.5 py-1.5 text-[12.5px] font-semibold text-white">Make a complaint</span>
-          <p className="mt-3 text-[11.5px] leading-snug text-slate-500">If your complaint cannot go to this committee, the page shows your district&apos;s Local Committee.</p>
+          <p className="mt-3 text-[11.5px] leading-snug text-slate-600">If your complaint cannot go to this committee, the page shows your district&apos;s Local Committee.</p>
         </Card>
         <div className="space-y-3">
           <Card className="overflow-hidden">
             <p className="px-4 pt-3.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#5B45E8]">The committee only</p>
             <table className="mt-1.5 w-full text-left text-[12.5px]">
-              <thead className="text-[11px] font-semibold text-slate-500">
+              <thead className="text-[11px] font-semibold text-slate-600">
                 <tr>
                   {["Case", "Stage", "Next date"].map((h) => (
                     <th key={h} className="px-4 py-1.5">{h}</th>
@@ -77,7 +77,7 @@ export function PoshVisual() {
                 </li>
               ))}
             </ol>
-            <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-slate-500">Every read is recorded. Annual report: counts with no names.</p>
+            <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-slate-600">Every read is recorded. Annual report: counts with no names.</p>
           </Card>
         </div>
       </div>

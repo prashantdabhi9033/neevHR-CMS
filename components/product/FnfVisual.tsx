@@ -58,8 +58,8 @@ function Row({ l, sign = "" }: { l: Line; sign?: string }) {
   return (
     <>
       <div className={`${PAD} flex items-baseline justify-between gap-4 py-[5px] text-[12px]`}>
-        <span className={l.muted ? "text-slate-400" : "text-slate-700"}>{l.label}</span>
-        <span className={`tnum shrink-0 ${l.muted ? "text-slate-400" : "text-ink"}`}>
+        <span className={l.muted ? "text-slate-600" : "text-slate-700"}>{l.label}</span>
+        <span className={`tnum shrink-0 ${l.muted ? "text-slate-600" : "text-ink"}`}>
           {sign}₹{l.amount}
         </span>
       </div>
@@ -104,7 +104,7 @@ export function FnfVisual() {
         <Paper rotate={-3} className="absolute left-5 top-0 px-7 py-4" style={{ width: PAPER_W - 30 }}>
           <div className="flex items-baseline justify-between">
             <p className="text-[12px] font-bold text-[#15147B]">Relieving Letter</p>
-            <p className="text-[10.5px] text-slate-400">Aikyora Pvt Ltd</p>
+            <p className="text-[10.5px] text-slate-600">Aikyora Pvt Ltd</p>
           </div>
           <div className="mt-2 space-y-1.5 pb-10">
             {[96, 88, 92].map((w, i) => (
@@ -120,13 +120,13 @@ export function FnfVisual() {
 
           <div className="relative grid" style={{ gridTemplateColumns: `${PAPER_W}px 1fr` }}>
             <div className={`${PAD} pt-6`}>
-              <p className="text-[11px] font-semibold text-slate-500">Aikyora Pvt Ltd</p>
+              <p className="text-[11px] font-semibold text-slate-600">Aikyora Pvt Ltd</p>
               <p className="mt-1 text-[20px] font-bold tracking-tight text-ink">Full & final settlement</p>
-              <p className="text-[11.5px] text-slate-500">Last working day 20 Oct 2026</p>
+              <p className="text-[11.5px] text-slate-600">Last working day 20 Oct 2026</p>
               <div className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1 border-y border-slate-100 py-2.5">
                 {identity.map(([k, v]) => (
                   <p key={k} className="flex justify-between gap-2 text-[11px]">
-                    <span className="text-slate-400">{k}</span>
+                    <span className="text-slate-600">{k}</span>
                     <span className="text-right font-medium text-ink">{v}</span>
                   </p>
                 ))}
@@ -161,7 +161,7 @@ export function FnfVisual() {
                   <span className="text-[12px] font-semibold text-ink">Net settlement</span>
                   <span className="tnum text-[22px] font-bold text-[#15147B]">₹1,63,033</span>
                 </div>
-                <p className="text-[10.5px] text-slate-500">Settled 30 Oct 2026 · payroll period Oct 2026</p>
+                <p className="text-[10.5px] text-slate-600">Settled 30 Oct 2026 · payroll period Oct 2026</p>
               </div>
             </div>
             <div className="flex items-center pt-4">
@@ -169,7 +169,7 @@ export function FnfVisual() {
             </div>
 
             <div className={`${PAD} pb-6 pt-3`}>
-              <p className="text-[10.5px] leading-snug text-slate-400">
+              <p className="text-[10.5px] leading-snug text-slate-600">
                 This is a computer-generated statement and does not require a signature.
               </p>
             </div>

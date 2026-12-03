@@ -36,7 +36,7 @@ function MiniMonth({ index }: { index: number }) {
     <div>
       <p className="mb-1 flex items-baseline justify-between text-[11.5px] font-bold text-ink">
         {MONTHS[index]}
-        <span className="text-[10.5px] font-medium text-slate-400">{year}</span>
+        <span className="text-[10.5px] font-medium text-slate-600">{year}</span>
       </p>
       <div className="grid grid-cols-7 gap-y-[1px] text-center">
         {cells.map((d, i) => {
@@ -47,7 +47,7 @@ function MiniMonth({ index }: { index: number }) {
             <span
               key={i}
               className={`tnum mx-auto grid h-[18px] w-[18px] place-items-center rounded-full text-[10.5px] leading-none ${
-                h ? "font-bold text-white" : weekend ? "text-slate-300" : past ? "text-slate-400" : "text-slate-600"
+                h ? "font-bold text-white" : weekend ? "text-slate-500" : past ? "text-slate-600" : "text-slate-600"
               }`}
               style={h ? { background: DOT[h.kind] } : undefined}
             >
@@ -76,7 +76,7 @@ function LocList({ title, count, rows, active }: { title: string; count: string;
   return (
     <div className={`rounded-xl p-3 ${active ? "bg-white ring-2 ring-[#E88938]" : "bg-white/60 ring-1 ring-slate-200"}`}>
       <p className="text-[12px] font-semibold text-ink">{title}</p>
-      <p className="text-[10.5px] text-slate-400">{count}</p>
+      <p className="text-[10.5px] text-slate-600">{count}</p>
       <div className="mt-1.5 space-y-1">
         {rows.map(([d, n]) => (
           <p key={d + n} className="flex gap-2 text-[11px] text-slate-600">
@@ -114,7 +114,7 @@ export function HolidaysVisual() {
               {["Pune", "Bengaluru", "Ahmedabad", "All locations"].map((l, i) => (
                 <span
                   key={l}
-                  className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${i === 0 ? "bg-[#15147B] text-white" : "bg-slate-100 text-slate-500"}`}
+                  className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${i === 0 ? "bg-[#15147B] text-white" : "bg-slate-100 text-slate-600"}`}
                 >
                   {l}
                 </span>

@@ -37,13 +37,13 @@ export function DisciplinaryVisual() {
         {cards.map(([k, v]) => (
           <div key={k} className="flex-1 rounded-xl bg-white px-3.5 py-2.5 shadow-[0_1px_2px_rgba(15,23,42,0.06)]">
             <p className="tnum text-[20px] font-bold leading-none text-ink">{v}</p>
-            <p className="mt-1 text-[11px] text-slate-500">{k}</p>
+            <p className="mt-1 text-[11px] text-slate-600">{k}</p>
           </div>
         ))}
       </div>
       <Card className="mt-3 overflow-hidden">
         <table className="w-full text-left text-[12.5px]">
-          <thead className="bg-[#FAFAFC] text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+          <thead className="bg-[#FAFAFC] text-[11px] font-semibold uppercase tracking-wide text-slate-600">
             <tr>
               {["Case", "Employee", "Department", "Category", "Severity", "Stage"].map((h) => (
                 <th key={h} className="px-3.5 py-2">{h}</th>
@@ -75,7 +75,7 @@ export function DisciplinaryVisual() {
                 <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#5B45E8]" />
                 <span>
                   <span className="block font-medium text-ink">{t}</span>
-                  <span className="tnum text-slate-500">{d}</span>
+                  <span className="tnum text-slate-600">{d}</span>
                 </span>
               </li>
             ))}
@@ -88,7 +88,7 @@ export function DisciplinaryVisual() {
         </Card>
         <Paper rotate={0.6} className="px-5 py-4 text-[11.5px] leading-relaxed text-[#3a3a44]">
           <p className="text-center text-[12.5px] font-bold tracking-wide text-ink">SHOW-CAUSE NOTICE</p>
-          <p className="tnum mt-2 flex justify-between text-slate-500"><span>Case DC-0031</span><span>06 Oct 2026</span></p>
+          <p className="tnum mt-2 flex justify-between text-slate-600"><span>Case DC-0031</span><span>06 Oct 2026</span></p>
           <p className="mt-2">To Rakesh Yadav, Plant. It is alleged that you were absent without leave on several days in September 2026.</p>
           <p className="mt-1.5">Please reply in writing by the date on this notice, explaining why action should not be taken. You may reply in NeevHR or on paper.</p>
         </Paper>

@@ -102,7 +102,7 @@ export function PlanningVisual() {
               <Eyebrow>Headcount plan · FY 2026-27</Eyebrow>
               <p className="mt-0.5 text-[15px] font-semibold text-ink">Plan vs in seat</p>
             </div>
-            <div className="flex gap-4 text-[10.5px] text-slate-500">
+            <div className="flex gap-4 text-[10.5px] text-slate-600">
               <span className="flex items-center gap-1.5">
                 <span className="h-2.5 w-3.5 rounded-sm border-2 border-dashed border-[#15147B]/40" /> Planned
               </span>
@@ -125,19 +125,19 @@ export function PlanningVisual() {
             ["Over plan", String(total.over), "text-red-600"],
           ].map(([l, v, c]) => (
             <Card key={l} className="px-3.5 py-3">
-              <p className="text-[10.5px] text-slate-500">{l}</p>
+              <p className="text-[10.5px] text-slate-600">{l}</p>
               <p className={`tnum text-[22px] font-bold leading-tight ${c}`}>{v}</p>
             </Card>
           ))}
           <Card className="col-span-2 px-3.5 py-3">
             <div className="flex items-baseline justify-between">
               <p className="text-[11px] font-semibold text-ink">Hiring plan</p>
-              <p className="tnum text-[11px] text-slate-500">19 / 26 raised</p>
+              <p className="tnum text-[11px] text-slate-600">19 / 26 raised</p>
             </div>
             <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100">
               <div className="h-full rounded-full bg-[#5B45E8]" style={{ width: `${(19 / 26) * 100}%` }} />
             </div>
-            <p className="mt-1.5 text-[10.5px] text-slate-500">7 planned hires still need a requisition</p>
+            <p className="mt-1.5 text-[10.5px] text-slate-600">7 planned hires still need a requisition</p>
           </Card>
         </div>
       </div>
@@ -145,7 +145,7 @@ export function PlanningVisual() {
       <Card className="mt-5 overflow-hidden">
         <table className="w-full border-collapse">
           <thead>
-            <tr className="border-b border-slate-200 bg-slate-50 text-[10.5px] uppercase tracking-wider text-slate-500">
+            <tr className="border-b border-slate-200 bg-slate-50 text-[10.5px] uppercase tracking-wider text-slate-600">
               <th className="px-4 py-2.5 text-left font-semibold">Department / role</th>
               <th className="px-3 py-2.5 text-right font-semibold">Planned</th>
               <th className="px-3 py-2.5 text-right font-semibold">In seat</th>
@@ -231,8 +231,8 @@ function RoleRow({ r, editing }: { r: Line; editing: boolean }) {
               <span className="tnum text-slate-600">
                 22 Sep 2026 · planned <b className="text-ink">20 → 24</b> · Neha Joshi
               </span>
-              <span className="text-slate-300">|</span>
-              <span className="tnum text-slate-500">01 Apr 2026 · rolled forward from FY 2025-26</span>
+              <span className="text-slate-500" aria-hidden="true">|</span>
+              <span className="tnum text-slate-600">01 Apr 2026 · rolled forward from FY 2025-26</span>
             </div>
           </td>
         </tr>

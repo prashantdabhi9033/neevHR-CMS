@@ -43,15 +43,15 @@ const stops: Stop[] = [
           <li key={l.name} className="flex items-center gap-2 text-[11px]">
             <span
               className={`grid h-4 w-4 shrink-0 place-items-center rounded-full text-[10.5px] font-bold ${
-                l.done ? "bg-[#10B981] text-white" : l.next ? "border-2 border-[#5B45E8] text-[#5B45E8]" : "border border-slate-300 text-slate-400"
+                l.done ? "bg-[#10B981] text-white" : l.next ? "border-2 border-[#5B45E8] text-[#5B45E8]" : "border border-slate-300 text-slate-600"
               }`}
             >
               {l.done ? "✓" : ""}
             </span>
-            <span className={`flex-1 ${l.done ? "text-slate-500" : l.next ? "font-semibold text-ink" : "text-slate-600"}`}>
+            <span className={`flex-1 ${l.done ? "text-slate-600" : l.next ? "font-semibold text-ink" : "text-slate-600"}`}>
               {i + 1}. {l.name}
             </span>
-            <span className="text-[10.5px] text-slate-400">{l.kind}</span>
+            <span className="text-[10.5px] text-slate-600">{l.kind}</span>
           </li>
         ))}
       </ol>
@@ -151,7 +151,7 @@ export function LearningVisual() {
           <div>
             <Eyebrow>My learning · FY 2026-27</Eyebrow>
             <p className="mt-0.5 text-[18px] font-bold tracking-tight text-ink">Ritika Joshi</p>
-            <p className="text-[12px] text-slate-500">Customer Support Executive · Support</p>
+            <p className="text-[12px] text-slate-600">Customer Support Executive · Support</p>
           </div>
         </div>
         <div className="flex gap-2.5">
@@ -161,7 +161,7 @@ export function LearningVisual() {
             ["Certificates", "2"],
           ].map(([k, v]) => (
             <Card key={k} className="px-3.5 py-2">
-              <p className="text-[10.5px] text-slate-500">{k}</p>
+              <p className="text-[10.5px] text-slate-600">{k}</p>
               <p className="tnum text-[15px] font-bold text-ink">{v}</p>
             </Card>
           ))}
@@ -180,7 +180,7 @@ export function LearningVisual() {
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <p className="text-[13.5px] font-semibold text-ink">{s.title}</p>
-                  <p className="text-[11px] text-slate-500">{s.meta}</p>
+                  <p className="text-[11px] text-slate-600">{s.meta}</p>
                 </div>
                 {s.tag}
               </div>
@@ -193,9 +193,9 @@ export function LearningVisual() {
           <Paper rotate={2} className="relative overflow-hidden px-6 pb-5 pt-6 text-center">
             <span className="absolute inset-2 rounded-[4px] border border-[#C7B98E]/70" />
             <p className="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-[#8a6d3b]">Certificate of completion</p>
-            <p className="mt-3 text-[11px] text-slate-500">This certifies that</p>
+            <p className="mt-3 text-[11px] text-slate-600">This certifies that</p>
             <p className="mt-0.5 text-[19px] font-bold tracking-tight text-[#15147B]">Ritika Joshi</p>
-            <p className="mt-1 text-[11px] text-slate-500">has completed</p>
+            <p className="mt-1 text-[11px] text-slate-600">has completed</p>
             <p className="text-[14px] font-semibold text-ink">Code of Conduct</p>
             <div className="mx-auto mt-3 grid max-w-[220px] grid-cols-3 gap-2 text-[10.5px]">
               {[
@@ -204,13 +204,13 @@ export function LearningVisual() {
                 ["Issued", "12 Sep 2026"],
               ].map(([k, v]) => (
                 <div key={k}>
-                  <p className="text-slate-400">{k}</p>
+                  <p className="text-slate-600">{k}</p>
                   <p className="tnum font-semibold text-ink">{v}</p>
                 </div>
               ))}
             </div>
-            <p className="mt-3 text-[10.5px] text-slate-500">Valid until 12 Sep 2027 · Aikyora Pvt Ltd</p>
-            <p className="mt-1 text-[10.5px] text-slate-400">Genuine certificates carry a serial your L&D team can verify.</p>
+            <p className="mt-3 text-[10.5px] text-slate-600">Valid until 12 Sep 2027 · Aikyora Pvt Ltd</p>
+            <p className="mt-1 text-[10.5px] text-slate-600">Genuine certificates carry a serial your L&D team can verify.</p>
           </Paper>
 
           <Card className="p-4">
@@ -222,7 +222,7 @@ export function LearningVisual() {
                 </span>
               ))}
             </div>
-            <p className="mt-2.5 text-[10.5px] leading-snug text-slate-500">Mandatory courses are assigned automatically, with a due date from enrolment.</p>
+            <p className="mt-2.5 text-[10.5px] leading-snug text-slate-600">Mandatory courses are assigned automatically, with a due date from enrolment.</p>
           </Card>
         </div>
       </div>

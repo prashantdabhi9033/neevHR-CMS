@@ -38,12 +38,12 @@ function Matrix() {
     <Card className="p-5">
       <div className="flex items-baseline justify-between">
         <p className="text-[15px] font-bold text-ink">Merit matrix, suggested increment %</p>
-        <span className="text-[11px] text-slate-500">guide range below</span>
+        <span className="text-[11px] text-slate-600">guide range below</span>
       </div>
       <div className="mt-4 grid grid-cols-[44px_repeat(3,1fr)] gap-1.5">
         <span />
         {bands.map((b) => (
-          <span key={b} className="pb-1 text-center text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+          <span key={b} className="pb-1 text-center text-[11px] font-semibold uppercase tracking-wider text-slate-600">
             {b} band
           </span>
         ))}
@@ -69,7 +69,7 @@ function Matrix() {
           </div>
         ))}
       </div>
-      <div className="mt-3 flex items-center justify-between text-[11px] text-slate-500">
+      <div className="mt-3 flex items-center justify-between text-[11px] text-slate-600">
         <span>Compa-ratio band: pay vs grade midpoint</span>
         <span className="flex items-center gap-1">
           low
@@ -108,7 +108,7 @@ export function CompensationVisual() {
             <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-amber-100 text-[14px] font-bold text-amber-700">!</span>
             <div className="min-w-0 flex-1">
               <p className="text-[12.5px] font-semibold text-ink">Vikram Sethi · B+ · Within band</p>
-              <p className="text-[11px] text-slate-500">Proposed 22% · outside the guided 6-10% range</p>
+              <p className="text-[11px] text-slate-600">Proposed 22% · outside the guided 6-10% range</p>
             </div>
             <span className="rounded-full bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700 ring-1 ring-amber-200">Out of policy</span>
           </Card>
@@ -120,7 +120,7 @@ export function CompensationVisual() {
               <p className="text-[13px] font-semibold text-ink">Budget burn-down</p>
               <p className="tnum text-[12px] font-semibold text-emerald-600">₹26 L left</p>
             </div>
-            <p className="tnum mt-0.5 text-[11.5px] text-slate-500">Budget ₹2.14 Cr · allocated ₹1.88 Cr</p>
+            <p className="tnum mt-0.5 text-[11.5px] text-slate-600">Budget ₹2.14 Cr · allocated ₹1.88 Cr</p>
             <div className="mt-3 flex h-3 overflow-hidden rounded-full bg-slate-100">
               <div className="h-full rounded-full bg-[#15147B]" style={{ width: "88%" }} />
             </div>
@@ -134,14 +134,14 @@ export function CompensationVisual() {
                 <div key={e.name}>
                   <div className="flex items-baseline justify-between text-[12px]">
                     <span className="font-semibold text-ink">
-                      {e.name} <span className="font-normal text-slate-400">· team {e.team}</span>
+                      {e.name} <span className="font-normal text-slate-600">· team {e.team}</span>
                     </span>
                     <span className={`tnum text-[11.5px] font-semibold ${e.over ? "text-red-600" : "text-emerald-600"}`}>{e.left}</span>
                   </div>
                   <div className="mt-1 h-1.5 rounded-full bg-slate-100">
                     <div className={`h-full rounded-full ${e.over ? "bg-red-500" : "bg-[#5B45E8]"}`} style={{ width: `${e.pct}%` }} />
                   </div>
-                  <p className="tnum mt-1 text-[10.5px] text-slate-500">
+                  <p className="tnum mt-1 text-[10.5px] text-slate-600">
                     {e.spent} of {e.cap}
                     {e.over && <span className="font-semibold text-red-600"> · blocks submit</span>}
                   </p>
@@ -152,21 +152,21 @@ export function CompensationVisual() {
 
           <Paper rotate={-1.5} className="p-4">
             <div className="flex items-center justify-between border-b border-dashed border-slate-200 pb-2">
-              <p className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-slate-400">Increment letter</p>
-              <p className="text-[10.5px] text-slate-400">Aikyora Pvt Ltd</p>
+              <p className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-slate-600">Increment letter</p>
+              <p className="text-[10.5px] text-slate-600">Aikyora Pvt Ltd</p>
             </div>
             <p className="mt-2.5 text-[12.5px] text-slate-600">
               Dear <b className="text-ink">Ananya Rao</b>, your annual CTC is revised from 01 Oct 2026.
             </p>
             <div className="mt-2.5 flex items-center gap-2">
-              <span className="tnum text-[14px] font-semibold text-slate-400 line-through">₹14,40,000</span>
+              <span className="tnum text-[14px] font-semibold text-slate-600 line-through">₹14,40,000</span>
               <svg width="18" height="10" viewBox="0 0 18 10" aria-hidden>
                 <path d="M1 5h14m-4-4 4 4-4 4" stroke="#E88938" strokeWidth="1.8" fill="none" strokeLinecap="round" />
               </svg>
               <span className="tnum text-[20px] font-bold text-[#15147B]">₹16,41,600</span>
               <span className="tnum ml-auto rounded-full bg-emerald-50 px-2 py-0.5 text-[11.5px] font-bold text-emerald-700">+14%</span>
             </div>
-            <p className="tnum mt-2 text-[11px] text-slate-500">Rating A · Below band · compa-ratio 0.86 → 0.98</p>
+            <p className="tnum mt-2 text-[11px] text-slate-600">Rating A · Below band · compa-ratio 0.86 → 0.98</p>
           </Paper>
         </div>
       </div>

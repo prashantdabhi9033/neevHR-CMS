@@ -38,7 +38,7 @@ function Chip({ children, tone = "brand" }: { children: ReactNode; tone?: "brand
 function Shelf({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div>
-      <p className="mb-1.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">{label}</p>
+      <p className="mb-1.5 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">{label}</p>
       <div className="flex flex-wrap gap-1.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-2">{children}</div>
     </div>
   );
@@ -48,9 +48,9 @@ function Builder() {
   return (
     <Card className="p-5">
       <p className="text-[15px] font-bold text-ink">Report builder</p>
-      <p className="text-[11px] text-slate-500">Pick an entity, filter, group, run</p>
+      <p className="text-[11px] text-slate-600">Pick an entity, filter, group, run</p>
 
-      <p className="mb-1.5 mt-4 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">Entity</p>
+      <p className="mb-1.5 mt-4 text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">Entity</p>
       <div className="space-y-1">
         {entities.map((e, i) => (
           <div
@@ -96,7 +96,7 @@ function Chart() {
         <div>
           <Eyebrow>Result</Eyebrow>
           <p className="mt-1 text-[15px] font-bold text-ink">Employee · count by department</p>
-          <p className="tnum text-[11px] text-slate-500">Status is Active · {TOTAL} employees</p>
+          <p className="tnum text-[11px] text-slate-600">Status is Active · {TOTAL} employees</p>
         </div>
         <div className="flex gap-1.5">
           <Chip tone="plain">Save view</Chip>
@@ -146,7 +146,7 @@ function Drill() {
           </span>
           <div>
             <p className="text-[13px] font-bold text-ink">Employee master</p>
-            <p className="text-[11px] text-slate-500">
+            <p className="text-[11px] text-slate-600">
               Department is <b className="font-semibold text-[#B45309]">Sales</b> · 40 records
             </p>
           </div>
@@ -156,7 +156,7 @@ function Drill() {
           <Chip tone="plain">PDF · password</Chip>
         </div>
       </div>
-      <div className="grid grid-cols-[1.5fr_0.8fr_1.4fr_0.9fr_0.9fr] gap-3 bg-slate-50 px-5 py-2 text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">
+      <div className="grid grid-cols-[1.5fr_0.8fr_1.4fr_0.9fr_0.9fr] gap-3 bg-slate-50 px-5 py-2 text-[10.5px] font-semibold uppercase tracking-wider text-slate-600">
         <span>Name</span>
         <span>Code</span>
         <span>Designation</span>
@@ -169,13 +169,13 @@ function Drill() {
             <Avatar initials={r.i} size={22} />
             <span className="truncate">{r.n}</span>
           </span>
-          <span className="tnum text-slate-500">{r.code}</span>
+          <span className="tnum text-slate-600">{r.code}</span>
           <span className="truncate text-slate-700">{r.role}</span>
           <span className="text-slate-700">{r.city}</span>
-          <span className="tnum text-slate-500">{r.doj}</span>
+          <span className="tnum text-slate-600">{r.doj}</span>
         </div>
       ))}
-      <p className="border-t border-slate-100 px-5 py-2 text-[11px] font-medium text-slate-400">+ 36 more records</p>
+      <p className="border-t border-slate-100 px-5 py-2 text-[11px] font-medium text-slate-600">+ 36 more records</p>
     </Card>
   );
 }

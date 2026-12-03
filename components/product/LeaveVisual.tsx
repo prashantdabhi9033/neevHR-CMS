@@ -71,18 +71,18 @@ export function LeaveVisual() {
         <Card className="p-6">
           <Eyebrow>Leave policy</Eyebrow>
           <p className="mt-1 text-[20px] font-bold tracking-tight text-ink">Casual leave · 12 a year</p>
-          <p className="text-[12px] text-slate-500">Effective 01 Apr 2026 · FY 2026-27</p>
+          <p className="text-[12px] text-slate-600">Effective 01 Apr 2026 · FY 2026-27</p>
           <div className="mt-4 divide-y divide-slate-100 rounded-xl border border-slate-200">
             {rules.map(([k, v]) => (
               <div key={k} className="flex items-center justify-between gap-3 px-3.5 py-2.5 text-[12px]">
-                <span className="text-slate-500">{k}</span>
+                <span className="text-slate-600">{k}</span>
                 <span className={`text-right font-medium ${k === "Sandwich rule" ? "text-[#4A34D1]" : "text-ink"}`}>{v}</span>
               </div>
             ))}
           </div>
           <div className="mt-4 flex items-center justify-between rounded-xl bg-[#F4F3FE] px-3.5 py-2.5">
             <span className="text-[12px] font-semibold text-[#4A34D1]">Applies to 3 departments</span>
-            <span className="tnum text-[12px] text-slate-500">197 people</span>
+            <span className="tnum text-[12px] text-slate-600">197 people</span>
           </div>
         </Card>
 
@@ -111,7 +111,7 @@ export function LeaveVisual() {
                       <Avatar initials={f} size={26} ring />
                     </span>
                   ))}
-                  <span className="tnum ml-2 text-[11px] text-slate-500">{g.people}</span>
+                  <span className="tnum ml-2 text-[11px] text-slate-600">{g.people}</span>
                 </div>
               </div>
               <div className="min-w-0 flex-1 border-l border-slate-100 pl-4">
@@ -127,7 +127,7 @@ export function LeaveVisual() {
       <Card className="mt-8 p-5">
         <div className="flex items-baseline justify-between">
           <p className="text-[14px] font-semibold text-ink">Sales team calendar · 05-18 Oct 2026</p>
-          <div className="flex items-center gap-4 text-[11px] text-slate-500">
+          <div className="flex items-center gap-4 text-[11px] text-slate-600">
             <span className="flex items-center gap-1.5"><span className="h-2.5 w-4 rounded bg-[#5B45E8]" />Approved</span>
             <span className="flex items-center gap-1.5"><span className="h-2.5 w-4 rounded border border-dashed border-[#E88938] bg-[#FFF4EA]" />Pending</span>
             <span className="flex items-center gap-1.5"><span className="h-2.5 w-4 rounded bg-[repeating-linear-gradient(135deg,#C4B8FF_0_3px,#EEEAFE_3px_6px)]" />Sandwiched week-off</span>
@@ -136,7 +136,7 @@ export function LeaveVisual() {
         <div className="mt-4 grid" style={{ gridTemplateColumns: `140px repeat(14, ${DAY_W}px) 1fr` }}>
           <span />
           {days.map((d) => (
-            <div key={d.d} className={`pb-2 text-center ${d.weekend ? "text-slate-400" : "text-slate-600"}`}>
+            <div key={d.d} className={`pb-2 text-center ${d.weekend ? "text-slate-600" : "text-slate-600"}`}>
               <p className="text-[10.5px]">{d.dow}</p>
               <p className="tnum text-[12px] font-semibold">{String(d.d).padStart(2, "0")}</p>
             </div>

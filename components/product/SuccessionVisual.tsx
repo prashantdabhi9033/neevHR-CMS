@@ -137,7 +137,7 @@ export function SuccessionVisual() {
               <div>
                 <Eyebrow>Critical role</Eyebrow>
                 <p className="mt-0.5 text-[16px] font-bold text-ink">Head of Sales</p>
-                <p className="text-[11px] text-slate-500">Incumbent Sunil Menon · Customer relationship</p>
+                <p className="text-[11px] text-slate-600">Incumbent Sunil Menon · Customer relationship</p>
               </div>
               <span className="shrink-0 rounded-full bg-red-50 px-2 py-0.5 text-[10.5px] font-semibold text-red-700">High loss risk</span>
             </div>
@@ -145,15 +145,15 @@ export function SuccessionVisual() {
               {bench.map((b, idx) => (
                 <li key={b.name} className="rounded-lg border border-slate-100 p-2.5">
                   <div className="flex items-center gap-2">
-                    <span className="tnum w-3 text-[11px] font-bold text-slate-400">{idx + 1}</span>
+                    <span className="tnum w-3 text-[11px] font-bold text-slate-600">{idx + 1}</span>
                     <Avatar initials={b.i} size={26} />
                     <div className="min-w-0 flex-1">
                       <p className="truncate text-[12px] font-semibold text-ink">{b.name}</p>
-                      <p className="text-[10.5px] text-slate-500">{b.type}</p>
+                      <p className="text-[10.5px] text-slate-600">{b.type}</p>
                     </div>
                     <span className={`shrink-0 rounded px-1.5 py-0.5 text-[10.5px] font-semibold ${b.tone}`}>{b.ready}</span>
                   </div>
-                  <p className="mt-1.5 pl-5 text-[10.5px] text-slate-500">Development: {b.dev}</p>
+                  <p className="mt-1.5 pl-5 text-[10.5px] text-slate-600">Development: {b.dev}</p>
                 </li>
               ))}
             </ol>

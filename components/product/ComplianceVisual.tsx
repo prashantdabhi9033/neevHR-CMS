@@ -42,8 +42,8 @@ function Strip() {
               className={`flex flex-col items-center rounded-lg py-1.5 ${hit ? "bg-white shadow-[0_6px_16px_-8px_rgba(36,36,43,0.35)]" : ""} ${d === TODAY ? "ring-2 ring-[#15147B]" : ""}`}
               style={{ width: CELL }}
             >
-              <span className={`text-[10.5px] font-semibold ${sunday ? "text-[#DC2626]/60" : "text-slate-400"}`}>{wk}</span>
-              <span className={`tnum text-[12px] font-bold ${hit ? "text-ink" : d < TODAY ? "text-slate-400" : "text-slate-600"}`}>{d}</span>
+              <span className={`text-[10.5px] font-semibold ${sunday ? "text-[#DC2626]/60" : "text-slate-600"}`}>{wk}</span>
+              <span className={`tnum text-[12px] font-bold ${hit ? "text-ink" : d < TODAY ? "text-slate-600" : "text-slate-600"}`}>{d}</span>
               <span className="mt-1 h-1.5 w-1.5 rounded-full" style={{ background: hit ? TONE[hit.st].dot : "transparent" }} />
             </div>
           );
@@ -63,7 +63,7 @@ function Strip() {
                   <span className={`rounded-full px-1.5 py-px text-[10.5px] font-semibold ${TONE[d.st].pill}`}>{d.st}</span>
                 </div>
                 <p className="text-[11px] font-semibold text-slate-700">{d.title}</p>
-                <p className="text-[10.5px] text-slate-500">{d.sub}</p>
+                <p className="text-[10.5px] text-slate-600">{d.sub}</p>
               </div>
             </div>
           );
@@ -116,20 +116,20 @@ function Sheet({
     <Paper rotate={rotate} className="w-[184px] p-4" style={{ position: "relative", zIndex: z, marginTop: top }}>
       <div className="flex items-center justify-between">
         <span className="rounded bg-[#15147B] px-1.5 py-0.5 text-[10.5px] font-bold tracking-wider text-white">{kind}</span>
-        <span className="text-[10.5px] text-slate-400">Aikyora Pvt Ltd</span>
+        <span className="text-[10.5px] text-slate-600">Aikyora Pvt Ltd</span>
       </div>
       <p className="mt-2.5 text-[14px] font-bold leading-tight text-ink">{title}</p>
-      <p className="text-[11px] text-slate-500">{period}</p>
+      <p className="text-[11px] text-slate-600">{period}</p>
       <div className="mt-3 space-y-1.5 border-t border-slate-100 pt-2.5">
         {rows.map(([k, v]) => (
           <div key={k} className="flex justify-between gap-2 text-[11px]">
-            <span className="text-slate-500">{k}</span>
+            <span className="text-slate-600">{k}</span>
             <span className="tnum font-semibold text-ink">{v}</span>
           </div>
         ))}
       </div>
       <div className="mt-3 rounded-md bg-slate-50 px-2 py-1.5">
-        <p className="text-[10.5px] text-slate-400">{refLabel}</p>
+        <p className="text-[10.5px] text-slate-600">{refLabel}</p>
         <p className="tnum font-mono text-[11px] font-semibold text-slate-700">{refValue}</p>
       </div>
       <div className="mt-3">{stamp}</div>

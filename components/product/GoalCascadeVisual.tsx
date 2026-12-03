@@ -23,14 +23,14 @@ function Node({ level, title, owner, pct, children, tone }: { level: string; tit
           <p className="text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#5B45E8]">{level}</p>
           <p className="mt-0.5 text-[14px] font-semibold leading-snug text-ink">{title}</p>
         </div>
-        <p className="shrink-0 text-right text-[11px] text-slate-500">{owner}</p>
+        <p className="shrink-0 text-right text-[11px] text-slate-600">{owner}</p>
       </div>
       {pct !== undefined ? (
         <div className="mt-2">
           <Bar pct={pct} tone={tone} />
         </div>
       ) : (
-        <p className="mt-2 text-[12px] font-medium text-slate-500">Not started</p>
+        <p className="mt-2 text-[12px] font-medium text-slate-600">Not started</p>
       )}
       {children}
     </Card>
@@ -50,13 +50,13 @@ export function GoalCascadeVisual() {
       <div className="mb-4 flex items-end justify-between">
         <div>
           <p className="text-[18px] font-bold text-ink">Goal cascade</p>
-          <p className="text-[12px] text-slate-500">Review cycle: FY 2026-27</p>
+          <p className="text-[12px] text-slate-600">Review cycle: FY 2026-27</p>
         </div>
         <div className="flex gap-2 text-center">
           {[["Company objectives", "1"], ["Team objectives", "2"], ["Goals linked", "14"], ["Goals not linked", "3"]].map(([k, v]) => (
             <div key={k} className="rounded-xl bg-white px-3 py-2 shadow-[0_1px_2px_rgba(15,23,42,0.06)]">
               <p className="tnum text-[16px] font-bold leading-none text-ink">{v}</p>
-              <p className="mt-1 text-[10px] text-slate-500">{k}</p>
+              <p className="mt-1 text-[10px] text-slate-600">{k}</p>
             </div>
           ))}
         </div>
@@ -67,7 +67,7 @@ export function GoalCascadeVisual() {
       <div className="ml-6">
         <Node level="Team · Payroll" title="Reduce monthly payroll queries" owner="Sanjay Menon" pct={67}>
           <div className="mt-2.5 rounded-lg bg-[#F7F7FB] px-3 py-2">
-            <p className="text-[11px] font-semibold text-slate-500">Key result</p>
+            <p className="text-[11px] font-semibold text-slate-600">Key result</p>
             <div className="mt-1 flex items-center justify-between gap-3 text-[12px] text-ink">
               <span>Queries a month, from 200 down to 80</span>
               <span className="tnum font-semibold">128 now · 60%</span>

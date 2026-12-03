@@ -24,7 +24,7 @@ function Block({ label, value, sub, tone = "white" }: { label: string; value: st
     >
       <p className={`text-[10.5px] font-semibold uppercase tracking-[0.12em] ${brand ? "text-[#A9A8E8]" : "text-[#5B45E8]"}`}>{label}</p>
       <p className={`tnum mt-2 text-[40px] font-bold leading-none tracking-tight ${brand ? "text-white" : "text-ink"}`}>{value}</p>
-      <p className={`mt-2.5 text-[11px] leading-snug ${brand ? "text-[#DAD9FA]" : "text-slate-500"}`}>{sub}</p>
+      <p className={`mt-2.5 text-[11px] leading-snug ${brand ? "text-[#DAD9FA]" : "text-slate-600"}`}>{sub}</p>
     </div>
   );
 }
@@ -69,9 +69,9 @@ export function VariablePayVisual() {
       <Card className="mt-7 overflow-hidden">
         <div className="flex items-baseline justify-between px-5 pb-2 pt-4">
           <p className="text-[13px] font-semibold text-ink">Plan register · 4 of 24 assigned</p>
-          <p className="text-[11px] text-slate-400">Payout = target × achievement</p>
+          <p className="text-[11px] text-slate-600">Payout = target × achievement</p>
         </div>
-        <div className="grid grid-cols-[1.6fr_1fr_0.9fr_0.9fr_0.9fr_0.9fr] gap-2 border-y border-slate-100 bg-slate-50 px-5 py-2 text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">
+        <div className="grid grid-cols-[1.6fr_1fr_0.9fr_0.9fr_0.9fr_0.9fr] gap-2 border-y border-slate-100 bg-slate-50 px-5 py-2 text-[10.5px] font-semibold uppercase tracking-wider text-slate-600">
           <span>Employee</span>
           <span className="text-right">CTC</span>
           <span className="text-right">Target</span>
@@ -88,7 +88,7 @@ export function VariablePayVisual() {
               <Avatar initials={r.ini} size={24} />
               {r.name}
             </span>
-            <span className="tnum text-right text-slate-500">₹{r.ctc}</span>
+            <span className="tnum text-right text-slate-600">₹{r.ctc}</span>
             <span className="tnum text-right text-slate-600">₹{r.target}</span>
             <span className={`tnum text-right font-semibold ${parseInt(r.ach) >= 100 ? "text-[#047857]" : "text-[#B45309]"}`}>{r.ach}</span>
             <span className="tnum text-right font-bold text-ink">₹{r.pay}</span>
@@ -100,7 +100,7 @@ export function VariablePayVisual() {
           <span className="tnum font-bold text-ink">₹1,10,280</span>
         </div>
       </Card>
-      <p className="mt-4 text-center text-[11.5px] text-slate-500">
+      <p className="mt-4 text-center text-[11.5px] text-slate-600">
         The same module runs the statutory bonus under the Code on Wages, 2019 · 8.33% to 20% · Form C and Form D
       </p>
     </VisualStage>

@@ -75,12 +75,12 @@ export function EditionFinder() {
             </p>
             <div className="mt-auto pt-6">
               <Button
-                href={`/demo?intent=quote&edition=${fit}`}
+                href={fit === "core" ? "/demo?edition=core" : `/demo?intent=quote&edition=${fit}`}
                 variant="inverse"
                 className="w-full"
-                onClick={() => track("pricing_finder_quote", { edition: fit, needs: chosen.map((n) => n.label).join("|") })}
+                onClick={() => track("pricing_finder_quote", { edition: fit, needs: chosen.map((n) => n.label).join("|"), cta: fit === "core" ? "start" : "quote" })}
               >
-                Get {fit === "enterprise" ? "an" : "a"} {edition.name} quote
+                {fit === "core" ? "Start with Core" : `Get ${fit === "enterprise" ? "an" : "a"} ${edition.name} quote`}
               </Button>
               <button type="button" onClick={() => setPicked(new Set())} className="mt-3 w-full text-xs font-medium text-brand-mist hover:text-white">
                 Start again

@@ -59,7 +59,7 @@ function SlaRing() {
       </svg>
       <div>
         <p className="tnum text-[13px] font-semibold text-ink">due in 5h</p>
-        <p className="whitespace-nowrap text-[11px] text-slate-500">Resolution SLA · 8h</p>
+        <p className="whitespace-nowrap text-[11px] text-slate-600">Resolution SLA · 8h</p>
       </div>
     </div>
   );
@@ -71,10 +71,10 @@ function Queue() {
       <div className="border-b border-slate-100 px-4 py-3">
         <p className="text-[13px] font-bold text-ink">Ticket queue</p>
         <div className="mt-1.5 flex gap-3 text-[11px]">
-          <span className="text-slate-500">
+          <span className="text-slate-600">
             Open <b className="tnum text-ink">46</b>
           </span>
-          <span className="text-slate-500">
+          <span className="text-slate-600">
             Breaching SLA <b className="tnum text-red-600">3</b>
           </span>
         </div>
@@ -84,8 +84,8 @@ function Queue() {
           <div key={t.ref} className={`relative px-4 py-2.5 ${t.on ? "bg-sky-50" : t.breach ? "bg-red-50/50" : ""}`}>
             {t.on && <span className="absolute inset-y-0 left-0 w-[3px] bg-[#0EA5E9]" />}
             <div className="flex items-center justify-between">
-              <span className="tnum text-[11px] font-semibold text-slate-500">{t.ref}</span>
-              <span className={`tnum text-[10.5px] font-semibold ${t.breach ? "text-red-600" : "text-slate-500"}`}>{t.sla}</span>
+              <span className="tnum text-[11px] font-semibold text-slate-600">{t.ref}</span>
+              <span className={`tnum text-[10.5px] font-semibold ${t.breach ? "text-red-600" : "text-slate-600"}`}>{t.sla}</span>
             </div>
             <p className="mt-0.5 truncate text-[12px] font-medium text-ink">{t.subj}</p>
             <div className="mt-1 flex items-center gap-1.5">
@@ -104,13 +104,13 @@ function Ticket() {
     <Card className="p-5">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <p className="tnum text-[11px] font-semibold text-slate-500">HD-4821, Payroll</p>
+          <p className="tnum text-[11px] font-semibold text-slate-600">HD-4821, Payroll</p>
           <p className="mt-0.5 text-[16px] font-bold leading-snug text-ink">HRA exemption missing on September payslip</p>
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
             <span className="rounded-md bg-indigo-50 px-1.5 py-0.5 text-[10.5px] font-semibold text-indigo-700 ring-1 ring-indigo-200">Payroll</span>
             <span className="rounded-md bg-sky-50 px-1.5 py-0.5 text-[10.5px] font-semibold text-sky-700 ring-1 ring-sky-200">In progress</span>
             <span className="rounded-md bg-red-50 px-1.5 py-0.5 text-[10.5px] font-semibold text-red-600 ring-1 ring-red-200">High priority</span>
-            <span className="text-[11px] text-slate-400">Opened 3h ago</span>
+            <span className="text-[11px] text-slate-600">Opened 3h ago</span>
           </div>
         </div>
         <SlaRing />
@@ -121,7 +121,7 @@ function Ticket() {
           <div key={i} className={`flex items-end gap-2 ${m.agent ? "flex-row-reverse" : ""}`}>
             <Avatar initials={m.by === "Suresh Nair" ? "SN" : "PI"} size={26} />
             <div className={`max-w-[80%] rounded-2xl px-3.5 py-2.5 ${m.agent ? "rounded-br-md bg-[#15147B] text-white" : "rounded-bl-md bg-slate-100 text-ink"}`}>
-              <p className={`text-[10.5px] font-semibold ${m.agent ? "text-[#A9A8E8]" : "text-slate-500"}`}>
+              <p className={`text-[10.5px] font-semibold ${m.agent ? "text-[#A9A8E8]" : "text-slate-600"}`}>
                 {m.by} · {m.at}
               </p>
               <p className="mt-0.5 text-[12.5px] leading-snug">{m.text}</p>
@@ -138,7 +138,7 @@ function Ticket() {
         <div className="mt-2.5 flex items-center gap-2">
           <span className="rounded-lg bg-[#15147B] px-3 py-1.5 text-[11.5px] font-semibold text-white">Send reply</span>
           <span className="rounded-lg border border-slate-200 px-3 py-1.5 text-[11.5px] font-semibold text-slate-600">Canned response</span>
-          <span className="ml-auto flex items-center gap-2 text-[11px] text-slate-500">
+          <span className="ml-auto flex items-center gap-2 text-[11px] text-slate-600">
             Assignee
             <span className="flex items-center gap-1.5 rounded-lg border border-slate-200 px-2 py-1 font-semibold text-ink">
               <Avatar initials="SN" size={18} />
@@ -147,7 +147,7 @@ function Ticket() {
           </span>
         </div>
       </div>
-      <p className="mt-3 text-[11px] text-slate-500">
+      <p className="mt-3 text-[11px] text-slate-600">
         SLA for High: first response 1h · escalates to <b className="font-semibold text-slate-700">HR Ops Lead</b> after 6h · resolve in 8h
       </p>
     </Card>

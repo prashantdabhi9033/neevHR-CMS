@@ -14,14 +14,14 @@ import { AI_LEVEL, editions, featureCount, featureGroups, featureLine, type Cell
 function CellMark({ cell }: { cell: Cell }) {
   if (cell === false) {
     return (
-      <span className="text-line" aria-label="Not included">
+      <span className="text-line" role="img" aria-label="Not included">
         <span aria-hidden="true" className="cmp-no" />
       </span>
     );
   }
   if (cell === true) {
     return (
-      <span className="cmp-yes" aria-label="Included">
+      <span className="cmp-yes" role="img" aria-label="Included">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" /></svg>
       </span>
     );
@@ -67,7 +67,7 @@ function Row({ f }: { f: Feature }) {
         {f.desc}
         {f.href && (
           <Link href={f.href} className="cmp-more">
-            Learn more <Icon name="arrow" className="h-3.5 w-3.5" />
+            Learn more<span className="sr-only"> about {f.name}</span> <Icon name="arrow" className="h-3.5 w-3.5" />
           </Link>
         )}
       </div>
@@ -166,11 +166,11 @@ export function CompareTable() {
             <div key={e.key} className="text-center">
               <p className={`text-xs font-bold sm:text-sm ${e.recommended ? "text-brand" : "text-ink"}`}>{e.name}</p>
               <Link
-                href={`/demo?intent=quote&edition=${e.key}`}
-                onClick={() => track("pricing_quote_click", { edition: e.key, location: "compare" })}
+                href={e.key === "core" ? "/demo?edition=core" : `/demo?intent=quote&edition=${e.key}`}
+                onClick={() => track("pricing_quote_click", { edition: e.key, location: "compare", cta: e.key === "core" ? "start" : "quote" })}
                 className="mt-1 hidden text-xs font-semibold text-accent-dark hover:underline sm:inline-block"
               >
-                Get a quote
+                {e.key === "core" ? "Start with Core" : "Get a quote"}
               </Link>
             </div>
           ))}

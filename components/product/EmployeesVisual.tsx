@@ -150,11 +150,11 @@ function Timeline() {
               top: e.row === "a" ? RIBBON_Y - 60 : RIBBON_Y + 18,
             }}
           >
-            <p className="tnum whitespace-nowrap text-[10.5px] text-slate-400">{e.date}</p>
+            <p className="tnum whitespace-nowrap text-[10.5px] text-slate-600">{e.date}</p>
             <p className="whitespace-nowrap text-[11.5px] font-semibold" style={{ color: TONE[e.kind] === "#64748B" ? "#24242B" : TONE[e.kind] }}>
               {e.title}
             </p>
-            <p className="whitespace-nowrap text-[10.5px] text-slate-500">{e.detail}</p>
+            <p className="whitespace-nowrap text-[10.5px] text-slate-600">{e.detail}</p>
           </div>
         );
       })}
@@ -165,7 +165,7 @@ function Timeline() {
 function Row({ k, v }: { k: string; v: string }) {
   return (
     <div className="flex items-baseline justify-between gap-3 py-[5px] text-[12px]">
-      <span className="text-slate-500">{k}</span>
+      <span className="text-slate-600">{k}</span>
       <span className="tnum text-right font-medium text-ink">{v}</span>
     </div>
   );
@@ -186,7 +186,7 @@ export function EmployeesVisual() {
               <Avatar initials="AR" size={52} />
               <div>
                 <p className="text-[16px] font-bold tracking-tight text-ink">Aditi Rao</p>
-                <p className="text-[12px] text-slate-500">Senior Engineer · L4</p>
+                <p className="text-[12px] text-slate-600">Senior Engineer · L4</p>
               </div>
             </div>
             <div className="mt-3 flex flex-wrap gap-1.5">
@@ -203,7 +203,7 @@ export function EmployeesVisual() {
               <Row k="Tenure" v="5 yrs 2 mths" />
               <Row k="Annual CTC" v="₹13.4 L" />
             </div>
-            <p className="mt-2 text-[10.5px] text-slate-400">Today · 28 Sep 2026</p>
+            <p className="mt-2 text-[10.5px] text-slate-600">Today · 28 Sep 2026</p>
           </Card>
 
           <Card className="p-5" style={{ borderColor: "rgba(232,137,56,0.65)", borderWidth: 2 }}>
@@ -220,12 +220,12 @@ export function EmployeesVisual() {
                 ["Reports to", "Sanjay Kulkarni"],
               ].map(([k, v]) => (
                 <div key={k}>
-                  <p className="text-[10.5px] text-slate-400">{k}</p>
+                  <p className="text-[10.5px] text-slate-600">{k}</p>
                   <p className="tnum whitespace-nowrap text-[12.5px] font-semibold text-ink">{v}</p>
                 </div>
               ))}
             </div>
-            <p className="mt-3 text-[10.5px] leading-snug text-slate-500">Rebuilt from dated history. Nothing was overwritten.</p>
+            <p className="mt-3 text-[10.5px] leading-snug text-slate-600">Rebuilt from dated history. Nothing was overwritten.</p>
           </Card>
         </div>
 
@@ -236,7 +236,7 @@ export function EmployeesVisual() {
                 <Eyebrow>Job & timeline</Eyebrow>
                 <p className="mt-1 text-[15px] font-semibold text-ink">Every change is a dated event</p>
               </div>
-              <div className="flex gap-3 text-[10.5px] text-slate-500">
+              <div className="flex gap-3 text-[10.5px] text-slate-600">
                 {(
                   [
                     ["joined", "Joined"],
@@ -262,7 +262,7 @@ export function EmployeesVisual() {
             </span>
             <div className="min-w-0 flex-1">
               <p className="text-[13px] font-semibold text-ink">Promotion to Lead Engineer · effective 01 Oct 2026</p>
-              <p className="text-[11.5px] text-slate-500">Saved as a scheduled event. Payroll and reports pick it up on the date.</p>
+              <p className="text-[11.5px] text-slate-600">Saved as a scheduled event. Payroll and reports pick it up on the date.</p>
             </div>
             <div className="text-right">
               <p className="tnum text-[13px] font-semibold text-ink">₹13.4 L → ₹15.3 L</p>

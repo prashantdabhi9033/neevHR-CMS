@@ -158,7 +158,7 @@ export function PerformanceVisual() {
           </div>
 
           <Card className="p-4">
-            <p className="text-[11px] text-slate-500">Approved cycle cost · 142 employees</p>
+            <p className="text-[11px] text-slate-600">Approved cycle cost · 142 employees</p>
             <div className="mt-2.5 space-y-2">
               {totals.map(([k, v, tone]) => (
                 <div key={k} className="flex items-baseline justify-between text-[12.5px]">
@@ -177,12 +177,12 @@ export function PerformanceVisual() {
             <div className="flex items-start justify-between gap-2">
               <div>
                 <p className="text-[13px] font-bold text-ink">Kavya Nair</p>
-                <p className="text-[11px] text-slate-500">Senior Engineer · Engineering</p>
+                <p className="text-[11px] text-slate-600">Senior Engineer · Engineering</p>
               </div>
               <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-700 ring-1 ring-blue-200">Signed off</span>
             </div>
             <div className="mt-3 flex items-center gap-2 text-[12px]">
-              <span className="rounded-md bg-slate-100 px-2 py-1 font-semibold text-slate-500 line-through">HR · B+</span>
+              <span className="rounded-md bg-slate-100 px-2 py-1 font-semibold text-slate-600 line-through">HR · B+</span>
               <svg width="18" height="10" viewBox="0 0 18 10" aria-hidden>
                 <path d="M1 5h14m-4-4 4 4-4 4" stroke="#5B45E8" strokeWidth="1.6" fill="none" strokeLinecap="round" />
               </svg>
@@ -190,15 +190,15 @@ export function PerformanceVisual() {
             </div>
             <div className="mt-3 space-y-1.5 text-[12px]">
               <div className="flex justify-between">
-                <span className="text-slate-500">Increment repriced</span>
+                <span className="text-slate-600">Increment repriced</span>
                 <span className="tnum font-semibold text-ink">8% → 12%</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-slate-500">On ₹14,00,000 CTC</span>
+                <span className="text-slate-600">On ₹14,00,000 CTC</span>
                 <span className="tnum font-semibold text-emerald-600">+₹1,68,000</span>
               </div>
             </div>
-            <p className="mt-2.5 text-[11px] leading-snug text-slate-500">Employee is not notified until you release.</p>
+            <p className="mt-2.5 text-[11px] leading-snug text-slate-600">Employee is not notified until you release.</p>
           </Card>
         </div>
       </div>

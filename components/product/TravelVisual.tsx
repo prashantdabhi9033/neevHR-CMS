@@ -47,13 +47,13 @@ function Pass() {
     <Paper rotate={-1} className="relative flex overflow-hidden">
       <div className="flex-1 p-6">
         <div className="flex items-center justify-between">
-          <p className="text-[10.5px] font-semibold uppercase tracking-[0.16em] text-slate-400">Flight ticket request · Domestic</p>
+          <p className="text-[10.5px] font-semibold uppercase tracking-[0.16em] text-slate-600">Flight ticket request · Domestic</p>
           <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-200">Booked</span>
         </div>
         <div className="mt-3 flex items-center gap-5">
           <div>
             <p className="text-[44px] font-bold leading-none tracking-tight text-[#15147B]">BOM</p>
-            <p className="mt-1 text-[12px] text-slate-500">Mumbai</p>
+            <p className="mt-1 text-[12px] text-slate-600">Mumbai</p>
           </div>
           <div className="flex flex-1 items-center gap-2">
             <span className="h-px flex-1 border-t-2 border-dashed border-slate-300" />
@@ -62,13 +62,13 @@ function Pass() {
           </div>
           <div className="text-right">
             <p className="text-[44px] font-bold leading-none tracking-tight text-[#15147B]">BLR</p>
-            <p className="mt-1 text-[12px] text-slate-500">Bengaluru</p>
+            <p className="mt-1 text-[12px] text-slate-600">Bengaluru</p>
           </div>
         </div>
         <div className="mt-4 grid grid-cols-6 gap-3 border-t border-slate-100 pt-3">
           {fields.map(([k, v]) => (
             <div key={k}>
-              <p className="text-[10.5px] uppercase tracking-wider text-slate-400">{k}</p>
+              <p className="text-[10.5px] uppercase tracking-wider text-slate-600">{k}</p>
               <p className="tnum mt-0.5 text-[12px] font-semibold text-ink">{v}</p>
             </div>
           ))}
@@ -83,16 +83,16 @@ function Pass() {
       </div>
 
       <div className="w-[210px] bg-[#FBFAF6] p-6">
-        <p className="text-[10.5px] font-semibold uppercase tracking-[0.16em] text-slate-400">Travel desk</p>
-        <p className="mt-2 text-[11px] text-slate-500">Booking reference</p>
+        <p className="text-[10.5px] font-semibold uppercase tracking-[0.16em] text-slate-600">Travel desk</p>
+        <p className="mt-2 text-[11px] text-slate-600">Booking reference</p>
         <p className="font-mono text-[22px] font-bold tracking-[0.12em] text-ink">K7Q2ZM</p>
         <div className="mt-3 space-y-1 text-[12px]">
           <div className="flex justify-between">
-            <span className="text-slate-500">Estimate</span>
+            <span className="text-slate-600">Estimate</span>
             <span className="tnum font-semibold text-ink">₹11,850</span>
           </div>
           <div className="flex justify-between">
-            <span className="text-slate-500">E3 cap</span>
+            <span className="text-slate-600">E3 cap</span>
             <span className="tnum font-semibold text-ink">₹12,000</span>
           </div>
         </div>
@@ -109,10 +109,10 @@ function Entitlements() {
   return (
     <Paper rotate={0.8} className="p-5">
       <p className="text-[13px] font-bold text-ink">Entitlement · Flight ticket</p>
-      <p className="text-[11px] text-slate-500">Grade × band · allowed and cap</p>
+      <p className="text-[11px] text-slate-600">Grade × band · allowed and cap</p>
       <table className="mt-3 w-full border-separate border-spacing-y-1 text-[11.5px]">
         <thead>
-          <tr className="text-left text-[10.5px] uppercase tracking-wider text-slate-400">
+          <tr className="text-left text-[10.5px] uppercase tracking-wider text-slate-600">
             <th className="font-semibold">Grade</th>
             {bands.map((b) => (
               <th key={b} className="text-right font-semibold">
@@ -132,7 +132,7 @@ function Entitlements() {
                     {c ? (
                       <span className={hit ? "rounded-md bg-[#15147B] px-1.5 py-0.5 font-bold text-white" : "text-slate-700"}>{c}</span>
                     ) : (
-                      <span className="text-slate-300">Not entitled</span>
+                      <span className="text-slate-500">Not entitled</span>
                     )}
                   </td>
                 );
@@ -158,7 +158,7 @@ function Trail() {
             </div>
             <div>
               <p className="text-[12px] font-semibold text-ink">{t.title}</p>
-              <p className="text-[11px] text-slate-500">{t.note}</p>
+              <p className="text-[11px] text-slate-600">{t.note}</p>
             </div>
           </div>
         ))}
@@ -174,7 +174,7 @@ function Trail() {
           ].map(([k, v, tone]) => (
             <div key={k}>
               <p className={`tnum text-[12.5px] font-bold ${tone}`}>{v}</p>
-              <p className="text-[10.5px] text-slate-500">{k}</p>
+              <p className="text-[10.5px] text-slate-600">{k}</p>
             </div>
           ))}
         </div>

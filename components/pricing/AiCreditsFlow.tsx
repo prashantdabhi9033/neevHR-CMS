@@ -34,16 +34,17 @@ export function AiCreditsFlow() {
             return (
               <li
                 key={r.title}
-                className={`flex items-center gap-3 rounded-xl px-3 py-2.5 ring-1 transition-colors duration-300 ${now ? "bg-brand-tint ring-brand/25" : "bg-white ring-line"} ${done ? "opacity-100" : "opacity-45"}`}
+                className={`flex items-center gap-3 rounded-xl px-3 py-2.5 ring-1 transition-colors duration-300 ${now ? "bg-brand-tint ring-brand/25" : "bg-white ring-line"}`}
               >
-                <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full transition-colors duration-300 ${done ? "bg-accent-tint text-accent-dark" : "bg-surface-soft text-muted"}`}>
+                <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-full transition-colors duration-300 ${done ? "bg-accent-tint text-accent-dark" : "bg-surface-soft text-muted opacity-45"}`}>
                   <Icon name="check" className="h-3.5 w-3.5" strokeWidth={2.4} />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate text-sm font-medium text-ink">{r.title}</span>
+                  {/* Pending rows use the muted colour, not opacity, so text keeps AA contrast (Lighthouse, 03 Dec 2026). */}
+                  <span className={`block truncate text-sm font-medium ${done ? "text-ink" : "text-muted"}`}>{r.title}</span>
                   <span className="block truncate text-xs text-muted">{r.sub}</span>
                 </span>
-                <span className="tnum shrink-0 text-sm font-semibold text-ink">{r.change}</span>
+                <span className={`tnum shrink-0 text-sm font-semibold ${done ? "text-ink" : "text-muted"}`}>{r.change}</span>
               </li>
             );
           })}
