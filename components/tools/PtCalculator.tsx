@@ -25,7 +25,7 @@ export function PtCalculator() {
           <select
             value={slug}
             onChange={(e) => setSlug(e.target.value)}
-            className="mt-1.5 h-11 w-full rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+            className="mt-1.5 h-11 w-full rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
           >
             {ptStates.map((s) => (
               <option key={s.slug} value={s.slug}>

@@ -25,7 +25,7 @@ export function ProductMenu() {
                   <li key={g.group}>
                     <button
                       type="button"
-                      aria-current={i === active ? "true" : undefined}
+                      aria-pressed={i === active}
                       onMouseEnter={() => setActive(i)}
                       onFocus={() => setActive(i)}
                       onClick={() => setActive(i)}

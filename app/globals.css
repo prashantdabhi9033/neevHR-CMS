@@ -360,3 +360,17 @@ details[open] > summary .faq-plus { @apply rotate-45; }
 .ed-feat { @apply flex w-full items-start gap-2 py-1.5 text-left text-sm text-body hover:text-ink; }
 .ed-tick { @apply mt-[3px] h-3.5 w-3.5 shrink-0 text-accent; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .ed-name { @apply flex flex-1 flex-wrap items-center gap-x-1.5 gap-y-1; }
+
+/* Keyboard focus on dark sections (audit A11Y-01). The default focus outline
+   is Neev Blue, which disappears on Neev Blue and Ink backgrounds. Inside a
+   dark section the outline turns white; inside a light card nested in a dark
+   section it returns to Neev Blue. Unlayered, so it wins over utilities. */
+:is(.bg-brand, .bg-brand-dark, .bg-brand-soft, .bg-ink, .from-brand, .from-brand-dark, .bg-\[\#15147b\], .bg-\[\#15147B\], .bg-\[\#0C0B4A\], .bg-\[\#16161c\], .from-\[\#15147b\]) :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+:is(.bg-brand, .bg-brand-dark, .bg-brand-soft, .bg-ink, .from-brand, .from-brand-dark, .bg-\[\#15147b\], .bg-\[\#15147B\], .bg-\[\#0C0B4A\], .bg-\[\#16161c\], .from-\[\#15147b\])
+  :is(.bg-white, .bg-surface-soft, .bg-surface)
+  :focus-visible {
+  outline-color: var(--color-brand);
+}

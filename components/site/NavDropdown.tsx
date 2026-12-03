@@ -13,13 +13,20 @@ export function NavDropdown({ label, children }: { label: string; children: (clo
   const setOpen = (v: boolean) => setOpenOn(v ? pathname : null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!open) return;
     const onDown = (e: MouseEvent) => {
       if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) setOpenOn(null);
     };
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpenOn(null);
+    // Escape closes; if focus was inside the menu, it returns to the trigger (audit A11Y-05).
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      const inside = wrapRef.current?.contains(document.activeElement);
+      setOpenOn(null);
+      if (inside) buttonRef.current?.focus();
+    };
     document.addEventListener("mousedown", onDown);
     document.addEventListener("keydown", onKey);
     return () => {
@@ -40,6 +47,7 @@ export function NavDropdown({ label, children }: { label: string; children: (clo
   return (
     <div ref={wrapRef} className="relative" onMouseEnter={openNow} onMouseLeave={closeSoon}>
       <button
+        ref={buttonRef}
         type="button"
         aria-expanded={open}
         onClick={() => setOpen(!open)}

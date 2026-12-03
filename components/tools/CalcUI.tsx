@@ -16,7 +16,7 @@ export function NumberField({
   return (
     <label className="block">
       <span className="text-sm font-medium text-ink">{label}</span>
-      <div className="mt-1.5 flex items-center rounded-xl border border-line bg-white focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/20">
+      <div className="mt-1.5 flex items-center rounded-xl border border-line bg-white focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/60">
         <span className="pl-3 text-sm text-muted">{suffix}</span>
         <input
           inputMode="numeric"
@@ -114,7 +114,7 @@ export function DateField({
         type="date"
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="mt-1.5 h-11 w-full rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+        className="mt-1.5 h-11 w-full rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
       />
       {hint && <span className="mt-1 block text-xs text-muted">{hint}</span>}
     </label>

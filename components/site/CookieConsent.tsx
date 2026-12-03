@@ -26,10 +26,27 @@ export function CookieConsent() {
   const consent = useSyncExternalStore<Snapshot>(subscribeConsent, currentConsent, serverSnapshot);
   const [reopened, setReopened] = useState(false);
   const firstButton = useRef<HTMLDivElement>(null);
+  // Element that re-opened the banner (the footer "Cookie settings" button),
+  // so focus can go back to it when the banner closes (audit A11Y-07).
+  const returnFocus = useRef<HTMLElement | null>(null);
   const titleId = useId();
   const descId = useId();
 
-  useEffect(() => onOpenConsentSettings(() => setReopened(true)), []);
+  useEffect(
+    () =>
+      onOpenConsentSettings(() => {
+        returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+        setReopened(true);
+      }),
+    []
+  );
+
+  function closeReopened() {
+    setReopened(false);
+    const el = returnFocus.current;
+    returnFocus.current = null;
+    if (el) window.setTimeout(() => el.focus(), 0);
+  }
 
   // When opened from "Cookie settings", move focus into the banner.
   useEffect(() => {
@@ -44,7 +61,7 @@ export function CookieConsent() {
 
   function choose(choice: ConsentChoice) {
     saveConsent(choice);
-    setReopened(false);
+    if (reopened) closeReopened();
   }
 
   return (
@@ -55,7 +72,7 @@ export function CookieConsent() {
       aria-describedby={descId}
       onKeyDown={(e) => {
         // Escape only closes a re-opened banner; a first-time visitor must pick.
-        if (e.key === "Escape" && reopened && consent !== "unset") setReopened(false);
+        if (e.key === "Escape" && reopened && consent !== "unset") closeReopened();
       }}
       className="fixed inset-x-3 bottom-3 z-[90] rounded-2xl border border-line bg-white p-5 shadow-[var(--shadow-float)] sm:inset-x-auto sm:bottom-5 sm:left-5 sm:max-w-md"
     >
@@ -65,7 +82,7 @@ export function CookieConsent() {
       <p id={descId} className="mt-1.5 text-sm leading-relaxed text-body">
         With your consent, we use Google Analytics cookies to count visits and see which pages help, so we can
         improve the website. Read our{" "}
-        <Link href="/cookies" className="font-medium text-brand underline-offset-2 hover:underline">
+        <Link href="/cookies" className="font-medium text-brand underline underline-offset-2">
           Cookie Policy
         </Link>
         .

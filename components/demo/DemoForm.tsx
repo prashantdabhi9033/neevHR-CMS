@@ -4,6 +4,8 @@ import { useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { track, trackLead } from "@/lib/track";
+import { validateLead, LEAD_FIELD_ORDER, type FieldErrors } from "@/lib/lead-validation";
+import Link from "next/link";
 import { sizes, type Intent } from "@/lib/lead-options";
 
 export { sizes, type Intent };
@@ -46,6 +48,7 @@ const copy: Record<
 export function DemoForm({ intent = "demo", edition }: { intent?: Intent; edition?: string }) {
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const t = copy[intent];
   const started = useRef(false);
   const today = new Date().toISOString().slice(0, 10);
@@ -58,10 +61,18 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setStatus("submitting");
-    setError("");
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form).entries());
+    const errs = validateLead(data);
+    setFieldErrors(errs);
+    const first = LEAD_FIELD_ORDER.find((k) => errs[k]);
+    if (first) {
+      setStatus("idle");
+      form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
+      return;
+    }
+    setStatus("submitting");
+    setError("");
     try {
       const res = await fetch("/api/demo-request", {
         method: "POST",
@@ -110,6 +121,7 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
 
   return (
     <form
+      noValidate
       onSubmit={onSubmit}
       onFocusCapture={onStart}
       className="rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)] sm:p-8"
@@ -124,26 +136,32 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
         aria-hidden="true"
       />
       <input type="hidden" name="intent" value={intent} />
+      <p className="mb-4 text-xs text-muted">
+        Fields marked <span aria-hidden="true">*</span> are required.
+      </p>
       <div className="grid gap-5 sm:grid-cols-2">
-        <Field label="Full name" name="name" required autoComplete="name" />
+        <Field label="Full name" name="name" required autoComplete="name" error={fieldErrors.name} />
         <Field
           label="Work email"
           name="email"
           type="email"
           required
           autoComplete="email"
+          error={fieldErrors.email}
         />
-        <Field label="Company" name="company" required autoComplete="organization" />
+        <Field label="Company" name="company" required autoComplete="organization" error={fieldErrors.company} />
         <div className="flex flex-col gap-1.5">
           <label htmlFor="size" className="text-sm font-medium text-ink">
-            Employee count <span className="text-brand"> *</span>
+            Employee count <span className="text-brand" aria-hidden="true"> *</span>
           </label>
           <select
             id="size"
             name="size"
             required
+            aria-invalid={fieldErrors.size ? true : undefined}
+            aria-describedby={fieldErrors.size ? "size-error" : undefined}
             defaultValue=""
-            className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+            className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
           >
             <option value="" disabled>
               Select employee count
@@ -154,6 +172,9 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
               </option>
             ))}
           </select>
+          {fieldErrors.size && (
+            <p id="size-error" className="text-xs text-red-700">{fieldErrors.size}</p>
+          )}
         </div>
         <Field label="Phone" name="phone" type="tel" autoComplete="tel" />
         <Field label="Current HRMS or payroll tool" name="currentHrms" placeholder="e.g. Excel, another HRMS" />
@@ -165,7 +186,7 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
             id="requirement"
             name="requirement"
             defaultValue=""
-            className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+            className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
           >
             <option value="">Select one</option>
             {requirements.map((r) => (
@@ -189,7 +210,7 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
           name="message"
           rows={3}
           defaultValue={edition ? `I am interested in the ${edition} edition.` : undefined}
-          className="rounded-xl border border-line bg-white px-3 py-2.5 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+          className="rounded-xl border border-line bg-white px-3 py-2.5 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
         />
       </div>
 
@@ -204,8 +225,8 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
           {status === "submitting" ? t.sending : t.submit}
         </Button>
         <p className="mt-3 text-center text-xs text-muted">
-          By submitting you agree to be contacted about NeevHR. We respect the
-          DPDP Act 2023.
+          By submitting you agree to be contacted about NeevHR. See our{" "}
+          <Link href="/privacy" className="underline hover:text-brand">Privacy Policy</Link>.
         </p>
       </div>
     </form>
@@ -220,6 +241,7 @@ function Field({
   autoComplete,
   placeholder,
   min,
+  error,
 }: {
   label: string;
   name: string;
@@ -228,23 +250,29 @@ function Field({
   autoComplete?: string;
   placeholder?: string;
   min?: string;
+  error?: string;
 }) {
   return (
     <div className="flex flex-col gap-1.5">
       <label htmlFor={name} className="text-sm font-medium text-ink">
         {label}
-        {required && <span className="text-brand"> *</span>}
+        {required && <span className="text-brand" aria-hidden="true"> *</span>}
       </label>
       <input
         id={name}
+        aria-invalid={error ? true : undefined}
+        aria-describedby={error ? `${name}-error` : undefined}
         name={name}
         type={type}
         required={required}
         autoComplete={autoComplete}
         placeholder={placeholder}
         min={min}
-        className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+        className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60 aria-[invalid=true]:border-red-600"
       />
+      {error && (
+        <p id={`${name}-error`} className="text-xs text-red-700">{error}</p>
+      )}
     </div>
   );
 }

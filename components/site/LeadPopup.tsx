@@ -2,10 +2,12 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { sizes, type Intent } from "@/lib/lead-options";
 import { track, trackLead } from "@/lib/track";
+import { validateLead, LEAD_FIELD_ORDER, type FieldErrors } from "@/lib/lead-validation";
 
 // Lead-capture popup. Shown at most once per session, and only on a sign of
 // real interest, never on landing (Google's intrusive-interstitial guidance):
@@ -94,6 +96,7 @@ export function LeadPopup() {
   const [variant, setVariant] = useState<Intent>("demo");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const dialogRef = useRef<HTMLDivElement>(null);
   const firstFieldRef = useRef<HTMLInputElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
@@ -205,9 +208,18 @@ export function LeadPopup() {
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    const form = e.currentTarget;
+    const data = Object.fromEntries(new FormData(form).entries());
+    const errs = validateLead(data);
+    setFieldErrors(errs);
+    const first = LEAD_FIELD_ORDER.find((k) => errs[k]);
+    if (first) {
+      setStatus("idle");
+      form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
+      return;
+    }
     setStatus("submitting");
     setError("");
-    const data = Object.fromEntries(new FormData(e.currentTarget).entries());
     try {
       const res = await fetch("/api/demo-request", {
         method: "POST",
@@ -309,7 +321,10 @@ export function LeadPopup() {
               </Button>
             </div>
           ) : (
-            <form onSubmit={onSubmit} onFocusCapture={onStart} className="flex flex-col gap-3.5">
+            <form noValidate onSubmit={onSubmit} onFocusCapture={onStart} className="flex flex-col gap-3.5">
+              <p className="text-xs text-muted">
+                Fields marked <span aria-hidden="true">*</span> are required.
+              </p>
               <input
                 type="text"
                 name="company_website"
@@ -324,20 +339,22 @@ export function LeadPopup() {
                 name="message"
                 value={`Submitted from the website popup on ${pathname}`}
               />
-              <PopupField ref={firstFieldRef} label="Full name" name="name" required autoComplete="name" />
-              <PopupField label="Work email" name="email" type="email" required autoComplete="email" />
+              <PopupField ref={firstFieldRef} label="Full name" name="name" required autoComplete="name" error={fieldErrors.name} />
+              <PopupField label="Work email" name="email" type="email" required autoComplete="email" error={fieldErrors.email} />
               <div className="grid gap-3.5 sm:grid-cols-2">
-                <PopupField label="Company" name="company" required autoComplete="organization" />
+                <PopupField label="Company" name="company" required autoComplete="organization" error={fieldErrors.company} />
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="popup-size" className="text-sm font-medium text-ink">
-                    Employees<span className="text-brand"> *</span>
+                    Employees<span className="text-brand" aria-hidden="true"> *</span>
                   </label>
                   <select
                     id="popup-size"
                     name="size"
                     required
+                    aria-invalid={fieldErrors.size ? true : undefined}
+                    aria-describedby={fieldErrors.size ? "popup-size-error" : undefined}
                     defaultValue=""
-                    className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+                    className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
                   >
                     <option value="" disabled>
                       Select
@@ -348,6 +365,9 @@ export function LeadPopup() {
                       </option>
                     ))}
                   </select>
+                  {fieldErrors.size && (
+                    <p id="popup-size-error" className="text-xs text-red-700">{fieldErrors.size}</p>
+                  )}
                 </div>
               </div>
               <PopupField label="Phone (optional)" name="phone" type="tel" autoComplete="tel" />
@@ -368,8 +388,8 @@ export function LeadPopup() {
                 {status === "submitting" ? "Sending..." : v.submit}
               </Button>
               <p className="text-center text-xs text-muted">
-                No spam. We use your details only to contact you about NeevHR, as
-                per the DPDP Act 2023.
+                No spam. We use your details only to contact you about NeevHR. See our{" "}
+                <Link href="/privacy" className="underline hover:text-brand">Privacy Policy</Link>.
               </p>
             </form>
           )}
@@ -386,6 +406,7 @@ function PopupField({
   required,
   autoComplete,
   ref,
+  error,
 }: {
   label: string;
   name: string;
@@ -393,23 +414,29 @@ function PopupField({
   required?: boolean;
   autoComplete?: string;
   ref?: React.Ref<HTMLInputElement>;
+  error?: string;
 }) {
   const id = `popup-${name}`;
   return (
     <div className="flex flex-col gap-1.5">
       <label htmlFor={id} className="text-sm font-medium text-ink">
         {label}
-        {required && <span className="text-brand"> *</span>}
+        {required && <span className="text-brand" aria-hidden="true"> *</span>}
       </label>
       <input
         ref={ref}
         id={id}
+        aria-invalid={error ? true : undefined}
+        aria-describedby={error ? `${id}-error` : undefined}
         name={name}
         type={type}
         required={required}
         autoComplete={autoComplete}
-        className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+        className="h-11 rounded-xl border border-line bg-white px-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60 aria-[invalid=true]:border-red-600"
       />
+      {error && (
+        <p id={`${id}-error`} className="text-xs text-red-700">{error}</p>
+      )}
     </div>
   );
 }

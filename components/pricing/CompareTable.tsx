@@ -127,7 +127,7 @@ export function CompareTable() {
             onChange={(e) => setQuery(e.target.value)}
             onBlur={() => q && track("pricing_compare_search", { query: q })}
             placeholder={`Search ${featureCount} features, e.g. Form 16`}
-            className="h-11 w-full rounded-xl border border-line bg-white pl-9 pr-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
+            className="h-11 w-full rounded-xl border border-line bg-white pl-9 pr-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/60"
           />
         </label>
         <div className="flex flex-wrap items-center gap-2">
