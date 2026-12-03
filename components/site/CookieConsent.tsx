@@ -95,7 +95,7 @@ export function CookieConsent() {
       ) : null}
       <div ref={firstButton} className="mt-4 grid grid-cols-2 gap-3">
         <Button variant="secondary" onClick={() => choose("accepted")} className="w-full">
-          Accept analytics
+          Accept
         </Button>
         <Button variant="secondary" onClick={() => choose("rejected")} className="w-full">
           Reject
