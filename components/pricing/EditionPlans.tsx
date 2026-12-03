@@ -149,13 +149,16 @@ export function EditionPlans() {
                 )}
               </div>
               <p className="mt-3 text-sm leading-relaxed text-body lg:min-h-[66px]">{e.bestFor}</p>
+              {/* Core has a published price, so its button starts a demo instead of asking for a quote (owner, 03 Dec 2026, audit CR-03). */}
               <Button
-                href={`/demo?intent=quote&edition=${e.key}`}
+                href={e.key === "core" ? `/demo?edition=core` : `/demo?intent=quote&edition=${e.key}`}
                 variant={e.recommended ? "primary" : "secondary"}
                 className="mt-5 w-full"
-                onClick={() => track("pricing_quote_click", { edition: e.key, location: "plans" })}
+                onClick={() =>
+                  track("pricing_quote_click", { edition: e.key, location: "plans", cta: e.key === "core" ? "start" : "quote" })
+                }
               >
-                Get {e.key === "enterprise" ? "an" : "a"} {e.name} quote
+                {e.key === "core" ? "Start with Core" : `Get ${e.key === "enterprise" ? "an" : "a"} ${e.name} quote`}
               </Button>
 
               <p className="mt-6 text-sm font-bold text-ink">{e.plus ?? "Everything to run HR and payroll"}</p>

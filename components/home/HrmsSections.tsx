@@ -170,9 +170,9 @@ export function WhatIsNeevhrSection() {
           </p>
         </div>
         <div>
-          <h3 className="text-base font-semibold text-ink">Who it is for: HRMS for 500 to 5,000+ employees</h3>
+          <h3 className="text-base font-semibold text-ink">Who it is for: HRMS for 10 to 5,000+ employees</h3>
           <p className="mt-2 text-[15px] leading-relaxed text-body">
-            Indian organisations of roughly 500 to 5,000+ employees that have outgrown
+            Growing Indian companies, from 10 to 5,000+ employees, that have outgrown
             spreadsheets and disconnected HR tools. It is built for India only.
           </p>
           <p className="mt-3 text-sm text-muted">

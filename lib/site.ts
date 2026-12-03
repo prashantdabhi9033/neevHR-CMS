@@ -107,7 +107,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Who is NeevHR for?",
-    a: "Organisations of roughly 500 to 5,000+ employees that have outgrown spreadsheets and disconnected HR tools, and need structured HR, attendance and payroll with Indian statutory compliance.",
+    a: "Growing Indian companies, from 10 to 5,000+ employees, that have outgrown spreadsheets and disconnected HR tools, and need structured HR, attendance and payroll with Indian statutory compliance.",
   },
   {
     q: "Does NeevHR calculate PF, ESI, PT and TDS?",
@@ -145,7 +145,7 @@ export const faqGroups: { group: string; items: FaqItem[] }[] = [
       faqs[2],
       {
         q: "Is NeevHR suitable for small and medium businesses?",
-        a: "NeevHR is designed for organisations from about 500 employees upward. A smaller company with simple payroll may need less than a full HRMS; the guide for small businesses on this site explains what to check first.",
+        a: "Yes. NeevHR runs for companies from 10 to 5,000+ employees, and a company with 10 or fewer employees pays nothing for Core. The guide for small businesses on this site explains what to check first.",
       },
       {
         q: "Is NeevHR the best HRMS software in India?",
@@ -153,7 +153,7 @@ export const faqGroups: { group: string; items: FaqItem[] }[] = [
       },
       {
         q: "How many employees can NeevHR support?",
-        a: "NeevHR is designed for organisations from about 500 to 5,000+ employees. For larger workforces we size the deployment with you during evaluation rather than quote a fixed limit.",
+        a: "NeevHR runs for companies from 10 to 5,000+ employees. For larger workforces we size the deployment with you during evaluation rather than quote a fixed limit.",
       },
       {
         q: "Does NeevHR support multiple legal entities?",
@@ -284,7 +284,7 @@ export const faqGroups: { group: string; items: FaqItem[] }[] = [
       },
       {
         q: "Where is data hosted?",
-        a: "In India. NeevHR runs on servers in Mumbai.",
+        a: "The application and database run on servers in Mumbai, India. Email and push notifications use the providers named in our privacy policy.",
       },
       {
         q: "Does NeevHR hold SOC 2 or ISO 27001 certification?",

@@ -52,7 +52,7 @@ export const editions: Edition[] = [
     name: "Growth",
     tagline: "Add talent and analytics",
     // Owner, 26 Nov 2026: the Growth amount is no longer published; it is quoted.
-    quoteNote: "Quoted on your headcount and the modules you need",
+    quoteNote: "Quoted on your headcount and entities",
     bestFor: "Growing teams that hire every month and want structured reviews and their own reports.",
     plus: "Everything in Core, plus",
     highlights: [
@@ -453,7 +453,7 @@ export const quoteFactors = [
   { t: "Implementation", b: "Implementation scope and any fee are set out in the quote, based on entities, data migration and integrations." },
   { t: "Integrations", b: "Standard integrations (biometric ADMS, CSV import and export, API keys, webhooks) are part of the platform. Custom integration work is quoted separately." },
   { t: "Support", b: "The support model during implementation and after go-live is described in your quote." },
-  { t: "Minimum size", b: "NeevHR is designed for organisations from about 500 employees. Tell us your headcount and we will advise." },
+  { t: "Company size", b: "There is no minimum headcount: NeevHR runs for companies from 10 to 5,000+ employees, and a company with 10 or fewer employees pays nothing for Core. Tell us your headcount and we will suggest an edition." },
   { t: "Changing edition", b: "Start on the edition you need today and move up as you grow. Your data and configuration stay as they are." },
   { t: "Trial", b: "We run a guided demo on a structure close to yours. A trial or pilot can be discussed for your case." },
 ];
@@ -465,7 +465,7 @@ export const pricingFaqs: FaqItem[] = [
   },
   {
     q: "How much does NeevHR cost?",
-    a: "Core is ₹1 per employee per day, and your first 10 employees are free. Growth is quoted on your headcount and the modules you need, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
+    a: "Core is ₹1 per employee per day, and your first 10 employees are free. Growth is quoted on your headcount and entities, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
   },
   {
     q: "What does \"first 10 employees free\" mean?",

@@ -115,6 +115,27 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
         </span>
         <h3 className="mt-4 text-xl font-semibold text-ink">{t.doneTitle}</h3>
         <p className="mt-2 text-sm text-body">{t.doneBody}</p>
+        {/* Next steps while the visitor waits (audit CR-05). */}
+        <div className="mt-6 border-t border-line pt-5 text-left">
+          <p className="text-sm font-semibold text-ink">While you wait</p>
+          <ul className="mt-2 space-y-2 text-sm">
+            <li>
+              <a href="/downloads/NeevHR-Brochure-2026.pdf" className="font-medium text-brand underline underline-offset-2">
+                Download the 2-page brochure (PDF)
+              </a>
+            </li>
+            <li>
+              <Link href="/security" className="font-medium text-brand underline underline-offset-2">
+                How NeevHR protects employee data
+              </Link>
+            </li>
+            <li>
+              <Link href="/pricing" className="font-medium text-brand underline underline-offset-2">
+                Compare editions and pricing
+              </Link>
+            </li>
+          </ul>
+        </div>
       </div>
     );
   }

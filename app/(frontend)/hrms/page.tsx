@@ -197,7 +197,7 @@ const hrmsFaqs = [
   },
   {
     q: "Who is NeevHR built for?",
-    a: "Indian organisations of roughly 500 to 5,000+ employees that have outgrown spreadsheets and disconnected tools.",
+    a: "Growing Indian companies, from 10 to 5,000+ employees, that have outgrown spreadsheets and disconnected tools.",
   },
   {
     q: "Does NeevHR support multiple legal entities and locations?",
