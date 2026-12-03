@@ -55,7 +55,7 @@ export function HraCalculator() {
           Taxable HRA: <span className="tnum font-semibold text-ink">{inr(taxable)}</span> / month
         </p>
         <p className="mt-2 text-xs text-muted">
-          Section 10(13A) of the Income Tax Act (old regime). Indicative only.
+          Section 11 read with Schedule III of the Income-tax Act, 2025 (formerly section 10(13A) of the 1961 Act), old regime only. Indicative only.
         </p>
       </div>
     </div>

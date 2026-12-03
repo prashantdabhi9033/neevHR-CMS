@@ -119,15 +119,15 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Is there a mobile app?",
-    a: "Yes. The NeevHR mobile app for Android and iPhone is built and coming to Google Play and the App Store. Today, employees use self-service on the web, including from a phone browser, for attendance, leave, payslips, tax declarations, expenses and approvals.",
+    a: "The NeevHR mobile app for Android and iPhone is built, and coming to Google Play and the App Store. Today, employees use self-service on the web, including from a phone browser, for attendance, leave, payslips, tax declarations, expenses and approvals.",
   },
   {
     q: "How is our employee data protected?",
-    a: "Each company's data is kept separate inside the database (Postgres row-level security), sensitive identifiers such as PAN, Aadhaar and bank details are encrypted at the field level, access is controlled by roles and data scopes, and changes are audit-logged. Data is hosted in India.",
+    a: "Each company's data is kept separate inside the database (Postgres row-level security), sensitive identifiers such as PAN, Aadhaar and bank details are encrypted at the field level, access is controlled by roles and data scopes, and changes are audit-logged. The application and database are hosted in Mumbai, India; email and push notifications use the providers named in our privacy policy.",
   },
   {
     q: "How does NeevHR pricing work?",
-    a: "Pricing is based on employee count, modules, implementation requirements and integrations. NeevHR uses edition-based packaging priced in INR, and we prepare a quote for your team.",
+    a: "Core is ₹1 per employee per day, and a company with 10 or fewer employees pays nothing for Core. Growth and Enterprise are quoted for your team. All editions are priced in INR; see the pricing page for what each includes.",
   },
   aiFaq,
 ];

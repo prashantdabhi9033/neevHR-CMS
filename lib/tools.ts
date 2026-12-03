@@ -158,13 +158,15 @@ export const tools: Tool[] = [
     explanation: [
       "Employees' Provident Fund (EPF) is a statutory retirement scheme run by EPFO. Employee and employer each contribute 12% of PF wages (basic + DA). The employer's share is split between the Employees' Pension Scheme (EPS) and EPF.",
       "The PF wage ceiling is ₹25,000 a month from 17 September 2026 (S.O. 5109(E) under the Code on Social Security, 2020). EPS and EDLI are worked out on the same ₹25,000 ceiling, so the employer's EPS share is at most ₹2,083 a month (₹1,250 before). The Central Government's 1.16% pension subsidy stays on ₹15,000 (G.S.R. 890(E)) and is not deducted by the employer. Employees earning up to ₹25,000 are now covered compulsorily. Employers can contribute on the capped wage or on actual basic; the choice should be applied consistently. EPFO guidance on applying the change within September 2026 was awaited at the time of review.",
+      "Commentary differs on whether EPS and EDLI also moved to the ₹25,000 ceiling; this is how NeevHR applies it, so confirm the basis with your CA or PF consultant.",
+      "PF wage is usually basic + DA, but allowances paid to all employees can count as PF wages (Supreme Court, 2019), and under the Code's wage definition allowances above 50% of total pay are added back.",
     ],
     formula: [
       "PF wage = basic + DA (capped at ₹25,000 if the employer caps)",
       "Employee PF = 12% × PF wage",
       "Employer EPS = 8.33% × min(PF wage, ₹25,000), so at most ₹2,083 (₹15,000 and ₹1,250 before 17 Sep 2026)",
       "Employer EPF = 12% × PF wage − employer EPS",
-      "Employer also pays EDLI at 0.5% (on wages up to ₹25,000) and admin charges at 0.5%",
+      "Employer also pays EDLI at 0.5% (on wages up to ₹25,000) and admin charges at 0.5% (minimum ₹500 a month per establishment)",
     ],
     example: {
       title: "Basic + DA of ₹30,000, contribution on actual basic",
@@ -334,7 +336,7 @@ export const tools: Tool[] = [
       "Free statutory bonus calculator for India. Estimate annual bonus at 8.33% to 20% of the calculation wage, with the ₹21,000 eligibility limit and ₹7,000 or minimum wage ceiling.",
     explanation: [
       "Statutory bonus was governed by the Payment of Bonus Act, 1965 and is now covered by the Code on Wages, 2019, in force from 21 November 2025. Employees earning up to ₹21,000 a month (basic + DA) who have worked at least 30 days in the year are eligible.",
-      "Bonus is computed on a calculation wage: the lower of actual basic + DA and ₹7,000, or the applicable minimum wage if that is higher.",
+      "Bonus is computed on a calculation wage: the lower of actual basic + DA and ₹7,000, or the applicable minimum wage if that is higher. The ₹21,000 and ₹7,000 figures are as last notified, and wage follows the Code's definition (allowances above 50% of total pay are added back).",
     ],
     formula: [
       "Eligibility: basic + DA ≤ ₹21,000 a month and at least 30 working days",
@@ -637,7 +639,7 @@ export const tools: Tool[] = [
     metaDesc:
       "Free notice period calculator. Find the last working day from the resignation date and notice period, and the buyout amount if the employee leaves early.",
     explanation: [
-      "The notice period is set by the appointment letter or company policy, commonly 30, 60 or 90 days. The last working day is counted from the resignation date.",
+      "The notice period is set by the appointment letter or company policy, commonly 30, 60 or 90 days. The last working day is counted from the resignation date; whether the resignation day itself counts as day one is set by your policy, so the result can differ by a day.",
       "If an employee leaves before completing notice, the shortfall is usually recovered (bought out) at a daily rate of salary, unless the employer waives it or adjusts it against leave.",
     ],
     formula: [

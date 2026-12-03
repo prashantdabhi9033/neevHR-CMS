@@ -26,13 +26,13 @@ const groups = [
   },
   {
     title: "Banks and accounting",
-    body: "Salary payment files for upload to your bank, and accounting files for Tally Prime and Zoho Books from published payroll. You download a file and import it: NeevHR does not move money or post directly into accounting software.",
+    body: "Salary payment files for upload to your bank, and accounting files for Tally Prime and Zoho Books from published payroll. You download a file and import it: The first import is checked with your accounts team during implementation. NeevHR does not move money or post directly into accounting software.",
     items: ["Bank files: generic, HDFC, ICICI, SBI, Axis, Kotak (CSV)", "NEFT or RTGS by amount", "Tally Prime vouchers (XML)", "Zoho Books journals (CSV)", "Journal voucher CSV with GL mapping", "Cost-centre split"],
   },
   {
     title: "Statutory portals",
     body: "Files in the formats the government portals accept, generated from the published payroll run, for your team to upload.",
-    items: ["EPFO ECR", "ESIC contribution file", "Form 24Q (FVU text format)", "Challans"],
+    items: ["EPFO ECR", "ESIC contribution file", "Form 24Q text file (validate with FVU)", "Challans"],
   },
   {
     title: "Messaging channels",

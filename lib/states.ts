@@ -62,7 +62,7 @@ export const statesA: StateGuide[] = [
     lwf: {
       body: [
         "Gujarat's Labour Welfare Fund is collected under the Gujarat Labour Welfare Fund Act, 1953 for employees on the register in June and December. The employer deducts the employee share from June and December wages and pays both shares online to the Gujarat Labour Welfare Board.",
-        "The commonly applied rates are ₹6 per employee and ₹12 per employer each half-year. The Act allows the employee rate to be raised to ₹6 by notification; confirm the current rate with the Board.",
+        "The commonly applied rates are ₹6 per employee and ₹12 per employer each half-year. Rates change by notification, so confirm the current rate with the Board before the June and December deductions.",
       ],
       facts: [
         ["Contribution", "₹6 employee, ₹12 employer, per half-year"],

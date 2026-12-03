@@ -197,7 +197,7 @@ export const industries: Industry[] = [
       "Exit and full & final settlement",
       "Payroll",
       "Employee self-service",
-      "Mobile app for Android and iPhone",
+      "Mobile app for Android and iPhone (store release pending)",
     ],
     modules: [
       { slug: "rostering", name: "Shifts & roster", why: "Coverage-aware weekly rosters for each outlet." },
@@ -367,10 +367,10 @@ export const industries: Industry[] = [
     h1: "HRMS Software for Logistics & Transport Companies",
     tagline: "Hubs, drivers and field staff on one payroll.",
     intro:
-      "Logistics and transport companies need an HRMS that handles hub-based shifts, staff who are rarely at a desk, multi-state payroll and statutory compliance. NeevHR covers hubs today. Field tracking is built and runs from the mobile app.",
+      "Logistics and transport companies need an HRMS that handles hub-based shifts, staff who are rarely at a desk, multi-state payroll and statutory compliance. NeevHR covers hubs today. Field tracking is built into the mobile app, whose store release is pending.",
     overview: [
       "Warehouses and hubs run in shifts, while drivers and delivery staff spend the day on the road. HR needs attendance for both, and payroll that respects each state's PT and LWF.",
-      "NeevHR runs hub rosters and biometric attendance, and pays a distributed workforce with state-wise statutory deductions. Field tracking with geofences and consent is built into the platform and runs from the NeevHR mobile app.",
+      "NeevHR runs hub rosters and biometric attendance, and pays a distributed workforce with state-wise statutory deductions. Field tracking with geofences and consent is built into the platform and runs from the NeevHR mobile app (store release pending).",
     ],
     challenges: [
       "Attendance for hub, warehouse and driver staff",
@@ -395,7 +395,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         q: "Can NeevHR track drivers and field staff?",
-        a: "Field tracking with geofences, duty-hours location and employee consent is built into NeevHR and runs from the mobile app.",
+        a: "Field tracking with geofences, duty-hours location and employee consent is built into NeevHR and runs from the mobile app, which is coming to Google Play and the App Store.",
       },
       {
         q: "Can we run payroll for employees in many states?",
@@ -508,7 +508,7 @@ export const industries: Industry[] = [
       "Asset issue and return",
       "Payroll",
       "Employee self-service",
-      "Mobile app for Android and iPhone",
+      "Mobile app for Android and iPhone (store release pending)",
     ],
     modules: [
       { slug: "rostering", name: "Shifts & roster", why: "Department rosters with coverage checks." },

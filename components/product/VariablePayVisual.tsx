@@ -101,7 +101,7 @@ export function VariablePayVisual() {
         </div>
       </Card>
       <p className="mt-4 text-center text-[11.5px] text-slate-500">
-        The same module runs the statutory bonus under the Payment of Bonus Act · 8.33% to 20% · Form C and Form D
+        The same module runs the statutory bonus under the Code on Wages, 2019 · 8.33% to 20% · Form C and Form D
       </p>
     </VisualStage>
   );

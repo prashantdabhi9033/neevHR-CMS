@@ -105,7 +105,9 @@ export const glossary: GlossaryTerm[] = [
       "Employee contribution: 12% of PF wages (basic plus dearness allowance).",
       "Employer contribution: 12% of PF wages, of which 8.33% goes to the Employees' Pension Scheme (EPS) on wages up to the ceiling of ₹25,000 (a maximum of ₹2,083 a month from 17 September 2026; ₹1,250 before) and the balance to EPF.",
       "The PF wage ceiling is ₹25,000 a month from 17 September 2026. EPS and EDLI use the same ceiling. Employees earning up to ₹25,000 must be covered; employers may contribute on actual wages above the ceiling.",
-      "Employers also pay EDLI (0.5%, on wages up to ₹25,000) and EPF administration charges (0.5%).",
+      "Employers also pay EDLI (0.5%, on wages up to ₹25,000) and EPF administration charges (0.5%, minimum ₹500 a month per establishment).",
+      "Commentary differs on whether EPS and EDLI also moved to the ₹25,000 ceiling; this is how NeevHR applies it, so confirm the basis with your CA or PF consultant.",
+      "PF wage is usually basic + DA, but allowances paid to all employees can count as PF wages (Supreme Court, 2019), and under the Code's wage definition allowances above 50% of total pay are added back.",
       "Each member has a Universal Account Number (UAN) that stays with them across employers.",
     ],
     whyHrCares:

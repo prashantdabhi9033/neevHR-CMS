@@ -273,7 +273,7 @@ export const moduleExtras: Record<string, ModuleExtra> = {
       },
       {
         q: "Is the Form 24Q file ready to upload?",
-        a: "NeevHR generates the Form 24Q text file in the NSDL FVU format. Validate it with the government file validation utility before filing.",
+        a: "NeevHR prepares the Form 24Q text file for the Protean FVU utility. Validate it with the government file validation utility before filing.",
       },
     ],
   },

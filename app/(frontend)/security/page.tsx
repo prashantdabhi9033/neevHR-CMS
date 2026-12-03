@@ -36,7 +36,7 @@ const groups: { id: string; title: string; items: { t: string; b: string }[] }[]
     title: "Application security",
     items: [
       { t: "Authentication", b: "Email and password sign-in with account lockout after repeated failed attempts." },
-      { t: "Password policy", b: "At least 12 characters with mixed character types, the last five passwords blocked, and 90-day expiry." },
+      { t: "Password policy", b: "At least 12 characters with mixed character types, previous passwords blocked from reuse, and 90-day expiry." },
       { t: "Session management", b: "Per-company idle and absolute session timeouts, a limit on concurrent sessions, and session revocation." },
       { t: "Authorization and RBAC", b: "Permissions are granted through roles, with time-bound grants and separation-of-duties checks on conflicting roles." },
       { t: "Data scopes", b: "Each role sees only the entities, departments or teams in its scope, per module." },
@@ -49,7 +49,7 @@ const groups: { id: string; title: string; items: { t: string; b: string }[] }[]
     items: [
       { t: "Tenant isolation", b: "Every company's data is separated by Postgres row-level security enforced in the database. The application connects with a role that cannot bypass it." },
       { t: "Encryption in transit", b: "All traffic to the application is served over HTTPS." },
-      { t: "Encryption at rest", b: "PAN, Aadhaar, UAN, ESI number, bank account and IFSC are encrypted at the field level with AES-256-GCM, with key rotation." },
+      { t: "Field-level encryption", b: "PAN, Aadhaar, UAN, ESI number, bank account and IFSC are encrypted at the field level with AES-256-GCM, with key rotation." },
       { t: "Field-level protection", b: "Sensitive fields can be shown in full, masked or hidden per role, module and data class." },
       { t: "Backup and recovery", b: "Database backups and a documented restore procedure are in place. Recovery objectives are discussed during security review." },
     ],
@@ -77,7 +77,7 @@ const groups: { id: string; title: string; items: { t: string; b: string }[] }[]
       { t: "Sensitive data views", b: "A log of who viewed salary, PAN, Aadhaar and bank details." },
       { t: "Tamper-evident audit trail", b: "Each entry is sealed with the one before it, so an entry changed or removed in the database shows up when the trail is verified." },
       { t: "Access reviews", b: "Periodic reviews where owners confirm or remove what each person can reach." },
-      { t: "Second-admin approval", b: "An optional setting so role and workflow changes need a second admin." },
+      { t: "Second-admin approval", b: "An optional setting so role changes need a second admin." },
       { t: "Vendor support access", b: "NeevHR support signs in only while your Company Admin allows it. Access is time-boxed and read-only unless you allow changes." },
     ],
   },

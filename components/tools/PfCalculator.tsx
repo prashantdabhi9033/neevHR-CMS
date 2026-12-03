@@ -54,7 +54,7 @@ export function PfCalculator() {
         </div>
         <p className="mt-4 text-xs text-muted">
           Employer share splits into EPS (8.33% of wages up to ₹25,000, so up to ₹2,083 from 17 Sep 2026) and EPF. EDLI and
-          admin charges (~0.5%) are not shown. Indicative only.
+          admin charges (0.5%, minimum ₹500 a month per establishment) are not shown. Indicative only.
         </p>
       </div>
     </div>

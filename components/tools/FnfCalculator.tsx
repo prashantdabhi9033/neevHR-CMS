@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { NumberField, ResultRow } from "./CalcUI";
+import { NumberField, ResultRow, SegField } from "./CalcUI";
 import { inr } from "@/lib/format";
 
 const GRATUITY_CAP = 2000000;
@@ -17,12 +17,14 @@ export function FnfCalculator() {
   const [shortfall, setShortfall] = useState("0");
   const [loan, setLoan] = useState("0");
   const [otherDue, setOtherDue] = useState("0");
+  const [type, setType] = useState<"permanent" | "fixed">("permanent");
 
   const n = (v: string) => Math.max(0, parseFloat(v) || 0);
   const salary = (n(gross) / Math.max(1, n(monthDays))) * n(daysWorked);
   const encash = (n(basic) / 30) * n(leave);
   const y = n(years) + (n(months) > 6 ? 1 : 0);
-  const gratEligible = n(years) >= 5;
+  const gratMinYears = type === "fixed" ? 1 : 5;
+  const gratEligible = n(years) >= gratMinYears;
   const gratuity = gratEligible ? Math.min((15 * n(basic) * y) / 26, GRATUITY_CAP) : 0;
   const noticeRecovery = (n(basic) / 30) * n(shortfall);
   const earnings = salary + encash + gratuity + n(otherDue);
@@ -39,6 +41,15 @@ export function FnfCalculator() {
           <NumberField label="Days in that month" value={monthDays} onChange={setMonthDays} suffix="days" />
         </div>
         <NumberField label="Leave balance to encash" value={leave} onChange={setLeave} suffix="days" />
+        <SegField
+          label="Employment type"
+          value={type}
+          options={[
+            { label: "Permanent", value: "permanent" },
+            { label: "Fixed-term", value: "fixed" },
+          ]}
+          onChange={setType}
+        />
         <div className="grid grid-cols-2 gap-3">
           <NumberField label="Service: years" value={years} onChange={setYears} suffix="yrs" />
           <NumberField label="and months" value={months} onChange={setMonths} suffix="mo" />
@@ -57,7 +68,7 @@ export function FnfCalculator() {
         <div className="mt-5">
           <ResultRow label="Salary for days worked" value={inr(salary)} />
           <ResultRow label="Leave encashment" value={inr(encash)} />
-          <ResultRow label={gratEligible ? `Gratuity (${y} yrs)` : "Gratuity (under 5 yrs)"} value={inr(gratuity)} />
+          <ResultRow label={gratEligible ? `Gratuity (${y} ${y === 1 ? "yr" : "yrs"})` : `Gratuity (under ${gratMinYears} yr${gratMinYears > 1 ? "s" : ""})`} value={inr(gratuity)} />
           <ResultRow label="Other dues" value={inr(n(otherDue))} />
           <ResultRow label="Less notice recovery" value={`−${inr(noticeRecovery)}`} />
           <ResultRow label="Less loan or advance" value={`−${inr(n(loan))}`} />
@@ -66,7 +77,9 @@ export function FnfCalculator() {
         <p className="mt-4 text-xs text-muted">
           Leave encashment and notice recovery at basic ÷ 30 per day (some
           policies use gross). Gratuity uses the 5-year rule for permanent employees
-          (fixed-term employees qualify after 1 year). Indicative only.
+          and 1 year for fixed-term employees (Code on Social Security, 2020), on
+          Basic + DA; under the Code&apos;s wage definition, allowances above 50% of
+          total pay are added back. Indicative only.
         </p>
       </div>
     </div>

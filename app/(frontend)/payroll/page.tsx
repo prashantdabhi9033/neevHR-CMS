@@ -28,7 +28,7 @@ const capabilities: { name: string; detail: string; href?: string }[] = [
   { name: "Labour Welfare Fund", detail: "Monthly, half-yearly or annual deductions per state, with LWF challan.", href: "/glossary/lwf" },
   { name: "TDS", detail: "Old and new regime projection with declarations, proofs, HRA, previous-employer income, surcharge and marginal relief." },
   { name: "Form 16", detail: "Part A and Part B generated as employer-issued PDFs, with Form 12BA." },
-  { name: "Form 24Q", detail: "Quarterly return text file in the NSDL FVU format, with Annexure II in Q4 and Form 27A. Validate with the government utility before filing." },
+  { name: "Form 24Q", detail: "Quarterly return text file prepared for the Protean FVU utility, with Annexure II in Q4 and Form 27A. Validate with the government utility before filing." },
   { name: "ECR", detail: "EPFO ECR text file generated from the published payroll run." },
   { name: "Bank response", detail: "Import your bank's response file with a column mapping you set, to record UTRs and failed transfers, then re-pay from one list." },
   { name: "Challans", detail: "PF challan by account, TDS challan (ITNS 281) with challan-number capture, PT and LWF challans. Payment itself is made on the government portals." },

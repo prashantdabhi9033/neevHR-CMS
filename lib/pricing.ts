@@ -171,7 +171,7 @@ export const featureGroups: FeatureGroup[] = [
     group: "Time and attendance",
     icon: "clock",
     features: [
-      { name: "Biometric device integration", desc: "Punches over the ADMS push protocol used by many eSSL, ZKTeco and Matrix devices, or by file import.", href: "/features/attendance", tiers: ALL },
+      { name: "Biometric device integration", desc: "Punches over the ADMS push protocol used by many eSSL, ZKTeco and Matrix devices, or by file import. Your models are confirmed during onboarding.", href: "/features/attendance", tiers: ALL },
       { name: "Biometric device management", desc: "Send employees to devices, remove leavers, set card numbers and location scope, compare each device's user list with NeevHR, and get an offline alert. Fingerprint and face templates stay on the device.", href: "/features/attendance", tiers: GROWTH_UP },
       { name: "Geofenced and web check-in", desc: "Punch from the web or the mobile app, inside the geofence you set, with an office network allowlist for web punches.", href: "/features/attendance#geofenced-and-web-check-in", tiers: GROWTH_UP },
       { name: "QR code attendance", desc: "Employees scan a QR code at the site with the NeevHR mobile app, from a kiosk tablet whose code changes every 30 seconds or a printed poster in English and Hindi, with a geofence per point. ", href: "/features/attendance", tiers: GROWTH_UP, status: "store-pending" },
@@ -305,7 +305,7 @@ export const featureGroups: FeatureGroup[] = [
       { name: "Approve from email", desc: "Approvers can approve or reject from the request email, once a Company Admin switches it on.", href: "/features/manager-self-service#approve-from-email", tiers: ALL },
       { name: "Approve from Slack, Teams or WhatsApp", desc: "Each app is connected per company with a setup guide, using your own app or business account. WhatsApp message charges are billed by Meta. Money and pay requests are approved only inside NeevHR.", href: "/features/approval-channels", tiers: GROWTH_UP },
       { name: "Roles and permissions", desc: "Advanced adds custom roles, data scopes, field-level masking, time-bound grants and separation-of-duties checks.", tiers: ["Standard", "Standard", "Advanced"] },
-      { name: "Access reviews and second-admin approval", desc: "Confirm who can reach what, and require a second admin for role and workflow changes.", href: "/security#audit", tiers: ENT_ONLY },
+      { name: "Access reviews and second-admin approval", desc: "Confirm who can reach what, and require a second admin for role changes.", href: "/security#audit", tiers: ENT_ONLY },
       { name: "Audit trail", desc: "Administrative, payroll and permission changes are logged.", tiers: ALL },
       { name: "Sensitive data view log", desc: "Who viewed salary, PAN, Aadhaar and bank details.", href: "/security#audit", tiers: ENT_ONLY },
       { name: "Notification templates and delivery log", desc: "Edit templates and see what was delivered.", href: "/integrations", tiers: GROWTH_UP },

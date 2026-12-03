@@ -212,9 +212,9 @@ export function WhyNeevhrSection() {
 }
 
 const integrations = [
-  { title: "Biometric devices", body: "Punches over the ADMS (iClock) push protocol used by many eSSL, ZKTeco and Matrix devices.", href: "/integrations" },
+  { title: "Biometric devices", body: "Punches over the ADMS (iClock) push protocol used by many eSSL, ZKTeco and Matrix devices. Your models are confirmed during onboarding.", href: "/integrations" },
   { title: "Bank salary files", body: "Files for HDFC, ICICI, SBI, Axis and Kotak, or a generic file, with NEFT or RTGS by amount.", href: "/integrations" },
-  { title: "Tally Prime and Zoho Books", body: "Vouchers and journals from published payroll, as files your accounts team imports.", href: "/integrations" },
+  { title: "Tally Prime and Zoho Books", body: "Vouchers and journals from published payroll, as files your accounts team imports. The import is checked with your team during implementation.", href: "/integrations" },
   { title: "Slack, Teams and WhatsApp", body: "Approve or reject requests from the apps your people use, connected per company.", href: "/features/approval-channels" },
   { title: "Sign in with Google", body: "Your company's own accounts. Sign in with Microsoft is built and being switched on.", href: "/security#sign-in" },
   { title: "API and webhooks", body: "Scoped API keys and signed outbound webhooks, plus CSV import and export.", href: "/integrations" },

@@ -160,7 +160,7 @@ const blocks: Block[] = [
       "Payslips, Form 16 and tax declarations with proofs",
       "Helpdesk tickets and surveys",
       "Confidential POSH complaints to the Internal Committee",
-      "Mobile app for Android and iPhone",
+      "Mobile app for Android and iPhone (store release pending)",
     ],
     links: [{ label: "Self-service & mobile", href: "/mobile" }],
   },
@@ -241,7 +241,7 @@ const hrmsFaqs = [
   },
   {
     q: "How is NeevHR priced?",
-    a: "Pricing is based on employee count, modules, implementation requirements and integrations, in INR, with edition-based packaging.",
+    a: "Core is ₹1 per employee per day, and a company with 10 or fewer employees pays nothing for Core. Growth and Enterprise are quoted for your team. All editions are priced in INR.",
   },
   {
     q: "Is NeevHR available in Hindi?",

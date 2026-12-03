@@ -15,7 +15,7 @@ import { states } from "@/lib/states";
 export const metadata: Metadata = pageMeta({
   title: "India Payroll: PF, ESI, PT, LWF, TDS, Form 16",
   description:
-    "Run Indian payroll with EPF, ESI, professional tax, LWF, TDS, Form 24Q, Form 16, gratuity and statutory bonus in one system. Rules, due dates and how NeevHR handles each.",
+    "Run Indian payroll with EPF, ESI, professional tax, LWF, TDS, Form 24Q (now Form 138), Form 16 (now Form 130), gratuity and statutory bonus in one system. Rules, due dates and how NeevHR handles each.",
   path: "/india-payroll",
 });
 
@@ -41,7 +41,9 @@ const sections: Section[] = [
       "Employee and employer each contribute 12% of PF wages (basic plus DA). Of the employer's share, 8.33% goes to EPS on wages up to the same ₹25,000 ceiling (at most ₹2,083 a month from 17 September 2026, ₹1,250 before). The Central Government's 1.16% pension share stays on ₹15,000 under G.S.R. 890(E).",
       "The PF wage ceiling is ₹25,000 a month from 17 September 2026, and employees earning up to ₹25,000 are now covered compulsorily. Employers may contribute on higher actual wages. EPFO guidance on applying the change within September 2026 was awaited at the time of review.",
       "EPF now runs under the EPF Scheme 2026, EPS 2026 and EDLI Scheme 2026, framed under the Code on Social Security, 2020.",
-      "Employers also pay EDLI (0.5%) and administration charges (0.5%).",
+      "Employers also pay EDLI (0.5%) and administration charges (0.5%, minimum ₹500 a month per establishment).",
+      "Commentary differs on whether EPS and EDLI also moved to the ₹25,000 ceiling; this is how NeevHR applies it, so confirm the basis with your CA or PF consultant.",
+      "PF wage is usually basic + DA, but allowances paid to all employees can count as PF wages (Supreme Court, 2019), and under the Code's wage definition allowances above 50% of total pay are added back.",
       "Contributions and the ECR are due by the 15th of the following month.",
     ],
     neevhr: [
@@ -129,7 +131,7 @@ const sections: Section[] = [
       "The fourth-quarter return carries annual salary details (Annexure II).",
     ],
     neevhr: [
-      "Generates the Form 24Q return text file in the NSDL FVU format, with Annexure II in Q4 and Form 27A.",
+      "Prepares the Form 24Q return text file for validation with the Protean FVU utility, with Annexure II in Q4 and Form 27A.",
       "Validate the file with the government file validation utility before filing.",
     ],
     links: [{ label: "Form 16 explained", href: "/blog/form-16-explained" }],

@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMeta({
 // Facts in this policy were checked against the product, the mobile app and the
 // hosting setup on 17 Oct 2026. Update `lastUpdated` whenever the substance changes,
 // and keep the sub-processor table in step with what is actually configured.
-const lastUpdated = "01 Nov 2026";
+const lastUpdated = "03 Dec 2026";
 
 // Legal entity and registered address confirmed by the owner on 17 Oct 2026.
 // OWNER TO CONFIRM: the named Grievance Officer (IT Rules 2011, rule 5(9)); until then a role-based contact.
@@ -315,7 +315,7 @@ export default function PrivacyPage() {
               <li>with the employer, for data we process on its behalf;</li>
               <li>
                 with integrations the employer chooses to switch on, such as attendance devices, accounting systems or
-                SMS and WhatsApp providers, under the employer&apos;s instructions;
+                SMS, WhatsApp, Slack or Microsoft Teams, which run on the employer&apos;s own accounts with those providers, under the employer&apos;s instructions;
               </li>
               <li>
                 with government authorities, courts or regulators when the law requires it. Statutory returns such as PF,

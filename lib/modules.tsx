@@ -406,7 +406,7 @@ export const modules: Record<string, ModuleContent> = {
       "Track every PF, ESI, PT, LWF and TDS obligation with a due-date calendar, drive returns from draft to filed, and generate Form 16 and Form 12BA for the completed financial year.",
     capabilities: [
       { title: "Obligation register", body: "Every filing with its due date, amount, statute and status, with late-charge estimates." },
-      { title: "Returns workflow", body: "Create, prepare and file 24Q, PF ECR, ESI, PT and LWF returns with real portal references." },
+      { title: "Returns workflow", body: "Prepare 24Q, PF ECR, ESI, PT and LWF returns, then record the portal acknowledgement once your team files them." },
       { title: "Form 16 & 12BA", body: "Generate and distribute Form 16 with quarter-wise deposit reconciliation, and Form 12BA perquisites." },
       { title: "Filing calendar", body: "A month calendar of what is due, filed, pending and overdue." },
       { title: "Rate changes on the right date", body: "When a statutory rate or limit changes, NeevHR applies it from its start date. Months already paid keep their old rates." },
