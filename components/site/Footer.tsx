@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { StoreBadges } from "@/components/site/StoreBadges";
 import { SocialIcon } from "@/components/site/SocialIcon";
+import { CookieSettingsButton } from "@/components/site/CookieConsent";
 import { site } from "@/lib/site";
 
 const cols = [
@@ -166,6 +167,11 @@ export function Footer() {
                     </Link>
                   </li>
                 ))}
+                {col.title === "Legal" ? (
+                  <li>
+                    <CookieSettingsButton className="foot-link cursor-pointer text-left" />
+                  </li>
+                ) : null}
               </ul>
             </div>
           ))}

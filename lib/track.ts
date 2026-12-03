@@ -1,5 +1,8 @@
 // GA4 conversion & engagement events.
-// A no-op until NEXT_PUBLIC_GA_ID is set (or runs in debug mode if requested).
+// Every call is a no-op unless the visitor has accepted analytics cookies
+// (lib/consent.ts) and GA has loaded, which needs NEXT_PUBLIC_GA_ID.
+
+import { hasAnalyticsConsent } from "@/lib/consent";
 
 type Gtag = (
   cmd: "event" | "config" | "set" | "js",
@@ -17,6 +20,7 @@ function isDebugMode(): boolean {
 
 export function track(name: string, params: Record<string, unknown> = {}) {
   if (typeof window === "undefined") return;
+  if (!hasAnalyticsConsent()) return;
   const payload = {
     page_path: window.location.pathname,
     page_location: window.location.href,

@@ -1,33 +1,20 @@
-import Script from "next/script";
-import { Suspense } from "react";
-import { AnalyticsListener } from "@/components/site/AnalyticsListener";
+import { AnalyticsGate } from "@/components/site/AnalyticsGate";
+import { CookieConsent } from "@/components/site/CookieConsent";
 
-// Google Analytics 4. Set NEXT_PUBLIC_GA_ID (e.g. G-XXXXXXXXXX) in the
-// environment to enable. Renders nothing until an ID is provided.
+// Google Analytics 4, loaded only after the visitor accepts analytics cookies
+// (DPDP Act 2023). Set NEXT_PUBLIC_GA_ID (for example G-XXXXXXXXXX) in the
+// environment to enable it. With no ID, or an ID in an unexpected format, GA
+// never loads; the consent banner still lets visitors record their choice.
+const GA_ID_PATTERN = /^G-[A-Z0-9]{4,20}$/;
+
 export function Analytics() {
-  const id = process.env.NEXT_PUBLIC_GA_ID || "G-ZDBTJ2CRCZ";
-  if (!id) return null;
+  const raw = process.env.NEXT_PUBLIC_GA_ID?.trim() ?? "";
+  const id = GA_ID_PATTERN.test(raw) ? raw : null;
 
   return (
     <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${id}`}
-        strategy="afterInteractive"
-      />
-      <Script id="ga4-init" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${id}', {
-            send_page_view: false,
-            anonymize_ip: true
-          });
-        `}
-      </Script>
-      <Suspense fallback={null}>
-        <AnalyticsListener />
-      </Suspense>
+      {id ? <AnalyticsGate id={id} /> : null}
+      <CookieConsent />
     </>
   );
 }

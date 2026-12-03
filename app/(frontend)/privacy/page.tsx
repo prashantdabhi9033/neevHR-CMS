@@ -421,14 +421,16 @@ export default function PrivacyPage() {
             <Table
               head={["Name", "Type", "Purpose", "Duration"]}
               rows={[
-                ["_ga, _ga_*", "Analytics cookie (Website)", "Google Analytics: tells visits apart to produce usage statistics", "Up to 2 years"],
+                ["_ga, _ga_*", "Analytics cookie (Website)", "Google Analytics: tells visits apart to produce usage statistics. Set only if you accept analytics in the cookie banner", "Up to 2 years"],
+                ["Cookie choice", "Local storage (Website)", "Remembers whether you accepted or rejected analytics cookies", "Until you clear it or change your choice"],
                 ["Pop-up preference", "Local storage (Website)", "Remembers that you closed the demo pop-up", "Until it expires or you clear it"],
                 ["Sign-in session", "Essential (Platform)", "Keeps you securely signed in", "The session, as set by your employer"],
               ]}
             />
             <p>
-              We do not use advertising or cross-site tracking cookies. You can block or delete cookies in your browser
-              settings, or opt out of Google Analytics with Google&apos;s browser add-on. Blocking essential cookies will stop
+              We do not use advertising or cross-site tracking cookies. Analytics cookies are set only after you accept
+              them in the cookie banner, and you can change that choice at any time from &ldquo;Cookie settings&rdquo; in
+              the footer. You can also block or delete cookies in your browser settings, or opt out of Google Analytics with Google&apos;s browser add-on. Blocking essential cookies will stop
               you from signing in to the Platform. Our{" "}
               <Link href="/cookies" className="font-medium text-brand hover:underline">
                 Cookie Policy
