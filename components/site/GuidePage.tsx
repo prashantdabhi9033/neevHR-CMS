@@ -205,7 +205,7 @@ export function GuidePage({ g }: { g: Guide }) {
               <p className="mt-1 text-sm text-white/80">A walkthrough on your own policies and data.</p>
             </div>
             <Button href="/demo" variant="inverse">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>

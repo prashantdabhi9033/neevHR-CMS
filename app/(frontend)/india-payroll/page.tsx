@@ -283,7 +283,7 @@ export default function IndiaPayrollPage() {
           <p className="mt-3 text-sm text-muted">Last reviewed: {displayDate(pageDateISO("/india-payroll", true))}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="/demo" size="lg">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
             <Button href="/payroll" variant="secondary" size="lg">
@@ -433,7 +433,7 @@ export default function IndiaPayrollPage() {
               </p>
             </div>
             <Button href="/demo" size="lg" variant="inverse">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>

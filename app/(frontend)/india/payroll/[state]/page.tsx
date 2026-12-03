@@ -206,7 +206,7 @@ export default async function StatePayrollPage({ params }: Params) {
               <p className="mt-1 text-sm text-white/80">PT and LWF by work location, with PF, ESI and TDS in the same run.</p>
             </div>
             <Button href="/demo" variant="inverse">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>

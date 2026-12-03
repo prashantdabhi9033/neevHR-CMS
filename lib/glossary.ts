@@ -16,6 +16,8 @@ export type GlossaryTerm = {
   howItWorks: string[];
   whyHrCares: string;
   example: { title: string; lines: string[] };
+  /** Common questions shown on the page (and as FAQPage data). Real questions only (audit SEO-02). */
+  faqs?: { q: string; a: string }[];
   /** True when the term carries statutory rates or thresholds. */
   statutory?: boolean;
   product: { label: string; href: string }[];
@@ -81,8 +83,14 @@ export const glossary: GlossaryTerm[] = [
         "Vendor A calls its product an HRIS and covers employee records and leave.",
         "Vendor B calls its product an HRMS and covers records, attendance, payroll and statutory filing outputs.",
         "For an Indian company running monthly payroll, Vendor B's scope is the relevant comparison.",
+        "Check whether statutory outputs (ECR, ESIC file, Form 24Q) are produced by the product itself",
       ],
     },
+    faqs: [
+      { q: "Is HRIS the same as HRMS?", a: "The terms overlap. HRIS usually means the employee system of record, while HRMS usually adds operational processes such as attendance, leave and payroll. Vendors use the words loosely, so compare actual features rather than labels." },
+      { q: "What data does an HRIS hold?", a: "Personal and contact details, job and grade, department and location, reporting line, employment dates and history, documents and statutory identifiers such as PAN, UAN and ESI number." },
+      { q: "When does a company outgrow a basic HRIS?", a: "Usually when payroll, attendance and leave run in separate tools and have to be reconciled every month, or when the company starts working in several states with different PT and LWF rules." },
+    ],
     product: [
       { label: "HRMS software", href: "/hrms" },
       { label: "Employee records", href: "/features/employees" },
@@ -192,8 +200,14 @@ export const glossary: GlossaryTerm[] = [
         "Employee A works in a state that levies PT: the state slab is deducted each month.",
         "Employee B works in a state with no PT: nothing is deducted.",
         "The payroll must pick the slab from each employee's work location.",
+        "Maharashtra, man earning above ₹10,000: ₹200 a month and ₹300 in February, ₹2,500 a year",
       ],
     },
+    faqs: [
+      { q: "Which states do not levy professional tax?", a: "Several states and union territories do not levy PT, including Delhi, Haryana, Uttar Pradesh and Rajasthan. Employees working there have no PT deduction, even if the company's head office is in a PT state." },
+      { q: "Is professional tax deductible for income tax?", a: "Under the old tax regime, PT paid is deducted from salary income. The new tax regime does not allow this deduction." },
+      { q: "Who pays PT when an employee moves between states?", a: "The state of the employee's work location in each month decides the slab. On a transfer, payroll should switch states from the effective date of the move." },
+    ],
     product: [
       { label: "India payroll", href: "/india-payroll" },
       { label: "Statutory compliance", href: "/features/compliance" },
@@ -224,13 +238,21 @@ export const glossary: GlossaryTerm[] = [
       lines: [
         "Deductions happen only in the two months the state specifies, for example June and December.",
         "In other months no LWF appears on the payslip.",
+        "Gujarat: ₹6 employee and ₹12 employer, in June and December",
+        "Maharashtra: ₹25 employee and ₹75 employer, in June and December",
       ],
     },
+    faqs: [
+      { q: "Which states have a Labour Welfare Fund?", a: "Several states have an LWF Act, including Maharashtra, Karnataka, Gujarat, Tamil Nadu and Haryana, and the amounts and months differ in each. Our state-wise guide lists the current rules." },
+      { q: "Is LWF deducted for every employee?", a: "Not always. Each state Act decides who is covered: some exclude managerial or supervisory staff above a wage limit, and some apply only to establishments above a minimum size. The employee's work location decides which state's rules apply." },
+      { q: "What if LWF is not deducted on time?", a: "The employer remains liable to pay both shares to the state Labour Welfare Board, and late payment can attract interest or penalties under the state Act. Because the deduction months are few, a missed month is easy to overlook until an inspection." },
+    ],
     product: [
       { label: "India payroll", href: "/india-payroll" },
       { label: "Statutory compliance", href: "/features/compliance" },
     ],
     related: [
+      { label: "LWF state by state", href: "/blog/labour-welfare-fund-state-wise" },
       { label: "PT", href: "/glossary/pt" },
       { label: "Payroll compliance", href: "/payroll" },
     ],
@@ -292,8 +314,14 @@ export const glossary: GlossaryTerm[] = [
         "Employer PF of ₹36,000 a year (12% of the ₹25,000 ceiling) is included in CTC.",
         "Gross salary = ₹9,00,000 − ₹36,000 = ₹8,64,000 (₹72,000 a month).",
         "Take-home is gross minus employee PF, PT and TDS.",
+        "If the company also includes a gratuity provision of 4.81% of basic, gross falls by that amount too",
       ],
     },
+    faqs: [
+      { q: "Is gratuity part of CTC?", a: "It depends on the company. Many include a gratuity provision in CTC, commonly about 4.81% of basic (15 ÷ 26 of a month's basic for each year, spread over 12 months). Others leave it out because it is paid only on exit after the qualifying service." },
+      { q: "Why did some salaries change when the PF ceiling rose?", a: "Where CTC includes employer PF and the employer contributes on capped wages, the ceiling rise from ₹15,000 to ₹25,000 from 17 September 2026 raised the maximum employer PF from ₹1,800 to ₹3,000 a month. If CTC stays the same, gross salary falls by the difference unless the company revises CTC." },
+      { q: "Is employer ESI part of CTC?", a: "For employees covered by ESI, many companies include the employer's 3.25% ESI contribution in CTC, in the same way as employer PF. As with gratuity, the rule should be stated in the offer letter and applied the same way to everyone." },
+    ],
     product: [
       { label: "Compensation", href: "/features/compensation" },
       { label: "Payroll", href: "/payroll" },
@@ -323,8 +351,15 @@ export const glossary: GlossaryTerm[] = [
       title: "Monthly earnings",
       lines: [
         "Basic ₹30,000 + HRA ₹15,000 + Special allowance ₹20,000 = Gross ₹65,000",
+        "Employer PF of ₹3,000 is not part of gross; it sits in CTC",
+        "ESI: not applicable, because gross is above ₹21,000",
       ],
     },
+    faqs: [
+      { q: "What is the difference between gross salary and CTC?", a: "Gross salary is what the employee earns before deductions. CTC adds the employer's own costs, such as employer PF, and sometimes a gratuity provision or insurance. An offer of ₹9,00,000 CTC that includes ₹36,000 of employer PF gives a gross salary of ₹8,64,000 a year." },
+      { q: "Are overtime, arrears and incentives part of gross?", a: "Yes. Any earning paid for the month, including overtime, arrears and incentives, is part of that month's gross salary, so gross can vary even when the salary structure does not change." },
+      { q: "Are expense reimbursements part of gross salary?", a: "Reimbursement of actual business expenses against bills, such as travel claims, repays money the employee spent and is usually kept out of gross. A fixed allowance paid regardless of spending is an earning and counts in gross." },
+    ],
     product: [{ label: "Payroll", href: "/payroll" }],
     related: [
       { label: "CTC", href: "/glossary/ctc" },
@@ -349,8 +384,15 @@ export const glossary: GlossaryTerm[] = [
       title: "From gross to net",
       lines: [
         "Gross ₹65,000 − PF ₹3,000 − PT ₹200 − TDS ₹3,000 = Net ₹58,800",
+        "ESI: not deducted, because gross is above ₹21,000",
+        "LWF: deducted only in the months the state specifies",
       ],
     },
+    faqs: [
+      { q: "Is net salary the same as in-hand salary?", a: "Yes, in everyday use both mean the amount credited to the employee's bank account after every deduction for the month. It changes from month to month when there is loss of pay, an arrear, variable pay or a change in TDS." },
+      { q: "Why is net salary lower than CTC divided by 12?", a: "CTC includes costs the employer pays that never reach the employee, such as employer PF and, in some companies, a gratuity provision or insurance. Net salary then also removes the employee's own deductions, such as employee PF, PT and TDS, from gross salary." },
+      { q: "Is there a limit on deductions from salary?", a: "Yes. Under the Code on Wages, 2019, deductions are limited to the kinds the law allows, such as tax, statutory contributions, recovery of advances and loans and deductions for absence, and in total they generally cannot exceed 50% of the wages for the period." },
+    ],
     product: [
       { label: "Payroll", href: "/payroll" },
       { label: "Employee self-service", href: "/mobile" },
@@ -380,8 +422,14 @@ export const glossary: GlossaryTerm[] = [
       lines: [
         "Gross ₹60,000, basic ₹30,000.",
         "PF on actual basic: 12% × ₹30,000 = ₹3,600; PF capped at ₹25,000: ₹3,000.",
+        "Gratuity builds at 15 ÷ 26 × ₹30,000 = ₹17,308 for each year of service",
       ],
     },
+    faqs: [
+      { q: "What percentage of salary should basic be?", a: "There is no single legal percentage. Under the Labour Codes' definition of wages, if the allowances excluded from wages are more than 50% of total remuneration, the excess is added back to wages for PF, gratuity and bonus. Many structures now keep basic plus DA at about half of total pay for that reason." },
+      { q: "Does a higher basic reduce take-home pay?", a: "It can. A higher basic increases PF where it is paid on actual basic, which lowers take-home pay. Where PF is capped at the ₹25,000 ceiling, the effect stops at the cap." },
+      { q: "Is DA part of basic salary?", a: "Dearness Allowance is a separate component, common in manufacturing and the public sector, and is usually revised for inflation. For PF, gratuity and bonus calculations, basic and DA are added together." },
+    ],
     product: [
       { label: "Payroll structures", href: "/payroll" },
       { label: "Compensation", href: "/features/compensation" },
@@ -447,8 +495,15 @@ export const glossary: GlossaryTerm[] = [
       lines: [
         "Payable days = 29",
         "Gross payable = ₹31,000 × 29 ÷ 31 = ₹29,000",
+        "With a fixed 30-day divisor instead: ₹31,000 × 28 ÷ 30 = ₹28,933",
+        "The divisor is set in the payroll policy and applied the same way every month",
       ],
     },
+    faqs: [
+      { q: "Does loss of pay reduce PF and ESI?", a: "Usually, yes. PF is calculated on the basic and DA actually paid, so a lower basic after LOP means a lower PF contribution, unless the employer contributes on a fixed amount. ESI is a percentage of the gross actually paid for the month." },
+      { q: "Are weekends inside an LOP period counted as LOP?", a: "That depends on the leave policy. Under a sandwich rule, a weekly off or holiday that falls between two LOP days is also treated as LOP; many companies do not apply the rule. Whatever the choice, it should be written into the policy and applied the same way to everyone." },
+      { q: "Can LOP be reversed after salary is paid?", a: "Yes. If leave or a regularisation for an LOP day is approved after payroll closes, the amount deducted is paid back as an arrear in the next payroll run." },
+    ],
     product: [
       { label: "Attendance", href: "/features/attendance" },
       { label: "Leave", href: "/features/leave" },
@@ -482,8 +537,14 @@ export const glossary: GlossaryTerm[] = [
         "Leave encashment: ₹18,000",
         "Loan balance recovered: −₹10,000",
         "Net payable: ₹32,000 (before TDS)",
+        "Gratuity, if the employee is eligible, is added as a separate statutory amount",
       ],
     },
+    faqs: [
+      { q: "How soon must the full and final settlement be paid?", a: "Under the Code on Wages, 2019, wages due must be paid within two working days of the employee's removal, dismissal, retrenchment or resignation. Gratuity is a separate statutory payment and must be paid within 30 days of becoming payable." },
+      { q: "Is leave encashment at exit taxable?", a: "For employees outside government service, leave encashment received at retirement or resignation is exempt from tax up to the limit in the Income-tax Act, last revised to ₹25,00,000; any amount above the limit is taxable." },
+      { q: "What can be recovered from the settlement?", a: "Usually a notice-period shortfall, outstanding loans and salary advances, and the value of assets not returned, as set out in the appointment letter and company policy. Each recovery should be shown as a separate line so the employee can check it." },
+    ],
     product: [
       { label: "Full & final settlement in NeevHR", href: "/features/full-and-final-settlement" },
       { label: "Exit management", href: "/features/exit" },
@@ -518,8 +579,15 @@ export const glossary: GlossaryTerm[] = [
         "The employee checks the balance and applies for two days of leave.",
         "The manager approves from the inbox.",
         "Attendance and payroll see the approved leave automatically.",
+        "The leave balance updates as soon as the request is approved",
+        "The employee can see the approval and the updated balance without asking HR",
       ],
     },
+    faqs: [
+      { q: "Can employees use self-service on a phone?", a: "In NeevHR, employees use self-service on the web, including from a phone browser, today. The NeevHR mobile app for Android and iPhone is built and coming to Google Play and the App Store." },
+      { q: "Which changes should still need HR approval?", a: "Changes that affect pay or compliance, such as a new bank account, PAN or a change to the salary structure, are better routed to HR for approval before they take effect. Routine requests such as leave can go straight to the manager." },
+      { q: "What do employees use self-service for most?", a: "Payslips, leave balances and applications, attendance corrections, tax declarations with proofs and expense claims. These are also the questions HR teams otherwise answer by email." },
+    ],
     product: [
       { label: "Self-service and mobile", href: "/mobile" },
       { label: "Leave", href: "/features/leave" },

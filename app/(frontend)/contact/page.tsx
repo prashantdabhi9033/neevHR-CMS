@@ -52,7 +52,7 @@ export default function ContactPage() {
               we will prepare the session or quote.
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Button href="/demo">Book a Demo</Button>
+              <Button href="/demo">Book a demo</Button>
               <Button href="/demo?intent=quote" variant="secondary">Get a quote</Button>
             </div>
             <a href="/downloads/NeevHR-Brochure-2026.pdf" className="mt-4 inline-block text-sm font-semibold text-brand hover:text-brand-dark">

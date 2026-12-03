@@ -158,7 +158,7 @@ export function VendorComparePage({ c }: { c: Competitor }) {
               <p className="mt-1 text-sm text-white/80">Compare outputs on your structures, not on slides.</p>
             </div>
             <Button href="/demo" variant="inverse">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>

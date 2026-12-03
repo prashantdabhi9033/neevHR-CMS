@@ -33,7 +33,7 @@ export const industries: Industry[] = [
     h1: "HRMS Software for Manufacturing Companies",
     tagline: "Shifts, overtime and factory compliance, handled.",
     intro:
-      "Manufacturing organizations need HR software that can handle shift-based workforces, multiple locations, attendance, overtime, payroll, employee records and statutory compliance. NeevHR brings these processes together in one HRMS.",
+      "Manufacturing organisations need HR software that can handle shift-based workforces, multiple locations, attendance, overtime, payroll, employee records and statutory compliance. NeevHR brings these processes together in one HRMS.",
     overview: [
       "A plant runs on rotating shifts, a large blue-collar workforce and biometric terminals at every gate. The HR problem is rarely the policy itself; it is turning thousands of punches into correct overtime, shift allowances and LOP before payroll closes.",
       "NeevHR ingests punches from biometric devices, applies each shift's grace, break and overtime rules, and closes the attendance day so payroll receives numbers it can use. PF, ESI, PT and LWF are then calculated per worker, per location.",

@@ -127,7 +127,7 @@ export const sizeSegments = [
     body: "Manage multiple departments, locations, employee groups, approval workflows and payroll rules from one platform.",
   },
   {
-    title: "Larger organizations",
+    title: "Larger organisations",
     body: "Apply granular role-based access, data scopes, workflows, audit trails and configurable policies across your workforce.",
   },
 ];

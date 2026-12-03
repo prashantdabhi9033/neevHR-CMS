@@ -111,7 +111,7 @@ export default function CompanyPage() {
               </ul>
             </div>
             <div className="flex flex-wrap gap-3 pt-2">
-              <Button href="/demo">Book a Demo</Button>
+              <Button href="/demo">Book a demo</Button>
               <Button href="/contact" variant="secondary">
                 Contact us
               </Button>

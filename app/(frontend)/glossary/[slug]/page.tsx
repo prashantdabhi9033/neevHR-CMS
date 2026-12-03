@@ -69,6 +69,19 @@ export default async function GlossaryTermPage({ params }: Params) {
     <>
       <JsonLd data={termJsonLd} />
       <JsonLd data={pageJsonLd} />
+      {g.faqs && g.faqs.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: g.faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          }}
+        />
+      )}
       <Breadcrumbs
         items={[
           { name: "Glossary", href: "/glossary" },
@@ -117,6 +130,18 @@ export default async function GlossaryTermPage({ params }: Params) {
               ))}
             </ul>
           </div>
+
+          {g.faqs && g.faqs.length > 0 && (
+            <div className="prose-neev mt-10">
+              <h2>Common questions about {g.term}</h2>
+              {g.faqs.map((f) => (
+                <div key={f.q}>
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </div>
+              ))}
+            </div>
+          )}
 
           <section className="mt-10 grid gap-5 sm:grid-cols-2">
             <div className="rounded-2xl border border-line bg-surface-soft p-6">

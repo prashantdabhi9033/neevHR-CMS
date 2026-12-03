@@ -7,7 +7,10 @@ import { PageHeader } from "@/components/site/PageHeader";
 import Link from "next/link";
 import { differentiators } from "@/lib/site";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
-import { pageMeta, LAST_REVIEWED } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
+
+// Re-read against the 02 Dec 2026 pricing and 03 Dec positioning (audit ED-05).
+const COMPARE_REVIEWED = "03 Dec 2026";
 
 export const metadata: Metadata = pageMeta({
   title: "HRMS Comparison: Suites, Point Tools, Excel",
@@ -37,7 +40,7 @@ const rows: { dim: string; neev: string; tier1: string; point: string }[] = [
   {
     dim: "India statutory",
     neev: "PF, ESI, PT, LWF, TDS, gratuity, bonus and DPDP built in",
-    tier1: "Via country packs and add-ons",
+    tier1: "Via localisation add-ons",
     point: "Partial, varies by tool",
   },
   {
@@ -60,7 +63,7 @@ const rows: { dim: string; neev: string; tier1: string; point: string }[] = [
   },
   {
     dim: "Commercials",
-    neev: "Edition-based pricing in INR",
+    neev: "Edition-based pricing in INR, with the Core price published",
     tier1: "Enterprise pricing",
     point: "Low, but adds up across tools",
   },
@@ -112,7 +115,7 @@ export default function ComparePage() {
           <p className="mt-4 text-xs text-muted">
             A general characterisation of common approaches, not a claim about
             any specific vendor. Implementation time for NeevHR depends on employee
-            count, data quality, integrations and payroll complexity. Last reviewed: {LAST_REVIEWED}.
+            count, data quality, integrations and payroll complexity. Last reviewed: {COMPARE_REVIEWED}.
           </p>
         </Container>
       </section>
@@ -165,7 +168,7 @@ export default function ComparePage() {
           </div>
           <div className="mt-12 flex justify-center">
             <Button href="/demo" size="lg">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>

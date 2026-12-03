@@ -6,6 +6,14 @@ import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { PageHeader } from "@/components/site/PageHeader";
 import { tools } from "@/lib/tools";
+import { Faq } from "@/components/site/Faq";
+
+// Thin-page fix (audit SEO-01): how the calculators work, and real questions.
+const toolFaqs = [
+  { q: "How accurate are these calculators?", a: "Each calculator shows its formula and a worked example, and the statutory ones also show their sources and the date the rule was last reviewed. Results are indicative: your salary structure, state rules and company policy can change the final figure, so check payroll decisions with your CA or payroll team." },
+  { q: "Do you store the numbers I enter?", a: "No. The calculations run in your browser and the figures you enter are not sent to us. If you accept analytics cookies, we count which calculator was used, not what you entered." },
+  { q: "Which rules do the calculators follow?", a: "Indian rules only: the Labour Codes, the EPF and ESI schemes, state professional tax and the Income-tax Act, 2025 for tax year 2026-27 onwards. Where published views differ, the page says how it applies the rule." },
+];
 
 export const metadata: Metadata = pageMeta({
   title: "Free HR & Payroll Calculators for India",
@@ -47,8 +55,23 @@ export default function ToolsPage() {
               </Link>
             ))}
           </div>
+
+          <div className="mx-auto mt-16 max-w-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-ink">How to use these calculators</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-body">
+              Each calculator shows the formula it uses and a worked example; the statutory ones also list their sources
+              and the date the rule was last reviewed. Enter monthly figures unless the field says otherwise. For statutory amounts, use
+              the wage the law counts: for PF and gratuity that is usually basic plus DA, and under the Labour Codes,
+              allowances above half of total pay are added back to wages.
+            </p>
+            <p className="mt-3 text-[15px] leading-relaxed text-body">
+              The results are a starting point for a salary offer, an exit settlement or a payroll check. In NeevHR the
+              same rules run inside payroll every month, on each employee&apos;s actual record.
+            </p>
+          </div>
         </Container>
       </section>
+      <Faq items={toolFaqs} withSchema heading="Calculator questions" />
     </>
   );
 }

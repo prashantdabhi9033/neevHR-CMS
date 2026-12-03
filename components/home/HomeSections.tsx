@@ -94,7 +94,7 @@ const differentiators = [
   {
     icon: "flag",
     title: "Built for India",
-    body: "PF, ESI, PT, LWF and TDS, gratuity, bonus and the DPDP Act 2023 are built into the product, not added on as a country pack, with state-wise PT and LWF tables.",
+    body: "PF, ESI, PT, LWF and TDS, gratuity, bonus and the DPDP Act 2023 are built into the product, not added on as an extra, with state-wise PT and LWF tables.",
   },
   {
     icon: "users",

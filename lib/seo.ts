@@ -109,7 +109,7 @@ export const PAGE_UPDATED_ISO: Record<string, string> = {
   "/demo": "2026-11-03",
   "/contact": "2026-11-03",
   "/company": "2026-11-03",
-  "/industries": "2026-11-03",
+  "/industries": "2026-12-03",
   "/features/attendance": "2026-11-03",
   "/features/leave": "2026-11-03",
   "/features/employees": "2026-11-03",
@@ -136,6 +136,22 @@ export const PAGE_UPDATED_ISO: Record<string, string> = {
   "/privacy": "2026-11-03",
   "/faq": "2026-11-03",
   "/resources": "2026-11-03",
+  // Audit Phase 4, 03 Dec 2026: hub intros, glossary questions, compare review.
+  "/tools": "2026-12-03",
+  "/compare": "2026-12-03",
+  "/glossary/net-salary": "2026-12-03",
+  "/glossary/gross-salary": "2026-12-03",
+  "/glossary/lop": "2026-12-03",
+  "/glossary/employee-self-service": "2026-12-03",
+  "/glossary/ctc": "2026-12-03",
+  "/glossary/regularisation": "2026-12-03",
+  "/glossary/basic-salary": "2026-12-03",
+  "/glossary/lwf": "2026-12-03",
+  "/glossary/hris": "2026-12-03",
+  "/glossary/vpf": "2026-12-03",
+  "/glossary/full-and-final-settlement": "2026-12-03",
+  "/glossary/ecr": "2026-12-03",
+  "/glossary/pt": "2026-12-03",
 };
 
 /** SoftwareApplication data shared by the pillar pages. No ratings or reviews: there are none to state. */

@@ -148,7 +148,7 @@ export function MobileNav({
 
           <div className="mt-5">
             <Button href="/demo" variant="cta" className="w-full" size="lg">
-              Book a Demo
+              Book a demo
             </Button>
           </div>
         </div>

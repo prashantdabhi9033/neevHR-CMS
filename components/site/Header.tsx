@@ -67,7 +67,7 @@ export function Header() {
 
         <div className="flex items-center gap-3">
           <Button href="/demo" variant="cta" className="hidden sm:inline-flex">
-            Book a Demo
+            Book a demo
           </Button>
           <MobileNav secondaryNav={secondaryNav} />
         </div>

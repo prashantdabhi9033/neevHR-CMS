@@ -91,8 +91,15 @@ export const moreGlossary: GlossaryTerm[] = [
       "VPF reduces take-home pay and must be shown separately on the payslip and in the ECR. Employees often ask HR to stop or change it mid-year.",
     example: {
       title: "Basic of ₹40,000 with VPF of 8%",
-      lines: ["Mandatory employee PF: 12% × ₹40,000 = ₹4,800", "VPF: 8% × ₹40,000 = ₹3,200", "Total employee deduction: ₹8,000 a month", "Employer share: unchanged"],
+      lines: ["Mandatory employee PF: 12% × ₹40,000 = ₹4,800", "VPF: 8% × ₹40,000 = ₹3,200", "Total employee deduction: ₹8,000 a month", "Employer share: unchanged",
+        "VPF is shown on its own line on the payslip, separate from mandatory PF",
+      ],
     },
+    faqs: [
+      { q: "Does the employer contribute on VPF?", a: "No. VPF is the employee's own extra contribution. The employer deducts it from salary and remits it with the month's PF, but is not required to match it." },
+      { q: "Is the interest on VPF tax-free?", a: "Interest on an employee's own PF contributions is tax-free only up to the annual contribution limit set in the Income-tax Act. Interest on the part of the year's contributions above that limit, which VPF often pushes past, is taxable." },
+      { q: "Can an employee change VPF during the year?", a: "The process is set by the employer. Many employers accept changes only at fixed points, such as the start of the financial year, to keep payroll and the monthly ECR consistent." },
+    ],
     product: [{ label: "Payroll with PF, ESI, PT and TDS", href: "/payroll" }],
     related: [
       { label: "What is PF?", href: "/glossary/pf" },
@@ -175,8 +182,15 @@ export const moreGlossary: GlossaryTerm[] = [
       "Unapproved regularisations are a common cause of wrong loss-of-pay. A clear limit and cut-off keeps payroll on time and stops attendance being rewritten after pay is processed.",
     example: {
       title: "Forgot to punch out",
-      lines: ["Recorded: in 09:32, no out punch, so the day is incomplete", "Request: out 18:40, reason 'forgot to punch'", "Manager approves; the day becomes present with 9 hours 8 minutes"],
+      lines: ["Recorded: in 09:32, no out punch, so the day is incomplete", "Request: out 18:40, reason 'forgot to punch'", "Manager approves; the day becomes present with 9 hours 8 minutes",
+        "If approved after the payroll cut-off, any LOP already deducted is paid back as an arrear next month",
+      ],
     },
+    faqs: [
+      { q: "How many regularisations should be allowed in a month?", a: "There is no legal number; it is a policy choice. A common approach is a small monthly limit with a reason required, and HR able to approve more in genuine cases such as a device failure." },
+      { q: "Is regularisation the same as on-duty?", a: "They are related but different. On-duty records work done away from the usual place for a planned reason, such as a client visit or training. Regularisation corrects a punch that is missing or wrong. Some policies handle both through the same request." },
+      { q: "What happens if a regularisation is approved after payroll closes?", a: "The day stays as recorded for that payroll. Once the request is approved, the day is recalculated and any loss of pay already deducted is paid back as an arrear in the next run." },
+    ],
     product: [{ label: "Attendance", href: "/features/attendance" }],
     related: [
       { label: "What is LOP?", href: "/glossary/lop" },
@@ -202,8 +216,15 @@ export const moreGlossary: GlossaryTerm[] = [
       "A rejected or late ECR means the PF credit does not reach members' accounts, and damages and interest apply. The ECR must agree with the payroll register for the month.",
     example: {
       title: "One member, PF wages ₹25,000",
-      lines: ["EPF wages ₹25,000; EPS wages ₹25,000; EDLI wages ₹25,000", "Employee share ₹3,000; EPS ₹2,083; employer EPF ₹917", "EDLI ₹125 and admin ₹125 on the challan"],
+      lines: ["EPF wages ₹25,000; EPS wages ₹25,000; EDLI wages ₹25,000", "Employee share ₹3,000; EPS ₹2,083; employer EPF ₹917", "EDLI ₹125 and admin ₹125 on the challan",
+        "Due by 15 October for September wages",
+      ],
     },
+    faqs: [
+      { q: "What happens if the ECR is filed or paid late?", a: "Late payment attracts interest and damages that grow with the length of the delay, and members do not see the month's credit in their passbooks until the challan is paid." },
+      { q: "Can a filed ECR be corrected?", a: "Yes. Depending on the error, a supplementary or revised ECR is filed for the month, for example to add a missed member or correct wages. The correction should match the payroll records for that month." },
+      { q: "Does VPF appear in the ECR?", a: "Yes. An employee's voluntary contribution is included in the employee share for that member, so the ECR employee share can be higher than 12% of EPF wages." },
+    ],
     product: [{ label: "Payroll with PF, ESI, PT and TDS", href: "/payroll" }],
     related: [
       { label: "ECR explained", href: "/blog/ecr-explained" },

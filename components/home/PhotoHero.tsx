@@ -49,7 +49,7 @@ export function PhotoHero() {
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Button href="/demo" variant="cta" size="lg">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
             <Button href="/features/ai-assistant" variant="inverse" size="lg">

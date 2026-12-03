@@ -73,7 +73,7 @@ export default async function IndustryPage({ params }: Params) {
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button href="/demo" size="lg">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
             <Button href="/hrms" variant="secondary" size="lg">

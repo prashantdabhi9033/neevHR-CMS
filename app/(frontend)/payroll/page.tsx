@@ -133,7 +133,7 @@ export default function PayrollPage() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Button href="/demo" size="lg">
-                Book a Demo
+                Book a demo
                 <Icon name="arrow" className="h-4 w-4" />
               </Button>
               <Button href="/india-payroll" variant="secondary" size="lg">
@@ -263,7 +263,7 @@ export default function PayrollPage() {
               </p>
             </div>
             <Button href="/demo" size="lg" variant="inverse">
-              Book a Demo
+              Book a demo
               <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>
