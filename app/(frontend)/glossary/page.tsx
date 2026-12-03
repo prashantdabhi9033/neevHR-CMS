@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { PageHeader } from "@/components/site/PageHeader";
 import { JsonLd } from "@/components/site/JsonLd";
 import { glossary } from "@/lib/glossary";
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, ogCard } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
@@ -13,6 +13,7 @@ export const metadata: Metadata = pageMeta({
   description:
     "Plain-English definitions of Indian HR and payroll terms: HRMS, PF, ESI, PT, LWF, gratuity, CTC, gross and net salary, HRA, LOP and full and final settlement, with worked examples.",
   path: "/glossary",
+  image: ogCard("glossary"),
 });
 
 export default function GlossaryPage() {

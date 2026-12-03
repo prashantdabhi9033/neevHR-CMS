@@ -8,7 +8,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { Disclaimer } from "@/components/site/Disclaimer";
 import { JsonLd } from "@/components/site/JsonLd";
 import { glossary, glossaryBySlug } from "@/lib/glossary";
-import { pageMeta, pageDateISO, displayDate } from "@/lib/seo";
+import { pageMeta, pageDateISO, displayDate, ogCard } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title,
     description: g.short,
     path: `/glossary/${slug}`,
+    image: ogCard(`glossary-${slug}`),
   });
 }
 

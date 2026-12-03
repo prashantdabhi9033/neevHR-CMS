@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "four-day-work-week-india-labour-codes",
-  title: "4-day work week in India: is it legal under the labour codes?",
+  title: "4-day work week in India: legal under the labour codes?",
   excerpt:
     "Is a 4-day work week legal in India? What the labour codes allow, the 48-hour cap, overtime, state rules, model schedules, payroll effects and a pilot plan.",
   category: "time",

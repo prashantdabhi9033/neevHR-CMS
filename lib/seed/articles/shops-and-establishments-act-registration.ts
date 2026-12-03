@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "shops-and-establishments-act-registration",
-  title: "Shops and Establishments Act: registration and compliance guide",
+  title: "Shops and Establishments Act: registration and compliance",
   excerpt:
     "Shops and Establishments Act explained: who must register, the state process, working hours, leave, registers, renewals and rules for multi-location firms.",
   category: "compliance",

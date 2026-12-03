@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "perquisite-valuation-salary",
-  title: "Perquisites taxable in salary: valuation rules from FY 2026-27",
+  title: "Taxable perquisites in salary: valuation from 2026-27",
   excerpt:
     "Which perquisites are taxable in salary and how to value them: company car, accommodation, interest-free loans, gifts and assets, with a worked TDS example.",
   category: "payroll",

@@ -11,7 +11,7 @@ import { BlogCover } from "@/components/blog/BlogCover";
 import { renderArticle, readMins, categoryOf } from "@/lib/blog";
 import { glossaryTermsIn } from "@/lib/glossary";
 import { site } from "@/lib/site";
-import { pageMeta, OG_IMAGE } from "@/lib/seo";
+import { pageMeta, OG_IMAGE, ogCard } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { Disclaimer } from "@/components/site/Disclaimer";
 import { TrackView } from "@/components/site/TrackView";
@@ -141,7 +141,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     publishedTime: post.publishedAt || undefined,
     modifiedTime: post.updatedAt || undefined,
     authors: [post.author || `${site.name} Team`],
-    image: cover,
+    image: cover ?? ogCard("blog"),
   });
 }
 

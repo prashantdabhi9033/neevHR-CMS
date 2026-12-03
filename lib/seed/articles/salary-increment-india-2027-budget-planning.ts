@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "salary-increment-india-2027-budget-planning",
-  title: "Salary increment in India 2027: budget benchmarks and planning",
+  title: "Salary increment in India 2027: budgets and planning",
   excerpt:
     "Salary increment India 2027: Aon projects 9.1% after 9% in 2026. How to set the budget, split merit, promotion and correction pools, and plan April 2027.",
   category: "hr-strategy",

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "employee-background-verification-india",
-  title: "Employee background verification in India: process and consent",
+  title: "Background verification in India: process and consent",
   excerpt:
     "Employee background verification in India: which checks suit which roles, process and turnaround, DPDP Act consent and notice, Aadhaar care and vendor choice.",
   category: "recruitment",

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "bell-curve-performance-appraisal",
-  title: "Bell curve in performance appraisal: pros, cons and alternatives",
+  title: "Bell curve in appraisals: pros, cons and alternatives",
   excerpt:
     "How the bell curve in performance appraisal works, where forced distribution fails, fairer alternatives, plus a 50-person example on a fixed increment pool.",
   category: "performance",

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "what-should-an-hrms-include",
-  title: "What should an HRMS include? A checklist for Indian companies",
+  title: "What should an HRMS include? A checklist for India",
   excerpt:
     "A module-by-module HRMS checklist for Indian companies: the must-haves, the nice-to-haves, and the statutory payroll capabilities you cannot do without.",
   category: "hr-strategy",

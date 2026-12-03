@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "retrenchment-layoff-compensation",
-  title: "Retrenchment compensation under the IR Code: rules and example",
+  title: "Retrenchment compensation under the IR Code, with example",
   excerpt:
     "Retrenchment compensation under the IR Code: retrenchment vs layoff vs closure, 15 days' pay per year, notice, the 300-worker rule, reskilling fund and F&F.",
   category: "compliance",

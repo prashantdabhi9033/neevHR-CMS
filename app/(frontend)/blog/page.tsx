@@ -1,6 +1,6 @@
 import { isMergedPost } from "@/lib/merged-posts";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, ogCard } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import Link from "next/link";
 import { getPayload } from "payload";
@@ -19,6 +19,7 @@ export const metadata: Metadata = pageMeta({
   description:
     "Articles on Indian HR, payroll and statutory compliance: EPF, ESI, professional tax, gratuity, TDS, Form 16, leave, POSH, DPDP Act and more, from the NeevHR team.",
   path: "/blog",
+  image: ogCard("blog"),
 });
 
 function formatDate(d?: string | null) {

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "wage-payment-deadlines-and-deductions",
-  title: "Wage payment deadlines and deductions under the Code on Wages",
+  title: "Wage payment deadlines and deductions: Code on Wages",
   excerpt:
     "Code on Wages rules on wage payment deadlines and deductions: wage periods, the 7th-day and two-working-day rules, permitted deductions, fines and the 50% cap.",
   category: "compliance",

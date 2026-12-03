@@ -11,7 +11,7 @@ import { Faq } from "@/components/site/Faq";
 import { JsonLd } from "@/components/site/JsonLd";
 import { CalcTracker } from "@/components/tools/CalcTracker";
 import { tools, toolBySlug } from "@/lib/tools";
-import { pageMeta, pageDateISO, displayDate } from "@/lib/seo";
+import { pageMeta, pageDateISO, displayDate, ogCard } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export function toolMetadata(slug: string): Metadata {
@@ -20,6 +20,7 @@ export function toolMetadata(slug: string): Metadata {
     title: t.seoTitle,
     description: t.metaDesc,
     path: `/tools/${slug}`,
+    image: ogCard(`tool-${slug}`),
   });
 }
 

@@ -8,6 +8,9 @@ import { META_DESCRIPTIONS } from "@/lib/meta-descriptions";
 // replace parent metadata keys shallowly, so a page that sets `openGraph`
 // without images would otherwise lose og:image entirely.
 
+/** Per-section share card from app/og/[key] (audit SEO-09). */
+export const ogCard = (key: string) => `${site.url}/og/${key}.png`;
+
 export const OG_IMAGE = {
   url: `${site.url}/og.png`,
   width: 1200,
@@ -68,7 +71,7 @@ export function pageMeta({
   const fullTitle = absoluteTitle ? title : `${title} | ${site.name}`;
   const url = `${site.url}${path === "/" ? "" : path}`;
   const images = image
-    ? [{ url: image, alt: title }]
+    ? [{ url: image, alt: title, ...(image.startsWith(`${site.url}/og/`) ? { width: 1200, height: 630 } : {}) }]
     : [OG_IMAGE];
   return {
     title: absoluteTitle ? { absolute: title } : title,

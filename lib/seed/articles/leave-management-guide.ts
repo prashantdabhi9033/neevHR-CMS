@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "leave-management-guide",
-  title: "Leave management guide: policies, accrual and approvals that work",
+  title: "Leave management guide: policies, accrual and approvals",
   excerpt:
     "How to design leave policy in India: accrual, proration, carry-forward, encashment, sandwich rules, negative balances, approvals, holidays and loss of pay.",
   category: "time",

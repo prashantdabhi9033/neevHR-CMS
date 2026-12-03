@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "gig-platform-workers-social-security",
-  title: "Gig workers social security under the Code: an employer guide",
+  title: "Gig workers' social security under the Code: employer guide",
   excerpt:
     "Gig workers social security under the Code on Social Security: gig, platform and unorganised workers, aggregator contribution, e-Shram and misclassification.",
   category: "compliance",

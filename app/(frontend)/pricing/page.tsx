@@ -11,7 +11,7 @@ import { CompareTable } from "@/components/pricing/CompareTable";
 import { EditionFinder } from "@/components/pricing/EditionFinder";
 import { EditionPlans } from "@/components/pricing/EditionPlans";
 import { AiCreditsFlow } from "@/components/pricing/AiCreditsFlow";
-import { pageMeta, softwareJsonLd } from "@/lib/seo";
+import { pageMeta, softwareJsonLd, ogCard } from "@/lib/seo";
 import { JsonLd } from "@/components/site/JsonLd";
 import { site } from "@/lib/site";
 import {
@@ -29,6 +29,7 @@ export const metadata: Metadata = pageMeta({
   description:
     "HRMS and payroll software pricing in INR: Core ₹1 per employee per day, first 10 employees free; Growth and Enterprise quoted. Compare Core, Growth and Enterprise feature by feature, and see how AI credits work.",
   path: "/pricing",
+  image: ogCard("pricing"),
 });
 
 function SectionHead({ eyebrow, title, sub }: { eyebrow: string; title: string; sub?: string }) {

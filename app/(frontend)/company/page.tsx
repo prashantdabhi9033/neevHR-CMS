@@ -21,6 +21,18 @@ const capabilities = [
   "Expenses", "Compliance", "Analytics", "Employee Self Service",
 ];
 
+// Facts already public elsewhere on the site (llms.txt, /privacy, /pricing). No founder name or LLPIN (owner, 03 Dec 2026).
+const facts: [string, string][] = [
+  ["Legal entity", `${site.legalName}, a limited liability partnership registered in India`],
+  ["Registered office", `${site.address.locality}, ${site.address.region}`],
+  ["Market", "India only: INR, the Indian financial year and Indian statutory law"],
+  ["Built for", "Growing Indian companies, from 10 to 5,000+ employees"],
+  ["Hosting", "India (Mumbai)"],
+  ["Pricing", "Core at ₹1 per employee per day, first 10 employees free; Growth and Enterprise quoted"],
+  ["Languages", "English, with Hindi in employee self-service, notifications and the mobile app"],
+  ["Contact", `${site.email}, ${site.phone}`],
+];
+
 export default function CompanyPage() {
   return (
     <>
@@ -74,6 +86,21 @@ export default function CompanyPage() {
               </p>
             </div>
             <div>
+              <h2 className="text-xl font-semibold text-ink">NeevHR at a glance</h2>
+              <div className="mt-4 overflow-x-auto rounded-xl border border-line">
+                <table className="w-full text-left text-sm">
+                  <tbody className="divide-y divide-line">
+                    {facts.map(([k, v]) => (
+                      <tr key={k} className="align-top">
+                        <th scope="row" className="w-44 bg-surface-soft px-4 py-3 font-medium text-ink">{k}</th>
+                        <td className="px-4 py-3">{v}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div>
               <h2 className="text-xl font-semibold text-ink">What we build</h2>
               <p className="mt-3">
                 One platform that covers the employee lifecycle from hiring to
@@ -109,6 +136,36 @@ export default function CompanyPage() {
                   Every list can become a report, and each report opens the records behind it.
                 </li>
               </ul>
+            </div>
+            <div>
+              <h2 className="text-xl font-semibold text-ink">How we work with customers</h2>
+              <ul className="mt-3 list-disc space-y-2 pl-5">
+                <li>
+                  <span className="font-semibold text-ink">Setup by your HR team.</span>{" "}
+                  Policies, workflows and pay structures are set in configuration screens, and a trained HR admin keeps
+                  them up to date after go-live.
+                </li>
+                <li>
+                  <span className="font-semibold text-ink">Planned implementation.</span>{" "}
+                  {site.implementation} Data migration uses opening-balance files with row-level checks, and payroll can
+                  run in parallel with your current system until you sign off.
+                </li>
+                <li>
+                  <span className="font-semibold text-ink">Your data stays yours.</span>{" "}
+                  Hosted in India, separated per customer inside the database, and exportable when a contract ends. See the{" "}
+                  <Link href="/dpdp" className="font-medium text-brand hover:text-brand-dark">DPDP notice</Link>.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h2 className="text-xl font-semibold text-ink">What we state plainly</h2>
+              <p className="mt-3">
+                We list only what the product does today. The mobile app is built and not yet in Google Play or the App
+                Store. NeevHR does not hold SOC 2 or ISO 27001 certification. The{" "}
+                <Link href="/faq" className="font-medium text-brand hover:text-brand-dark">FAQ</Link> and{" "}
+                <Link href="/compare" className="font-medium text-brand hover:text-brand-dark">comparison</Link> pages
+                list other items that are not built.
+              </p>
             </div>
             <div className="flex flex-wrap gap-3 pt-2">
               <Button href="/demo">Book a demo</Button>

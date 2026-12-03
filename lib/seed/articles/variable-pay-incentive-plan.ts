@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "variable-pay-incentive-plan",
-  title: "Variable pay: how to design incentive and bonus plans in India",
+  title: "Variable pay: designing incentive and bonus plans in India",
   excerpt:
     "Variable pay design for Indian companies: target bonus %, company and individual weightage, payout curves, accrual, TDS on payout, clawbacks and an example.",
   category: "performance",

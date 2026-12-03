@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "hr-records-retention-india",
-  title: "Employee records retention period in India: a practical schedule",
+  title: "Employee records retention period in India: a schedule",
   excerpt:
     "Employee records retention period in India: how long to keep payroll, PF, ESI, TDS, attendance and exit records, how DPDP applies, and a retention schedule.",
   category: "compliance",

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "ai-in-hr-india-use-cases",
-  title: "AI in HR for Indian companies (2026): use cases and guardrails",
+  title: "AI in HR for Indian companies: use cases and guardrails",
   excerpt:
     "AI in HR for Indian companies in 2026: seven practical use cases, what to automate and keep human, a DPDP Act checklist and a 90-day rollout plan.",
   category: "hr-strategy",

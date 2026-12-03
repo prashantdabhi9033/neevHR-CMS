@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "enps-employee-net-promoter-score",
-  title: "eNPS (employee Net Promoter Score): formula and how to use it",
+  title: "eNPS (employee Net Promoter Score): formula and use",
   excerpt:
     "eNPS explained for HR in India: the question, the formula with a worked example, how to read small-team scores, survey cadence, anonymity and acting on results.",
   category: "hr-strategy",

@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "employee-vs-employer-pf-contribution",
-  title: "Employee vs employer PF contribution: the full split explained",
+  title: "Employee vs employer PF contribution: the split explained",
   excerpt:
     "How the 12% employee and 12% employer PF shares split into EPF, EPS, EDLI and admin charges, with worked examples under the new ₹25,000 wage ceiling.",
   category: "payroll",

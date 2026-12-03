@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, ogCard } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
@@ -20,6 +20,7 @@ export const metadata: Metadata = pageMeta({
   description:
     "Free Indian HR and payroll calculators: PF, ESI, gratuity, HRA exemption, take-home salary, statutory bonus and salary hike, each with formula, example and sources.",
   path: "/tools",
+  image: ogCard("tools"),
 });
 
 export default function ToolsPage() {

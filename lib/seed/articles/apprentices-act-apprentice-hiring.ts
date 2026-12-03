@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "apprentices-act-apprentice-hiring",
-  title: "Apprentice hiring under the Apprentices Act: an employer guide",
+  title: "Apprentice hiring under the Apprentices Act: a guide",
   excerpt:
     "Apprentice hiring in India: the Apprentices Act band of 2.5% to 15%, designated and optional trades, stipend, NAPS support, the portal, PF and conversion.",
   category: "recruitment",
