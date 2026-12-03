@@ -27,13 +27,13 @@ export function PhotoHero() {
         <div className="max-w-[540px]">
           {/* The category line is part of the H1, so the page's main heading says what NeevHR is. */}
           <h1 className="text-[2.6rem] font-bold leading-[1.06] tracking-tight sm:text-[3.4rem]">
-            <span className="mb-3 block text-sm font-semibold leading-normal tracking-wide text-[#cfc8ff]">India-first HRMS &amp; Payroll Software:</span>{" "}
+            <span className="mb-3 block text-sm font-semibold leading-normal tracking-wide text-[#cfc8ff]">HRMS &amp; Payroll Software Built for India:</span>{" "}
             Foundation for{" "}
             <span className="block w-fit bg-gradient-to-r from-[#cfc8ff] to-[#ffb37a] bg-clip-text text-transparent">Every HR Process</span>
           </h1>
           <p className="hero-intro mt-5 text-[17px] leading-relaxed text-white/90">
             Hire, pay and grow your people on one platform built for Indian companies.{" "}
-            <strong className="font-semibold text-white">NeevHR is fully AI-enabled, with AI inside each module, not only in a chat. Your admin can control and customise every setting.</strong>
+            <strong className="font-semibold text-white">NeevHR has AI built into most modules, not only in a chat, and your admin switches it on module by module. Disciplinary cases and POSH stay AI-free by design.</strong>
           </p>
           <ul className="mt-6 grid gap-2.5 text-[15px] text-white/90">
             {[

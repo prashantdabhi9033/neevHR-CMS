@@ -51,7 +51,7 @@ export async function generateMetadata({
     title: isQuote ? "Get an HRMS Quote" : "Book an HRMS Demo",
     description: isQuote
       ? "Get a NeevHR quote in INR, based on your employee count, modules, implementation requirements and integrations."
-      : "See NeevHR in action: employees, attendance, leave, payroll with PF, ESI, PT and TDS, compliance and self-service in one India-first HRMS.",
+      : "See NeevHR in action: employees, attendance, leave, payroll with PF, ESI, PT and TDS, compliance and self-service in one HRMS built for India.",
     path: "/demo",
   });
 }

@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${site.name} - India-first HRMS`,
+    name: `${site.name} - HRMS for India`,
     short_name: site.name,
     description: site.description,
     start_url: "/",

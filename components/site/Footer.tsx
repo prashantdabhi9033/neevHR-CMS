@@ -115,7 +115,7 @@ export function Footer() {
           <div>
             <BrandMark />
             <p className="mt-4 max-w-xs text-sm text-muted">
-              NeevHR is an India-first HRMS and payroll software platform for
+              NeevHR is an HRMS and payroll software platform built for India, for
               growing and mid-market businesses.
             </p>
             <StoreBadges className="mt-6" />

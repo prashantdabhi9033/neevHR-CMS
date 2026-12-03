@@ -46,7 +46,7 @@ export function GET() {
               maxWidth: 980,
             }}
           >
-            India-first HRMS & Payroll Software
+            HRMS & Payroll Software Built for India
           </div>
           <div
             style={{

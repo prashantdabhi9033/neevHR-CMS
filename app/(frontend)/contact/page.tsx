@@ -11,7 +11,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Contact NeevHR: Sales, Support & Demos",
   description:
-    "Contact the NeevHR team by email for a demo, a quote, support or partnership. India-first HRMS and payroll software.",
+    "Contact the NeevHR team by email for a demo, a quote, support or partnership. HRMS and payroll software built for India.",
   path: "/contact",
 });
 

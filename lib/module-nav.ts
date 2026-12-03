@@ -84,7 +84,7 @@ export const moduleGroups: ModuleNavGroup[] = [
     blurb: "Every list a report, every report a chart.",
     items: [
       { slug: "reports", name: "Reports & analytics", desc: "Report builder, dashboards and drill-down." },
-      { slug: "ai-assistant", name: "AI in NeevHR", desc: "AI inside each module, and an assistant within your own access." },
+      { slug: "ai-assistant", name: "AI in NeevHR", desc: "AI inside most modules, and an assistant within your own access." },
     ],
   },
   {
@@ -109,7 +109,7 @@ export const capabilityId = (title: string) =>
 export type NewFeature = { name: string; desc: string; href: string; menuGroup?: string };
 
 export const newFeatures: NewFeature[] = [
-  { name: "AI inside each module", desc: "Resume match, payroll flags, receipts, tax proofs, helpdesk drafts and more, as suggestions a person decides on.", href: "/features/ai-assistant#ai-in-modules" },
+  { name: "AI inside most modules", desc: "Resume match, payroll flags, receipts, tax proofs, helpdesk drafts and more, as suggestions a person decides on.", href: "/features/ai-assistant#ai-in-modules" },
   { name: "AI assistant", desc: "Answers from your own records, with your admin in control of who uses it and how much.", href: "/features/ai-assistant" },
   { name: "Development plans", desc: "Focus areas, actions and approval, linked to appraisals and learning.", href: "/features/development-plans" },
   { name: "360 feedback by competency", desc: "Question sets, standalone rounds and anonymity on every cut.", href: "/features/360-feedback" },

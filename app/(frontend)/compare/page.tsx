@@ -15,7 +15,7 @@ const COMPARE_REVIEWED = "03 Dec 2026";
 export const metadata: Metadata = pageMeta({
   title: "HRMS Comparison: Suites, Point Tools, Excel",
   description:
-    "Compare HRMS approaches for Indian companies: global tier-one suites, point tools and spreadsheets, and an India-first HRMS like NeevHR, plus a checklist for evaluating vendors.",
+    "Compare HRMS approaches for Indian companies: global tier-one suites, point tools and spreadsheets, and an HRMS built for India like NeevHR, plus a checklist for evaluating vendors.",
   path: "/compare",
 });
 

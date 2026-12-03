@@ -10,9 +10,9 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "About NeevHR: India-first HRMS & Payroll Software",
+  title: "About NeevHR: HRMS & Payroll Software for India",
   description:
-    "NeevHR is an India-first HRMS and payroll software platform for growing and mid-market Indian businesses, built by HR practitioners. Who we serve, what we build and how to reach us.",
+    "NeevHR is an HRMS and payroll software platform built for India, for growing and mid-market Indian businesses, built by HR practitioners. Who we serve, what we build and how to reach us.",
   path: "/company",
 });
 

@@ -768,11 +768,11 @@ export const modules: Record<string, ModuleContent> = {
     slug: "ai-assistant",
     name: "AI assistant",
     eyebrow: "Insights",
-    title: "Fully AI-enabled: inside each module, and in a chat",
+    title: "AI built in: inside most modules, and in a chat",
     intro:
       "Ask in plain words, and get answers from your own HR data. AI reads a resume against an opening, explains a payroll flag, reads a receipt or a tax proof and drafts a helpdesk reply, on the screen where the work happens. The assistant answers from your company's data within each person's role. Every result is a suggestion, and a person decides.",
     capabilities: [
-      { title: "AI inside each module", body: "Resume match, payroll change explanation, receipt and tax proof reading, helpdesk drafts, report from a sentence, review and letter drafts, survey summary, attrition reasons, learning suggestions and setup from Excel or PDF. See them below." },
+      { title: "AI inside most modules", body: "Resume match, payroll change explanation, receipt and tax proof reading, helpdesk drafts, report from a sentence, review and letter drafts, survey summary, attrition reasons, learning suggestions and setup from Excel or PDF. See them below." },
       { title: "Answers for every employee", body: "Leave balance, attendance, shift, holidays, expense claims, tickets, courses, and their own payslip summary, CTC, loans, goals and released rating." },
       { title: "Why is this blocked?", body: "Why payroll cannot be released and who must approve it, who a request is waiting on, why someone cannot see a record, and whether an approver has been set." },
       { title: "Drafts you confirm", body: "It prepares a leave request, a regularization or a helpdesk ticket as a review card. Managers review leave decisions by name. Nothing happens until the person confirms." },

@@ -90,7 +90,7 @@ export const taxonomy: TaxGroup[] = [
       { name: "Custom Report Builder", href: "/features/reports" },
       { name: "Dashboards", href: "/features/reports" },
       { name: "Workforce Analytics", href: "/features/reports" },
-      { name: "AI in Every Module", href: "/features/ai-assistant" },
+      { name: "AI in Most Modules", href: "/features/ai-assistant" },
     ],
   },
 ];

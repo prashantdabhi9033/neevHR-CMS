@@ -526,7 +526,7 @@ export const moduleExtras: Record<string, ModuleExtra> = {
   "ai-assistant": {
     seoTitle: "AI in HRMS and Payroll Software India | NeevHR",
     metaDesc:
-      "NeevHR is fully AI enabled: AI inside each module for resumes, payroll flags, receipts, tax proofs and helpdesk replies, plus an assistant within each person's role. A person decides.",
+      "NeevHR has AI built into most modules: resumes, payroll flags, receipts, tax proofs and helpdesk replies, plus an assistant within each person's role. A person decides.",
     workflow: [
       { step: "Switch on", body: "NeevHR switches it on for your company, module by module, and your AI admin can turn a module off. Your Company Admin has it from the start." },
       { step: "Choose people", body: "Your admin decides who may use it. Each person reads a notice on what is sent before first use." },

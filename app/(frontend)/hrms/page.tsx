@@ -294,7 +294,7 @@ export default function HrmsPage() {
               HRMS Software for Indian Companies
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-body">
-              NeevHR is an India-first Human Resource Management System (HRMS)
+              NeevHR is a Human Resource Management System (HRMS) built for India
               that brings employee management, attendance, leave, payroll,
               recruitment, performance, expenses, compliance and employee
               self-service into one platform.

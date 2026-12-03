@@ -121,7 +121,7 @@ export default function PrivacyPage() {
           <Section id="scope" title="1. Who we are and what this policy covers">
             <p>
               {contact.controller}, a limited liability partnership registered in India (&ldquo;NeevHR&rdquo;,
-              &ldquo;we&rdquo;, &ldquo;us&rdquo;), provides an India-first HRMS and
+              &ldquo;we&rdquo;, &ldquo;us&rdquo;), provides an HRMS and
               payroll platform for businesses. This policy explains how we handle personal data when you:
             </p>
             <ul className="list-disc space-y-1 pl-5">

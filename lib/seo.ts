@@ -12,7 +12,7 @@ export const OG_IMAGE = {
   url: `${site.url}/og.png`,
   width: 1200,
   height: 630,
-  alt: "NeevHR, India-first HRMS and payroll software",
+  alt: "NeevHR, HRMS and payroll software built for India",
 };
 
 const warned = new Set<string>();
@@ -102,13 +102,13 @@ export const CONTENT_UPDATED_ISO = "2026-11-01";
 /** Pages changed after CONTENT_UPDATED_ISO keep their own date, so lastmod stays honest. */
 export const PAGE_UPDATED_ISO: Record<string, string> = {
   "": "2026-11-03",
-  "/hrms": "2026-11-03",
+  "/hrms": "2026-12-03",
   "/payroll": "2026-12-03",
   "/india-payroll": "2026-12-03",
-  "/pricing": "2026-11-03",
+  "/pricing": "2026-12-03",
   "/demo": "2026-11-03",
   "/contact": "2026-11-03",
-  "/company": "2026-11-03",
+  "/company": "2026-12-03",
   "/industries": "2026-12-03",
   "/features/attendance": "2026-11-03",
   "/features/leave": "2026-11-03",

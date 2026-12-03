@@ -370,7 +370,7 @@ export default async function PostPage({ params }: Params) {
                 Run all of this on one platform
               </p>
               <p className="mt-1 text-sm text-white/80">
-                NeevHR is an India-first HRMS and payroll platform for growing and mid-market businesses.
+                NeevHR is an HRMS and payroll platform built for India, for growing and mid-market businesses.
               </p>
             </div>
             <Link

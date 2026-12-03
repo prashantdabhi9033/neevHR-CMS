@@ -55,7 +55,7 @@ const VARIANTS: Record<
 };
 
 const POINTS = [
-  "India-first: PF, ESI, PT, LWF and TDS built in",
+  "Built for India: PF, ESI, PT, LWF and TDS built in",
   "Guided go-live with a parallel payroll run",
   "Configured by your HR admin, no consultant needed",
 ];

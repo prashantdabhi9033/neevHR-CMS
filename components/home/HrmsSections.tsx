@@ -89,7 +89,7 @@ export function WhatIsHrmsSection() {
               ))}
             </ul>
             <p className="mt-5 border-t border-line pt-4 text-sm font-medium text-ink">
-              NeevHR provides these capabilities in one India-first HRMS platform.
+              NeevHR provides these capabilities in one HRMS platform built for India.
             </p>
           </div>
         </Reveal>

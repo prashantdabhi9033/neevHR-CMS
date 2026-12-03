@@ -2,12 +2,12 @@
 // pages whose on-page intro is longer than a snippet. pageMeta() uses the entry
 // for a path when one exists; clampDescription() only guards new pages.
 export const META_DESCRIPTIONS: Record<string, string> = {
-  "/": "NeevHR is India-first HRMS and payroll software: employees, attendance, leave, payroll with PF, ESI, PT and TDS, hiring and performance on one record.",
+  "/": "NeevHR is HRMS and payroll software built for India: employees, attendance, leave, payroll with PF, ESI, PT and TDS, hiring and performance on one record.",
   "/hrms": "NeevHR HRMS software for Indian companies: employee records, attendance, leave, payroll, recruitment, performance and compliance on one employee record.",
   "/payroll": "Payroll software for Indian companies: PF, ESI, PT, LWF and TDS in every run, maker-checker approval, bank files, ECR, Form 24Q and Form 16 from one run.",
   "/security": "How NeevHR protects employee data: tenant isolation in the database, field-level encryption, role-based access, MFA, audit logs and hosting in India.",
   "/integrations": "NeevHR integrations today: biometric devices over ADMS, bank salary files, Tally and Zoho Books exports, Slack, Teams and WhatsApp approvals, API keys.",
-  "/compare": "Compare HRMS options for Indian companies: global tier-one suites, point tools and spreadsheets, and an India-first HRMS, with a checklist to decide.",
+  "/compare": "Compare HRMS options for Indian companies: global tier-one suites, point tools and spreadsheets, and an HRMS built for India, with a checklist to decide.",
   "/features/onboarding": "Employee onboarding software for India: offer to joining journey, documents, UAN and bank details, policy acknowledgements and a ready payroll record.",
   "/features/org-chart": "Org chart software for Indian companies: live reporting tree across entities, dotted-line reporting, span of control and the structure as of any date.",
   "/features/positions": "Position management: budgeted seats kept separate from the people in them, with vacancy, incumbency and budgeted CTC per seat, tied to the hiring plan.",
@@ -27,7 +27,7 @@ export const META_DESCRIPTIONS: Record<string, string> = {
   "/features/helpdesk": "HR helpdesk software: categorised tickets with SLA due times, first response and resolution tracking, escalation, canned replies and a knowledge base.",
   "/features/travel": "Business travel software: requests checked against grade entitlements, multi-stage approvals, travel desk bookings and estimated versus actual cost.",
   "/features/assets": "Employee asset management software: register, request, issue, return, repair and retire assets, with warranty tracking and recovery at exit.",
-  "/features/ai-assistant": "AI in NeevHR: suggestions inside each module for resumes, payroll flags, receipts, tax proofs and helpdesk replies, and an assistant within each role.",
+  "/features/ai-assistant": "AI in NeevHR: suggestions inside most modules for resumes, payroll flags, receipts, tax proofs and helpdesk replies, and an assistant within each role.",
   "/features/360-feedback": "360 degree feedback software: question sets, competencies, standalone rounds, reminders and anonymity on every cut, linked to appraisals and plans.",
   "/features/posh": "A confidential POSH complaint route: employees complain from self-service, only the Internal Committee reads the case, and the annual report is anonymous.",
   "/features/approval-channels": "Approve HR requests from Slack, Microsoft Teams or WhatsApp. Each app is connected per company with its own setup guide and the same approval rules.",

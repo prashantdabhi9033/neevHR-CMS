@@ -15,7 +15,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const homeTitle = "NeevHR - India-first HRMS & Payroll Software";
+const homeTitle = "NeevHR - HRMS & Payroll Software Built for India";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

@@ -98,7 +98,7 @@ export const everyEdition = [
   { icon: "layers", title: "One price, not a module maze", body: "Edition-based packaging, quoted in INR." },
   { icon: "bolt", title: "Guided go-live", body: "Configuration, migration and a parallel payroll run." },
   { icon: "shield", title: "Data hosted in India", body: "Each company's data kept separate, and sensitive fields encrypted." },
-  { icon: "sparkle", title: "Fully AI-enabled", body: "AI inside each module you have, plus the assistant, on prepaid credits." },
+  { icon: "sparkle", title: "AI built in", body: "AI inside most modules you have, plus the assistant, on prepaid credits." },
   { icon: "users", title: "Grows with your entities", body: "One legal entity on Core, up to 3 on Growth, unlimited on Enterprise." },
   { icon: "sliders", title: "Customised by your HR admin", body: "Your HR admin sets up policies and approval workflows, with no code." },
 ];

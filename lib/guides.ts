@@ -525,7 +525,7 @@ export const guides: Guide[] = [
     h1: "Replacing a Legacy HRMS: A Practical Guide",
     seoTitle: "Switch from a Legacy HRMS: When and How",
     description:
-      "Signs your legacy or on-premise HRMS is holding HR back, what to carry across, what to archive, and how to replace it with a modern India-first HRMS safely.",
+      "Signs your legacy or on-premise HRMS is holding HR back, what to carry across, what to archive, and how to replace it with a modern HRMS built for India, safely.",
     published: "2026-09-24",
     lead:
       "Many Indian companies run an HRMS that was customised years ago, is hard to upgrade, and depends on the vendor for every policy change. Replacing it is a bigger decision than moving off spreadsheets, because history and integrations are involved. This guide helps you plan it.",

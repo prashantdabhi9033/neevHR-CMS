@@ -11,12 +11,12 @@ export const site = {
   tagline: "Foundation for Every HR Process",
   // Canonical entity statement (spec §2 / §47). Reuse verbatim.
   entity:
-    "NeevHR is an India-first HRMS and payroll software platform for growing and mid-market businesses.",
+    "NeevHR is an HRMS and payroll software platform built for India, for growing and mid-market businesses.",
   description:
-    "NeevHR is an India-first HRMS and payroll software platform for growing and mid-market businesses. It brings employee management, attendance, leave, payroll, recruitment, performance, expenses, statutory compliance and employee self-service into one configurable platform.",
+    "NeevHR is an HRMS and payroll software platform built for India, for growing and mid-market businesses. It brings employee management, attendance, leave, payroll, recruitment, performance, expenses, statutory compliance and employee self-service into one configurable platform.",
   // Kept under 160 chars so search snippets are not truncated.
   metaDescription:
-    "NeevHR is an India-first HRMS and payroll platform. Manage employees, attendance, leave, payroll, recruitment, performance and statutory compliance in one system.",
+    "NeevHR is an HRMS and payroll platform built for India. Manage employees, attendance, leave, payroll, recruitment, performance and statutory compliance in one system.",
   url: "https://www.neevhr.com",
   email: "hello@neevhr.com",
   // Sales and support phone (owner, 05 Nov 2026).
@@ -84,7 +84,7 @@ export const platformCapabilities = [
   { title: "Role-based access", body: "Each person sees only what their role allows. Sensitive fields can be hidden, and one person cannot hold two conflicting roles." },
   { title: "Audit trail", body: "Every change is recorded with its date, so records can be reported as they stood on any date." },
   { title: "Notifications", body: "In-app, email, SMS, WhatsApp and browser push from a single dispatcher, once each channel's provider is configured." },
-  { title: "AI in every module", body: "Fully AI-enabled: suggestions on each module's own screen, and an assistant that answers within each person's role. A person decides, and your admin controls who uses it and how much." },
+  { title: "AI in most modules", body: "Switched on per module: suggestions on the module's own screen, and an assistant that answers within each person's role. A person decides, and your admin controls who uses it and how much." },
   { title: "Import & export", body: "Bulk CSV import with dry-run validation, and export from lists and reports." },
 ];
 
@@ -93,13 +93,13 @@ export type FaqItem = { q: string; a: string };
 // Homepage FAQ: the questions buyers ask first.
 const aiFaq: FaqItem = {
   q: "Does NeevHR have AI?",
-  a: "Yes. NeevHR is fully AI-enabled. AI works inside each module, for example resume match, payroll change explanation, receipt and tax proof reading and helpdesk drafts, and the assistant answers questions within each person's role. Everything is a suggestion a person decides on. It is switched on per module, on prepaid credits.",
+  a: "Yes. NeevHR has AI built into most modules, for example resume match, payroll change explanation, receipt and tax proof reading and helpdesk drafts, and the assistant answers questions within each person's role. Everything is a suggestion a person decides on. It is switched on per module, on prepaid credits. Disciplinary cases and POSH stay AI-free by design.",
 };
 
 export const faqs: FaqItem[] = [
   {
     q: "What is NeevHR?",
-    a: "NeevHR is an India-first HRMS and payroll software platform for growing and mid-market businesses. It covers employee management, attendance, leave, payroll with PF, ESI, PT and TDS, recruitment, performance, expenses, compliance and employee self-service on one employee record.",
+    a: "NeevHR is an HRMS and payroll software platform built for India, for growing and mid-market businesses. It covers employee management, attendance, leave, payroll with PF, ESI, PT and TDS, recruitment, performance, expenses, compliance and employee self-service on one employee record.",
   },
   {
     q: "Is NeevHR only for India?",

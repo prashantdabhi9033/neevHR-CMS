@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMeta({
   title: "HRMS & Payroll Software in India, AI Enabled | NeevHR",
   absoluteTitle: true,
   description:
-    "NeevHR is an India-first HRMS and payroll platform for growing businesses. Manage employees, attendance, leave, payroll, recruitment, performance and statutory compliance in one system, fully AI enabled, with AI inside each module.",
+    "NeevHR is HRMS and payroll software built for India, for growing businesses. Manage employees, attendance, leave, payroll, recruitment, performance and statutory compliance in one system, with AI built into most modules.",
   path: "/",
 });
 
@@ -106,7 +106,7 @@ export default function HomePage() {
       "Employee self-service",
       "HR reports and dashboards",
       "AI assistant that answers within each person's access",
-      "AI inside each module: resume match, payroll change explanation, receipt and tax proof reading, helpdesk drafts, report from a sentence",
+      "AI inside most modules: resume match, payroll change explanation, receipt and tax proof reading, helpdesk drafts, report from a sentence",
       "OKR and goal cascade",
       "Disciplinary cases",
       "POSH complaint route for the Internal Committee",
@@ -118,7 +118,7 @@ export default function HomePage() {
     "@type": "WebPage",
     "@id": `${site.url}/#webpage`,
     url: site.url,
-    name: "NeevHR - India-first HRMS & Payroll Software with AI",
+    name: "NeevHR - HRMS & Payroll Software Built for India, with AI",
     description: site.metaDescription,
     isPartOf: { "@id": `${site.url}/#website` },
     about: { "@id": `${site.url}/#software` },
