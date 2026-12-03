@@ -58,6 +58,9 @@ export function AnalyticsGate({ id }: { id: string }) {
             send_page_view: false,
             anonymize_ip: true
           });
+          var q = window.__neevGaQueue || [];
+          window.__neevGaQueue = [];
+          q.forEach(function (e) { gtag('event', e[0], e[1]); });
         `}
       </Script>
       <Script

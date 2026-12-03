@@ -31,9 +31,44 @@ export function track(name: string, params: Record<string, unknown> = {}) {
     console.log(`%c[GA4 Event] ${name}`, "color: #4f46e5; font-weight: bold;", payload);
   }
 
-  const gtag = (window as unknown as { gtag?: Gtag }).gtag;
-  if (typeof gtag !== "function") return;
-  gtag("event", name, payload);
+  const w = window as unknown as { gtag?: Gtag; __neevGaQueue?: [string, Record<string, unknown>][] };
+  if (typeof w.gtag !== "function") {
+    // GA has not loaded yet (common on a direct landing: page effects run
+    // before the consent-gated GA script). Queue the event; the GA init
+    // script in AnalyticsGate.tsx sends the queue right after `config`.
+    (w.__neevGaQueue ||= []).push([name, payload]);
+    return;
+  }
+  w.gtag("event", name, payload);
+}
+
+// One event per successful lead submission. GA4's recommended lead event,
+// to be marked as the key event in GA4 Admin. Never send name, email, phone,
+// company or free text here: only fixed pick-list values.
+export function trackLead({
+  intent,
+  formLocation,
+  companySize,
+  requirement,
+  edition,
+}: {
+  intent: "demo" | "quote";
+  formLocation: "page" | "popup";
+  companySize?: string;
+  requirement?: string;
+  edition?: string;
+}) {
+  track("generate_lead", {
+    lead_type: intent,
+    form_location: formLocation,
+    company_size_band: companySize ?? "",
+    requirement: requirement ?? "",
+    edition: edition ?? "",
+  });
+}
+
+export function trackNavClick(text: string, href: string, location: string) {
+  track("nav_click", { link_text: text, link_href: href, nav_location: location });
 }
 
 export function trackPageView(page_path: string, page_title?: string) {

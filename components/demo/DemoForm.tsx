@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
-import { track } from "@/lib/track";
+import { track, trackLead } from "@/lib/track";
 import { sizes, type Intent } from "@/lib/lead-options";
 
 export { sizes, type Intent };
@@ -73,12 +73,22 @@ export function DemoForm({ intent = "demo", edition }: { intent?: Intent; editio
         const body = await res.json().catch(() => ({}));
         throw new Error(body.error || "Something went wrong.");
       }
+      const result = await res.json().catch(() => ({}));
       setStatus("done");
-      track(intent === "quote" ? "quote_submit" : "demo_submit", {
-        intent,
-        company_size: String(data.size ?? ""),
-        requirement: String(data.requirement ?? ""),
-      });
+      if (!result.ignored) {
+        track(intent === "quote" ? "quote_submit" : "demo_submit", {
+          intent,
+          company_size: String(data.size ?? ""),
+          requirement: String(data.requirement ?? ""),
+        });
+        trackLead({
+          intent,
+          formLocation: "page",
+          companySize: String(data.size ?? ""),
+          requirement: String(data.requirement ?? ""),
+          edition,
+        });
+      }
       form.reset();
     } catch (err) {
       setStatus("error");

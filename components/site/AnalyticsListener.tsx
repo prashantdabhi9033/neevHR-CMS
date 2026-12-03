@@ -5,6 +5,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import {
   trackPageView,
   trackCtaClick,
+  trackNavClick,
   trackOutboundClick,
   trackContactClick,
   trackScrollDepth,
@@ -142,11 +143,19 @@ export function AnalyticsListener() {
           target.classList.contains("bg-brand") ||
           target.hasAttribute("data-analytics-cta");
 
+        // Header, footer and menu links are navigation, not CTAs, unless
+        // they are styled as a button (for example the header "Book a demo").
+        const location = getElementLocation(target);
+        if (!isCtaStyled && (location === "header" || location === "footer" || location === "navigation")) {
+          trackNavClick(text, href, location);
+          return;
+        }
+
         if (isCtaHref || isCtaStyled) {
           trackCtaClick({
             text,
             href,
-            location: getElementLocation(target),
+            location,
             variant: isCtaStyled ? "primary/cta" : "link",
           });
         }

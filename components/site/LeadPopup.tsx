@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { sizes, type Intent } from "@/lib/lead-options";
-import { track } from "@/lib/track";
+import { track, trackLead } from "@/lib/track";
 
 // Lead-capture popup. Shown at most once per session, and only on a sign of
 // real interest, never on landing (Google's intrusive-interstitial guidance):
@@ -38,7 +38,7 @@ const VARIANTS: Record<
 > = {
   demo: {
     eyebrow: "Book a demo",
-    title: "See NeevHR run your payroll in 30 minutes",
+    title: "A 30-minute demo on your own payroll cases",
     sub: "A walkthrough on your own scenarios: PF, ESI, PT, TDS, attendance and leave.",
     submit: "Book my demo",
     doneBody: "Our team will reach out within one business day to schedule your walkthrough.",
@@ -219,13 +219,21 @@ export function LeadPopup() {
         const body = await res.json().catch(() => ({}));
         throw new Error(body.error || "Something went wrong.");
       }
+      const result = await res.json().catch(() => ({}));
       setStatus("done");
       snooze(SUBMIT_DAYS);
-      track(variant === "quote" ? "quote_submit" : "demo_submit", {
-        intent: variant,
-        source: "popup",
-        company_size: String(data.size ?? ""),
-      });
+      if (!result.ignored) {
+        track(variant === "quote" ? "quote_submit" : "demo_submit", {
+          intent: variant,
+          source: "popup",
+          company_size: String(data.size ?? ""),
+        });
+        trackLead({
+          intent: variant === "quote" ? "quote" : "demo",
+          formLocation: "popup",
+          companySize: String(data.size ?? ""),
+        });
+      }
     } catch (err) {
       setStatus("error");
       setError(err instanceof Error ? err.message : "Something went wrong.");
