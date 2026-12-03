@@ -42,7 +42,7 @@ export function AiCreditsFlow() {
                 <span className="min-w-0 flex-1">
                   {/* Pending rows use the muted colour, not opacity, so text keeps AA contrast (Lighthouse, 03 Dec 2026). */}
                   <span className={`block truncate text-sm font-medium ${done ? "text-ink" : "text-muted"}`}>{r.title}</span>
-                  <span className="block truncate text-xs text-muted">{r.sub}</span>
+                  <span className={`block truncate text-xs ${now ? "text-body" : "text-muted"}`}>{r.sub}</span>
                 </span>
                 <span className={`tnum shrink-0 text-sm font-semibold ${done ? "text-ink" : "text-muted"}`}>{r.change}</span>
               </li>
