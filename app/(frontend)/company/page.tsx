@@ -160,8 +160,8 @@ export default function CompanyPage() {
             <div>
               <h2 className="text-xl font-semibold text-ink">What we state plainly</h2>
               <p className="mt-3">
-                We list only what the product does today. The mobile app is built and not yet in Google Play or the App
-                Store. NeevHR does not hold SOC 2 or ISO 27001 certification. The{" "}
+                We list only what the product does today. The Android app is on Google Play; the iPhone app is built and not yet in the
+                App Store. NeevHR does not hold SOC 2 or ISO 27001 certification. The{" "}
                 <Link href="/faq" className="font-medium text-brand hover:text-brand-dark">FAQ</Link> and{" "}
                 <Link href="/compare" className="font-medium text-brand hover:text-brand-dark">comparison</Link> pages
                 list other items that are not built.

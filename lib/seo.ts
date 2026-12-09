@@ -168,7 +168,7 @@ export const softwareJsonLd = (description: string) => ({
   url: site.url,
   applicationCategory: "BusinessApplication",
   applicationSubCategory: "Human Resource Management Software",
-  operatingSystem: "Web",
+  operatingSystem: "Web, Android",
   description,
   // countriesSupported is the SoftwareApplication property; areaServed is not valid here (validator.schema.org).
   countriesSupported: "IN",

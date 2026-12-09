@@ -1,7 +1,7 @@
 // Central content config for the NeevHR marketing site.
 // Keep product claims honest: only list what the product actually does.
 // Re-checked against the product on 31 Oct 2026. Notably NOT available:
-// the mobile app in the stores (it is built, the store release is pending),
+// the iPhone app in the App Store (built, release pending; Android is on Google Play since 09 Dec 2026),
 // Hindi for admin screens, SAML / Okta, selfie or face
 // punch, a live Tally connection, job boards, bank payout API, earned wage access.
 // Do not claim these as available.
@@ -18,6 +18,8 @@ export const site = {
   metaDescription:
     "NeevHR is an HRMS and payroll platform built for India. Manage employees, attendance, leave, payroll, recruitment, performance and statutory compliance in one system.",
   url: "https://www.neevhr.com",
+  // Owner, 09 Dec 2026: the Android app is live on Google Play. The iPhone app is not in the App Store yet.
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.neevhr.app",
   email: "hello@neevhr.com",
   // Sales and support phone (owner, 05 Nov 2026).
   phone: "+91 92747 52634",
@@ -119,7 +121,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Is there a mobile app?",
-    a: "The NeevHR mobile app for Android and iPhone is built, and coming to Google Play and the App Store. Today, employees use self-service on the web, including from a phone browser, for attendance, leave, payslips, tax declarations, expenses and approvals.",
+    a: "Yes. The NeevHR app for Android is on Google Play, and the iPhone app is built and coming to the App Store. Employees can also use self-service on the web, including from a phone browser, for attendance, leave, payslips, tax declarations, expenses and approvals.",
   },
   {
     q: "How is our employee data protected?",

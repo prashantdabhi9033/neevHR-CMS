@@ -57,7 +57,7 @@ export function GET() {
     "- Pricing: Core ₹1 per employee per day, first 10 employees free; Growth quoted on headcount and entities; Enterprise priced on scope (entities, integrations, support); AI on prepaid credits",
     "",
     "## Limits and items not built (stated for accuracy)",
-    "- Mobile app: built for Android and iPhone and not yet in Google Play or the App Store; employees use web self-service today, including in a phone browser",
+    "- Mobile app: Android app live on Google Play (https://play.google.com/store/apps/details?id=com.neevhr.app); iPhone app built and not yet in the App Store; employees can also use web self-service, including in a phone browser",
     "- Field tracking and QR scan: built, and run from the mobile app",
     "- Hindi: employee self-service, notifications and the mobile app; the AI assistant replies in Hindi or Gujarati; admin screens are in English",
     "- Single sign-on: Google available and Microsoft built and being switched on, per company, also in the mobile app; SAML and Okta not built",

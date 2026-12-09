@@ -584,7 +584,7 @@ export const glossary: GlossaryTerm[] = [
       ],
     },
     faqs: [
-      { q: "Can employees use self-service on a phone?", a: "In NeevHR, employees use self-service on the web, including from a phone browser, today. The NeevHR mobile app for Android and iPhone is built and coming to Google Play and the App Store." },
+      { q: "Can employees use self-service on a phone?", a: "Yes. In NeevHR, employees use the NeevHR app for Android from Google Play, or self-service on the web, including from a phone browser. The iPhone app is built and coming to the App Store." },
       { q: "Which changes should still need HR approval?", a: "Changes that affect pay or compliance, such as a new bank account, PAN or a change to the salary structure, are better routed to HR for approval before they take effect. Routine requests such as leave can go straight to the manager." },
       { q: "What do employees use self-service for most?", a: "Payslips, leave balances and applications, attendance corrections, tax declarations with proofs and expense claims. These are also the questions HR teams otherwise answer by email." },
     ],

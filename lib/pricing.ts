@@ -9,7 +9,7 @@
 // only when the owner decides, and keep it in step with the app.
 //
 // Keep claims honest (see lib/site.ts): a row marked "store-pending" is built, but
-// reaches people through the mobile app, which is not yet in the stores.
+// reaches people only through an app that is not in a store yet (none today: Android is on Google Play since 09 Dec 2026).
 
 import type { FaqItem } from "@/lib/site";
 import { site } from "@/lib/site";
@@ -124,7 +124,7 @@ export type Feature = {
   href?: string;
   /** Core, Growth, Enterprise */
   tiers: [Cell, Cell, Cell];
-  /** Built, and needs the mobile app, which is not yet in the stores. Included cells show this instead of a tick. */
+  /** Built, and needs an app that is not in a store yet. Included cells show this instead of a tick. */
   status?: "store-pending";
 };
 
@@ -174,7 +174,7 @@ export const featureGroups: FeatureGroup[] = [
       { name: "Biometric device integration", desc: "Punches over the ADMS push protocol used by many eSSL, ZKTeco and Matrix devices, or by file import. Your models are confirmed during onboarding.", href: "/features/attendance", tiers: ALL },
       { name: "Biometric device management", desc: "Send employees to devices, remove leavers, set card numbers and location scope, compare each device's user list with NeevHR, and get an offline alert. Fingerprint and face templates stay on the device.", href: "/features/attendance", tiers: GROWTH_UP },
       { name: "Geofenced and web check-in", desc: "Punch from the web or the mobile app, inside the geofence you set, with an office network allowlist for web punches.", href: "/features/attendance#geofenced-and-web-check-in", tiers: GROWTH_UP },
-      { name: "QR code attendance", desc: "Employees scan a QR code at the site with the NeevHR mobile app, from a kiosk tablet whose code changes every 30 seconds or a printed poster in English and Hindi, with a geofence per point. ", href: "/features/attendance", tiers: GROWTH_UP, status: "store-pending" },
+      { name: "QR code attendance", desc: "Employees scan a QR code at the site with the NeevHR mobile app, from a kiosk tablet whose code changes every 30 seconds or a printed poster in English and Hindi, with a geofence per point. ", href: "/features/attendance", tiers: GROWTH_UP },
       { name: "Attendance rules and day-close", desc: "Grace, half-day and short-day rules turn punches into a payroll-ready day.", tiers: ALL },
       { name: "Bulk attendance correction", desc: "Correct many people, up to 31 days at a time.", href: "/features/attendance", tiers: GROWTH_UP },
       { name: "Late-coming and not-punched reports", desc: "Habitual-late reports with LOP, not-punched lists and reminders.", href: "/features/attendance", tiers: GROWTH_UP },
@@ -272,7 +272,7 @@ export const featureGroups: FeatureGroup[] = [
     features: [
       { name: "Employee self-service (web)", desc: "Attendance, leave, payslips, tax declarations and approvals.", href: "/mobile", tiers: ALL },
       { name: "Manager self-service", desc: "My Team, one Inbox, delegation and acting on behalf.", href: "/features/manager-self-service", tiers: ALL },
-      { name: "Mobile app", desc: "Self-service, approvals and attendance for Android and iPhone. Built for both.", href: "/mobile", tiers: ALL, status: "store-pending" },
+      { name: "Mobile app", desc: "Self-service, approvals and attendance. On Google Play for Android; the iPhone app is coming to the App Store.", href: "/mobile", tiers: ALL },
       { name: "Announcements and celebrations", desc: "Targeted announcements, birthdays and work anniversaries.", href: "/features/engagement", tiers: ALL },
       { name: "Recognition", desc: "Peer kudos with values, shown on the home feed.", href: "/features/engagement", tiers: GROWTH_UP },
       { name: "Surveys and eNPS", desc: "Anonymous surveys with a respondent floor and eNPS analytics.", href: "/features/surveys", tiers: GROWTH_UP },
@@ -493,7 +493,7 @@ export const pricingFaqs: FaqItem[] = [
   },
   {
     q: "Is the mobile app included?",
-    a: "Yes, in every edition. The app for Android and iPhone is built and coming to Google Play and the App Store. Web self-service is included and works today, including from a phone browser.",
+    a: "Yes, in every edition. The NeevHR app for Android is on Google Play, and the iPhone app is built and coming to the App Store. Web self-service is included too, including from a phone browser.",
   },
   {
     q: "How long does it take to go live?",

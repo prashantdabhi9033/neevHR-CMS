@@ -160,7 +160,7 @@ const blocks: Block[] = [
       "Payslips, Form 16 and tax declarations with proofs",
       "Helpdesk tickets and surveys",
       "Confidential POSH complaints to the Internal Committee",
-      "Mobile app for Android and iPhone (store release pending)",
+      "Mobile app on Google Play for Android (iPhone coming to the App Store)",
     ],
     links: [{ label: "Self-service & mobile", href: "/mobile" }],
   },
@@ -217,7 +217,7 @@ const hrmsFaqs = [
   },
   {
     q: "Does NeevHR have a mobile app?",
-    a: "The app for Android and iPhone is built and coming to Google Play and the App Store. Today employees use self-service on the web, including from a phone browser.",
+    a: "Yes. The NeevHR app for Android is on Google Play, and the iPhone app is built and coming to the App Store. Employees can also use self-service on the web, including from a phone browser.",
   },
   {
     q: "How secure is employee data in NeevHR?",

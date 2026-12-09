@@ -15,12 +15,12 @@ export const metadata: Metadata = pageMeta({
   title: "Employee Self Service and HRMS Mobile App | NeevHR",
   absoluteTitle: true,
   description:
-    "NeevHR employee self-service: attendance, leave, payslips, Form 16, tax declarations, expenses, loans and approvals on the web today. A mobile app is also built for Android and iPhone.",
+    "NeevHR employee self-service: attendance, leave, payslips, Form 16, tax declarations, expenses, loans and approvals on the web today. The NeevHR app is on Google Play for Android.",
   path: "/mobile",
 });
 
-// Web self-service is live. The mobile app is built but not yet in the stores
-// (Doc/PENDING-ITEMS.md REL-013 to REL-015), and every mention says exactly that.
+// Web self-service is live. The Android app is on Google Play (owner, 09 Dec 2026); the iPhone app is built and
+// not yet in the App Store (Doc/PENDING-ITEMS.md REL-013), and every mention says exactly that.
 const available = [
   { title: "Attendance", body: "See daily attendance and raise regularisation requests." },
   { title: "Leave", body: "Check live balances, apply for leave and track approvals." },
@@ -39,7 +39,7 @@ const available = [
 const faqs = [
   {
     q: "Is there a NeevHR mobile app?",
-    a: "It is built for Android and iPhone and coming to Google Play and the App Store; it is not listed yet. Web self-service is available today and works in a phone browser.",
+    a: "Yes. The NeevHR app for Android is on Google Play, and the iPhone app is built and coming to the App Store. Web self-service is available too and works in a phone browser.",
   },
   {
     q: "What can employees do in self-service today?",
@@ -77,8 +77,8 @@ export default function MobilePage() {
               An AI-enabled self-service portal in English and Hindi. Employees
               handle attendance, leave, payslips, tax declarations and requests
               themselves, and managers approve from one inbox.
-              Self-service runs on the web today, including in a phone browser.
-              The NeevHR mobile app is built for Android and iPhone.
+              The NeevHR app is on Google Play for Android, the iPhone app is coming
+              to the App Store, and self-service also runs on the web, including in a phone browser.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button href="/demo" size="lg">
@@ -106,7 +106,7 @@ export default function MobilePage() {
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-ink">The screens employees use every day</h2>
           <p className="mt-3 max-w-2xl text-body">
             These are real screens from the NeevHR mobile app, rendered with demo data. The app is
-            built for Android and iPhone; these features also run in web self-service today.
+            on Google Play for Android; these features also run in web self-service.
           </p>
         </Container>
         <div className="mt-10 flex snap-x snap-mandatory gap-8 overflow-x-auto px-4 pb-4 sm:px-6 lg:justify-center lg:overflow-visible">
