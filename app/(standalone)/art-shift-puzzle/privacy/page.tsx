@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Art Shift Puzzle game (com.artshift.puzzle), used as its Google Play privacy policy
+// Privacy policy for the Art Shift Puzzle game (app.artshiftpuzzle.com), used as its Google Play privacy policy
 // URL. Not linked from the NeevHR site (see the standalone layout). Facts checked against the game code on
 // 09 Dec 2026: Google Mobile Ads with the UMP consent form, Firebase Analytics game events, progress in
-// shared_preferences on the device, and only the INTERNET permission.
+// shared_preferences on the device, INTERNET plus notification permissions for local play reminders.
 export const metadata: Metadata = {
   title: "Art Shift Puzzle: Privacy Policy",
   robots: { index: false, follow: false },
@@ -55,8 +55,10 @@ export default function ArtShiftPuzzlePrivacyPage() {
 
         <h2>Permissions</h2>
         <p>
-          The app asks for internet access only, to load ads and send analytics. It does not access your photos, camera,
-          microphone, contacts, files or precise location.
+          The app uses internet access to load ads and send analytics. If you allow notifications, it can show
+          occasional play reminders; these are scheduled on your device, contain no personal data, and can be turned
+          off in the app&rsquo;s settings or your device settings. It does not access your photos, camera, microphone,
+          contacts, files or precise location.
         </p>
 
         <h2>Advertising (Google AdMob)</h2>
