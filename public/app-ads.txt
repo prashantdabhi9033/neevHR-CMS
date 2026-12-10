@@ -1,0 +1,3 @@
+# Authorised ad sellers for the mobile apps published by NeevHR Technologies LLP
+# (Lumi Pop, Cubix Pop, Holy Quran, Art Shift Puzzle, Paper Snack.io). One AdMob account covers all apps.
+google.com, pub-7913225689856953, DIRECT, f08c47fec0942fa0
