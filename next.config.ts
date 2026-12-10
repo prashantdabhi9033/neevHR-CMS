@@ -140,6 +140,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/about", destination: "/company", permanent: true },
+      // Mobile game renamed from Lumi Pop to Bubble Shot; keep its old policy links working.
+      { source: "/lumi-pop/:page(privacy|terms)", destination: "/bubble-shot/:page", permanent: true },
       // The state guides sit under /india/payroll/<state>; their parent is the India payroll hub.
       { source: "/india", destination: "/india-payroll", permanent: true },
       { source: "/india/payroll", destination: "/india-payroll", permanent: true },
