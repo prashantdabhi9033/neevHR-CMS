@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 
-// Terms of Service for the Lumi Pop bubble game (com.bubbleshot.app), used as its Google Play terms URL.
+// Terms of Service for the Bubble Shot bubble game (com.bubbleshot.app), used as its Google Play terms URL.
 // Not linked from the NeevHR site (see the standalone layout). Facts checked against the game code on
 // 10 Dec 2026: free to play, no in-app purchases, no accounts, single player, ads from Google AdMob (including
 // optional rewarded ads to continue a game or get a power-up), progress and leaderboard stored only on the device.
 export const metadata: Metadata = {
-  title: "Lumi Pop: Terms of Service",
+  title: "Bubble Shot: Terms of Service",
   robots: { index: false, follow: false },
 };
 
@@ -17,23 +17,23 @@ const css = `
 
 const EMAIL = "hello@neevhr.com";
 
-export default function LumiPopTermsPage() {
+export default function BubbleShotTermsPage() {
   return (
     <>
       <style>{css}</style>
       <main>
-        <h1>Lumi Pop: Terms of Service</h1>
+        <h1>Bubble Shot: Terms of Service</h1>
         <p><em>Last updated: 10 Dec 2026</em></p>
 
         <p>
-          These terms apply to the mobile game <strong>Lumi Pop</strong> (&ldquo;the app&rdquo;), published by{" "}
+          These terms apply to the mobile game <strong>Bubble Shot</strong> (&ldquo;the app&rdquo;), published by{" "}
           <strong>NeevHR Technologies LLP</strong>, Ahmedabad, Gujarat, India (&ldquo;we&rdquo;, &ldquo;us&rdquo;). By
           downloading or using the app you agree to these terms. If you do not agree, please do not use the app.
         </p>
 
         <h2>1. The app</h2>
         <p>
-          Lumi Pop is a free single-player bubble-popping puzzle game with levels and an endless arcade mode. You do not
+          Bubble Shot is a free single-player bubble-popping puzzle game with levels and an endless arcade mode. You do not
           need an account to play, and there is no chat or online play with other people. We may add, change or remove
           levels, features and game rules at any time.
         </p>
@@ -68,7 +68,7 @@ export default function LumiPopTermsPage() {
           The app is free because it shows ads from Google AdMob. Some ads are optional: you can choose to watch a
           &ldquo;rewarded&rdquo; ad to continue a game or to get a free power-up. A reward is given only when the ad is
           watched to the end, and depends on an ad being available. We do not control the content of every ad shown. How
-          ad data is handled is explained in our <a href="/lumi-pop/privacy">Privacy Policy</a>.
+          ad data is handled is explained in our <a href="/bubble-shot/privacy">Privacy Policy</a>.
         </p>
 
         <h2>6. Content</h2>
@@ -79,7 +79,7 @@ export default function LumiPopTermsPage() {
 
         <h2>7. Privacy</h2>
         <p>
-          Our <a href="/lumi-pop/privacy">Privacy Policy</a> explains what information the app and its service providers
+          Our <a href="/bubble-shot/privacy">Privacy Policy</a> explains what information the app and its service providers
           collect and how it is used. It forms part of these terms.
         </p>
 

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
-// Privacy policy for the Lumi Pop bubble game (com.bubbleshot.app), used as its Google Play privacy policy URL.
+// Privacy policy for the Bubble Shot bubble game (com.bubbleshot.app), used as its Google Play privacy policy URL.
 // Not linked from the NeevHR site (see the standalone layout). Facts checked against the game code on
 // 10 Dec 2026: Google Mobile Ads (banner, interstitial, rewarded) with the UMP consent form and an "Ad privacy
 // options" button in Settings where required; no analytics, no accounts, no in-app purchases; player name, scores,
 // level stars, power-ups and settings in the WebView's local storage on the device; permissions INTERNET,
 // ACCESS_NETWORK_STATE, VIBRATE and the advertising ID permissions added by the Google Mobile Ads SDK.
 export const metadata: Metadata = {
-  title: "Lumi Pop: Privacy Policy",
+  title: "Bubble Shot: Privacy Policy",
   robots: { index: false, follow: false },
 };
 
@@ -22,16 +22,16 @@ const css = `
 
 const EMAIL = "hello@neevhr.com";
 
-export default function LumiPopPrivacyPage() {
+export default function BubbleShotPrivacyPage() {
   return (
     <>
       <style>{css}</style>
       <main>
-        <h1>Lumi Pop: Privacy Policy</h1>
+        <h1>Bubble Shot: Privacy Policy</h1>
         <p><em>Last updated: 10 Dec 2026</em></p>
 
         <p>
-          This policy explains how the mobile game <strong>Lumi Pop</strong> (&ldquo;the app&rdquo;, Android package{" "}
+          This policy explains how the mobile game <strong>Bubble Shot</strong> (&ldquo;the app&rdquo;, Android package{" "}
           <code>com.bubbleshot.app</code>), published by <strong>NeevHR Technologies LLP</strong>, Ahmedabad, Gujarat,
           India (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles information. You can play without an account, and we never
           ask for your email, phone number or other contact details.
