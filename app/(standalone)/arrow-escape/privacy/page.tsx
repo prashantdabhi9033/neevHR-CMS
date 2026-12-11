@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 // Privacy policy for the Arrow Escape game (com.arrowescapeclear.app), used as its Google Play privacy policy URL.
 // Not linked from the NeevHR site (see the standalone layout). Facts checked against the game code on
 // 11 Dec 2026: Capacitor (web) game with Google Mobile Ads through @capacitor-community/admob (app open, banner,
-// interstitial, rewarded), no UMP consent form yet; optional local reminders through @capacitor/local-notifications
+// interstitial, rewarded) and the UMP consent form, asked before any ad, with a "Privacy choices" button in
+// Settings where required; optional local reminders through @capacitor/local-notifications
 // (scheduled on the device, no push server); no analytics or crash reporting, no accounts, no in-app purchases;
 // progress, coins, stars, hints, removers, collected pictures, chapter rewards, daily streak and settings in the
 // WebView's localStorage on the device; permissions INTERNET, ACCESS_NETWORK_STATE, POST_NOTIFICATIONS,
@@ -101,9 +102,10 @@ export default function ArrowEscapePrivacyPage() {
           <li>information about ad interactions, app activity, and device and diagnostic data</li>
         </ul>
         <p>
-          In regions where consent is required for personalised ads (such as the EEA, the UK and Switzerland), Google
-          shows personalised ads only where that consent has been given. Anywhere, you can reset or delete your
-          advertising ID, or opt out of ad personalisation, in your device settings. Learn more:{" "}
+          In regions where consent is required (such as the EEA, the UK and Switzerland), the app asks for your consent
+          before any ad is requested, and a &ldquo;Privacy choices&rdquo; button appears in the app&rsquo;s Settings so
+          you can change your choice at any time. Anywhere, you can reset or delete your advertising ID, or opt out of ad
+          personalisation, in your device settings. Learn more:{" "}
           <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.
         </p>
 
@@ -141,6 +143,7 @@ export default function ArrowEscapePrivacyPage() {
           and to raise a complaint. You can:
         </p>
         <ul>
+          <li>change your ad consent from the &ldquo;Privacy choices&rdquo; button in the app&rsquo;s Settings, where shown;</li>
           <li>reset your advertising ID or opt out of ad personalisation in your device settings;</li>
           <li>turn reminders off in the app&rsquo;s Settings or your device settings;</li>
           <li>delete your progress by clearing the app&rsquo;s data or by uninstalling it;</li>
