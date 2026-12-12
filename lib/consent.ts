@@ -7,7 +7,8 @@
 // and nothing is tracked.
 
 export const CONSENT_KEY = "neevhr_cookie_consent";
-export const CONSENT_VERSION = 1;
+// 2 (12 Dec 2026): consent now also covers Google Ads conversion measurement.
+export const CONSENT_VERSION = 2;
 
 export type ConsentChoice = "accepted" | "rejected";
 export type ConsentState = ConsentChoice | "unset";
@@ -78,7 +79,8 @@ export function onOpenConsentSettings(cb: () => void): () => void {
 }
 
 // Deletes the Google Analytics cookies (_ga, _ga_<ID>, and the older _gid /
-// _gat) on this host and on each parent domain GA may have used.
+// _gat) and the Google Ads measurement cookies (_gcl_*) on this host and on
+// each parent domain Google may have used.
 export function clearAnalyticsCookies() {
   if (typeof document === "undefined") return;
   let names: string[] = [];
@@ -86,7 +88,7 @@ export function clearAnalyticsCookies() {
     names = document.cookie
       .split(";")
       .map((c) => c.split("=")[0].trim())
-      .filter((n) => n === "_gid" || n.startsWith("_ga") || n.startsWith("_gat"));
+      .filter((n) => n === "_gid" || n.startsWith("_ga") || n.startsWith("_gat") || n.startsWith("_gcl_"));
   } catch {
     return;
   }

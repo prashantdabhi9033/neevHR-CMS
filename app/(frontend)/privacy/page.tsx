@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMeta({
 // Facts in this policy were checked against the product, the mobile app and the
 // hosting setup on 17 Oct 2026. Update `lastUpdated` whenever the substance changes,
 // and keep the sub-processor table in step with what is actually configured.
-const lastUpdated = "03 Dec 2026";
+const lastUpdated = "12 Dec 2026";
 
 // Legal entity and registered address confirmed by the owner on 17 Oct 2026.
 // OWNER TO CONFIRM: the named Grievance Officer (IT Rules 2011, rule 5(9)); until then a role-based contact.
@@ -422,14 +422,15 @@ export default function PrivacyPage() {
               head={["Name", "Type", "Purpose", "Duration"]}
               rows={[
                 ["_ga, _ga_*", "Analytics cookie (Website)", "Google Analytics: tells visits apart to produce usage statistics. Set only if you accept analytics in the cookie banner", "Up to 2 years"],
-                ["Cookie choice", "Local storage (Website)", "Remembers whether you accepted or rejected analytics cookies", "Until you clear it or change your choice"],
+                ["_gcl_au, _gcl_aw", "Advertising measurement cookie (Website)", "Google Ads: records that you arrived from a NeevHR ad, to see which ads lead to demo requests. Set only if you accept in the cookie banner; not used to show you ads", "90 days"],
+                ["Cookie choice", "Local storage (Website)", "Remembers whether you accepted or rejected analytics and ad measurement cookies", "Until you clear it or change your choice"],
                 ["Pop-up preference", "Local storage (Website)", "Remembers that you closed the demo pop-up", "Until it expires or you clear it"],
                 ["Sign-in session", "Essential (Platform)", "Keeps you securely signed in", "The session, as set by your employer"],
               ]}
             />
             <p>
-              We do not use advertising or cross-site tracking cookies. Analytics cookies are set only after you accept
-              them in the cookie banner, and you can change that choice at any time from &ldquo;Cookie settings&rdquo; in
+              We do not use retargeting, ad personalisation or cross-site tracking cookies. Analytics and Google Ads
+              measurement cookies are set only after you accept them in the cookie banner, and you can change that choice at any time from &ldquo;Cookie settings&rdquo; in
               the footer. You can also block or delete cookies in your browser settings, or opt out of Google Analytics with Google&apos;s browser add-on. Blocking essential cookies will stop
               you from signing in to the Platform. Our{" "}
               <Link href="/cookies" className="font-medium text-brand hover:underline">

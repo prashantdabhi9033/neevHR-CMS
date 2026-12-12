@@ -15,13 +15,13 @@ export const metadata: Metadata = pageMeta({
   path: "/cookies",
 });
 
-// Checked against the code on 03 Dec 2026: GA4 behind the consent banner
+// Checked against the code on 12 Dec 2026: GA4 and Google Ads conversion measurement behind the consent banner
 // (components/site/Analytics.tsx, AnalyticsGate.tsx, CookieConsent.tsx,
 // lib/consent.ts), the lead pop-up storage keys (components/site/LeadPopup.tsx)
 // and the Payload admin session cookie. Keep this table in step with what the
 // site sets. If what analytics collects changes, raise CONSENT_VERSION in
 // lib/consent.ts so every visitor is asked again.
-const lastUpdated = "03 Dec 2026";
+const lastUpdated = "12 Dec 2026";
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -90,25 +90,26 @@ export default function CookiesPage() {
               rows={[
                 ["_ga", "Analytics cookie (Google Analytics 4)", "Tells visits apart so we can count pages viewed and see which content helps. IP addresses are anonymised.", "2 years"],
                 ["_ga_<ID>", "Analytics cookie (Google Analytics 4)", "Keeps the state of the current visit for the same statistics", "2 years"],
-                ["neevhr_cookie_consent", "Local storage", "Remembers whether you accepted or rejected analytics cookies, the date of that choice and the policy version you saw", "Until you clear site data or change your choice"],
+                ["_gcl_au, _gcl_aw", "Advertising measurement cookie (Google Ads)", "Records that you arrived from a NeevHR ad, so we can see which ads lead to demo requests. Not used to show you ads.", "90 days"],
+                ["neevhr_cookie_consent", "Local storage", "Remembers whether you accepted or rejected analytics and ad measurement cookies, the date of that choice and the policy version you saw", "Until you clear site data or change your choice"],
                 ["neevhr_lead_popup", "Local storage", "Remembers that you closed or answered the demo pop-up, so it does not reappear", "3 days after closing, 180 days after submitting"],
                 ["neevhr_pages, neevhr_popup_shown, neevhr_popup_variant", "Session storage", "Counts pages in this visit and records whether the pop-up was shown, and which version", "Until you close the tab"],
                 ["payload-token", "Essential cookie (site admin only)", "Keeps NeevHR staff signed in to the content admin at /admin. Not set for visitors.", "The admin session"],
               ]}
             />
             <p>
-              We do not use advertising, retargeting or cross-site tracking cookies, and we do not sell data collected
-              through cookies. Google processes analytics data for us as a processor; see Google&apos;s own privacy policy
-              for its practices.
+              We use the Google Ads cookies above only to measure which of our ads lead to demo requests. We do not use
+              retargeting, ad personalisation or cross-site tracking cookies, and we do not sell data collected through
+              cookies. Google processes this data for us; see Google&apos;s own privacy policy for its practices.
             </p>
           </Section>
 
           <Section id="consent" title="3. Your choice and withdrawing consent">
             <p>
               The storage needed for the Website to work as you would expect (your cookie choice, the pop-up memory and
-              the admin session) does not require consent. Analytics cookies are optional and are set only if you agree.
-              On your first visit a banner asks you to accept or reject analytics; rejecting is as easy as accepting,
-              and until you choose, Google Analytics is not loaded and no analytics cookie is set.
+              the admin session) does not require consent. Analytics and ad measurement cookies are optional and are set
+              only if you agree. On your first visit a banner asks you to accept or reject them; rejecting is as easy as
+              accepting, and until you choose, Google Analytics is not loaded and no analytics or advertising cookie is set.
             </p>
             <p>You can change your choice at any time:</p>
             <ul className="list-disc space-y-1 pl-5">
@@ -116,7 +117,7 @@ export default function CookiesPage() {
                 use{" "}
                 <CookieSettingsButton className={`${linkCls} cursor-pointer`} /> here or in the footer of any page to
                 re-open the banner; if you withdraw consent, we stop sending analytics and remove the Google Analytics
-                cookies we can;
+                and Google Ads cookies we can;
               </li>
               <li>block or delete cookies for this site in your browser settings; or</li>
               <li>write to us, and we will help you.</li>

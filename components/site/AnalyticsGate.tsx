@@ -21,6 +21,9 @@ const serverSnapshot = (): ConsentState => "unset";
 // no script tag, no gtag and no request to Google. If consent is withdrawn
 // after GA has loaded, GA is told consent is denied, disabled for this ID,
 // and its cookies are removed.
+// Accept also covers Google Ads conversion measurement (owner, 12 Dec 2026): ad_storage and ad_user_data
+// are granted so a demo request can be credited to the ad that brought the visitor. Ad personalisation
+// (remarketing) stays denied.
 export function AnalyticsGate({ id }: { id: string }) {
   const consent = useSyncExternalStore(subscribeConsent, currentConsent, serverSnapshot);
   const accepted = consent === "accepted";
@@ -30,14 +33,14 @@ export function AnalyticsGate({ id }: { id: string }) {
     if (accepted) {
       w[`ga-disable-${id}`] = false;
       if (typeof w.gtag === "function") {
-        w.gtag("consent", "update", { analytics_storage: "granted" });
+        w.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "denied" });
       }
       return;
     }
     if (consent === "rejected") {
       w[`ga-disable-${id}`] = true;
       if (typeof w.gtag === "function") {
-        w.gtag("consent", "update", { analytics_storage: "denied" });
+        w.gtag("consent", "update", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
       }
       clearAnalyticsCookies();
     }
@@ -52,7 +55,7 @@ export function AnalyticsGate({ id }: { id: string }) {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           window.gtag = gtag;
-          gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+          gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied' });
           gtag('js', new Date());
           gtag('config', '${id}', {
             send_page_view: false,
