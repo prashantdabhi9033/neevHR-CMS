@@ -7,6 +7,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { Faq } from "@/components/site/Faq";
 import { JsonLd } from "@/components/site/JsonLd";
+import { PriceAppNote } from "@/components/site/PriceAppNote";
 import { Reveal } from "@/components/site/Reveal";
 import { TaxonomyGrid, OneRecordSection, WhatIsHrmsSection } from "@/components/home/HrmsSections";
 import { AttendanceVisual } from "@/components/product/AttendanceVisual";
@@ -308,6 +309,7 @@ export default function HrmsPage() {
                 See pricing
               </Button>
             </div>
+            <PriceAppNote className="mt-5" />
           </div>
           <div className="animate-fade-up">
             <AttendanceVisual />

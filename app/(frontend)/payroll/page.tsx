@@ -6,6 +6,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { Faq } from "@/components/site/Faq";
 import { JsonLd } from "@/components/site/JsonLd";
+import { PriceAppNote } from "@/components/site/PriceAppNote";
 import { Reveal } from "@/components/site/Reveal";
 import { PayrollVisual } from "@/components/product/PayrollVisual";
 import { PayrollRunFlow } from "@/components/animated/PayrollRunFlow";
@@ -140,6 +141,7 @@ export default function PayrollPage() {
                 India statutory guide
               </Button>
             </div>
+            <PriceAppNote className="mt-5" />
           </div>
           <div className="animate-fade-up mx-auto mt-10 max-w-[1080px] lg:mt-12">
             <PayrollVisual />
