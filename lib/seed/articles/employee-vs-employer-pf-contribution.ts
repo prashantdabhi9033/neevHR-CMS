@@ -140,6 +140,8 @@ Interest on an employee's own contributions above a yearly threshold is taxable.
 
 ## FAQs
 
+**Does the employer contribute more than the employee towards the PF account?** No. Both contribute 12% of PF wages, but the employee's 12% goes wholly into the EPF account, while 8.33% of the employer's share (on wages up to the ceiling) goes to the pension scheme (EPS) and only the balance reaches EPF. So the employer puts less into the PF account itself. Counting EDLI and administrative charges of 0.5% each, the employer's total cost is slightly higher than the employee's 12%, but those charges are not credited to the employee's account.
+
 **Does the employee get the employer's full 12%?** Not in the PF account. For an EPS member, 8.33% of wages up to the ceiling funds the pension, and only the balance goes into EPF. Both are the employee's benefit, but only the EPF part appears in the passbook balance.
 
 **Is the employer required to match VPF?** No. VPF is employee-only, and the employer's contribution stays at 12% of PF wages under its policy.

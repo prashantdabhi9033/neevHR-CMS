@@ -27,7 +27,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const hasFormula = [g.definition, ...(g.howItWorks ?? [])].some((t) => /[=×÷]/.test(t));
   const long = g.full ? `What is ${g.term} (${g.full})? Meaning & Example` : "";
   const short = `What is ${g.term}? Meaning${hasFormula ? ", Formula" : ""} & Example`;
-  const title = [long, short, `What is ${g.term}? Meaning & Example`].find((t) => t && t.length <= 51) ?? `${g.term}: meaning and example`;
+  // Search Console, Dec 2026: people search the short form ("f&f meaning"), so a long term with a short form
+  // leads with the short form when the expanded-name title does not fit.
+  const abbr = g.full && g.full.length <= 6 ? `What is ${g.full} (${g.term})? Meaning` : "";
+  const title = [long, abbr, short, `What is ${g.term}? Meaning & Example`].find((t) => t && t.length <= 51) ?? `${g.term}: meaning and example`;
   return pageMeta({
     title,
     description: g.short,

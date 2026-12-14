@@ -10,6 +10,7 @@ import { Container } from "@/components/ui/Container";
 import { BlogCover } from "@/components/blog/BlogCover";
 import { renderArticle, readMins, categoryOf } from "@/lib/blog";
 import { glossaryTermsIn } from "@/lib/glossary";
+import { faqJsonLd } from "@/lib/blog-faq";
 import { site } from "@/lib/site";
 import { pageMeta, OG_IMAGE, ogCard } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
@@ -205,12 +206,17 @@ export default async function PostPage({ params }: Params) {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     inLanguage: "en-IN",
   };
+  // The post's own FAQ section as FAQPage data (Search Console review, Dec 2026).
+  const faqLd = faqJsonLd(post.bodyMarkdown, url);
   return (
     <article className="py-14 lg:py-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      {faqLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      )}
       <TrackView event="blog_read" params={{ slug }} />
       <Container className="max-w-3xl">
         <Breadcrumbs
