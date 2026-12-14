@@ -22,7 +22,7 @@ export type SeedPost = {
 export const seedPosts: SeedPost[] = [
   {
     slug: "epf-explained-contribution-uan-withdrawal",
-    title: "EPF and UAN explained: contributions, KYC and withdrawal",
+    title: "EPF and UAN explained: contributions, UAN, KYC and withdrawal",
     excerpt:
       "EPF and UAN for employers: coverage, the 12% split and EPS on the ₹25,000 ceiling, UAN generation and KYC, transfers, interest and tax on withdrawal.",
     category: "payroll",
@@ -204,7 +204,7 @@ A payroll system that computes PF at source with the correct EPS and EPF split, 
   },
   {
     slug: "esi-explained-eligibility-benefits-contribution",
-    title: "ESI explained: eligibility, benefits and contribution",
+    title: "ESI explained: eligibility, benefits, contribution and the mid-year trap",
     excerpt:
       "Who ESI covers, the ₹21,000 wage limit, the 0.75% and 3.25% rates, the benefits your team receives, and the contribution-period rule that catches everyone out.",
     category: "compliance",
@@ -351,7 +351,7 @@ A payroll system with state-wise PT logic removes the guesswork entirely. NeevHR
   },
   {
     slug: "gratuity-in-india-eligibility-formula-tax",
-    title: "Gratuity in India: eligibility, formula, tax and examples",
+    title: "Gratuity in India: eligibility, formula, tax and worked examples",
     excerpt:
       "Gratuity under the Code on Social Security, 2020: who must pay, five years or one year for fixed-term staff, the 15/26 formula, the ₹20 lakh cap and tax.",
     category: "payroll",
@@ -917,7 +917,7 @@ NeevHR models every leave type with its own accrual, carry-forward and encashmen
   },
   {
     slug: "maternity-benefit-act-for-employers",
-    title: "Maternity benefit under the Labour Codes: employer guide",
+    title: "Maternity benefit under the Labour Codes: a guide for employers",
     excerpt:
       "Maternity benefit under the Code on Social Security, 2020: 26 and 12 weeks, the 80-day rule, adoption and surrogacy, ESI, creche and work from home.",
     category: "compliance",

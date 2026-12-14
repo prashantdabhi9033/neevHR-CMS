@@ -2,7 +2,7 @@ import type { SeedPost } from "../posts";
 
 const post: SeedPost = {
   slug: "reduce-offer-dropouts",
-  title: "Offer dropouts in India: why candidates don't join",
+  title: "Offer dropouts in India: why candidates don't join and the fix",
   excerpt:
     "Why offer dropouts happen in India and how to reduce them: offer acceptance and joining ratios, root causes, notice buyouts, counter-offers and pre-boarding.",
   category: "recruitment",
