@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMeta({
   title: "HRMS Pricing India: Core, Growth, Enterprise | NeevHR",
   absoluteTitle: true,
   description:
-    "HRMS and payroll software pricing in INR: Core ₹1 per employee per day, first 10 employees free; Growth and Enterprise quoted. Compare Core, Growth and Enterprise feature by feature, and see how AI credits work.",
+    "HRMS and payroll software pricing in INR: Core ₹30 per employee per month, first 10 employees free; Growth and Enterprise quoted. Compare Core, Growth and Enterprise feature by feature, and see how AI credits work.",
   path: "/pricing",
   image: ogCard("pricing"),
 });
@@ -58,7 +58,7 @@ export default function PricingPage() {
             One platform, three editions, priced for your headcount
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-body sm:text-base">
-            Every edition carries India statutory payroll. Core is ₹1 per employee per day, and your first 10 employees are
+            Every edition carries India statutory payroll. Core is ₹30 per employee per month, and your first 10 employees are
             free. Growth and Enterprise are quoted for your needs. Compare all {featureCount} features below.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-2">

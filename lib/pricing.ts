@@ -23,8 +23,8 @@ export type Edition = {
   bestFor: string;
   plus?: string;
   recommended?: boolean;
-  /** Owner pricing, 25 Nov 2026: rupees per employee per day. Absent = quoted (Growth from 26 Nov 2026, Enterprise). */
-  pricePerDay?: number;
+  /** Owner pricing, 24 Dec 2026: rupees per employee per month (was Rs 1 per day). Absent = quoted (Growth from 26 Nov 2026, Enterprise). */
+  pricePerMonth?: number;
   /** The line under "Custom pricing" when there is no published price. */
   quoteNote?: string;
   /** The few lines a buyer compares first. They add nothing beyond the feature rows below. */
@@ -36,7 +36,7 @@ export const editions: Edition[] = [
     key: "core",
     name: "Core",
     tagline: "Get the foundation live",
-    pricePerDay: 1,
+    pricePerMonth: 30,
     bestFor: "Companies moving HR, attendance and payroll off spreadsheets onto one compliant system.",
     highlights: [
       "Employee records, onboarding, exit and full and final settlement",
@@ -465,7 +465,7 @@ export const pricingFaqs: FaqItem[] = [
   },
   {
     q: "How much does NeevHR cost?",
-    a: "Core is ₹1 per employee per day, and your first 10 employees are free. Growth is quoted on your headcount and entities, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
+    a: "Core is ₹30 per employee per month, and your first 10 employees are free. Growth is quoted on your headcount and entities, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
   },
   {
     q: "What does \"first 10 employees free\" mean?",

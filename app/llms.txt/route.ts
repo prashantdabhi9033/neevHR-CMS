@@ -54,7 +54,7 @@ export function GET() {
     "- Process Studio: no-code HR flows from templates, with notices, time limits, rules and letters (Enterprise edition)",
     "- Data migration: opening-balance files with row-level checks and undo; parallel payroll run with mapping, tolerance, reasons and sign-off",
     `- Implementation: ${site.implementation}`,
-    "- Pricing: Core ₹1 per employee per day, first 10 employees free; Growth quoted on headcount and entities; Enterprise priced on scope (entities, integrations, support); AI on prepaid credits",
+    "- Pricing: Core ₹30 per employee per month, first 10 employees free; Growth quoted on headcount and entities; Enterprise priced on scope (entities, integrations, support); AI on prepaid credits",
     "",
     "## Limits and items not built (stated for accuracy)",
     "- Mobile app: Android app live on Google Play (https://play.google.com/store/apps/details?id=com.neevhr.app); iPhone app built and not yet in the App Store; employees can also use web self-service, including in a phone browser",

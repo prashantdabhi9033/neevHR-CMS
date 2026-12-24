@@ -129,7 +129,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "How does NeevHR pricing work?",
-    a: "Core is ₹1 per employee per day, and a company with 10 or fewer employees pays nothing for Core. Growth and Enterprise are quoted for your team. All editions are priced in INR; see the pricing page for what each includes.",
+    a: "Core is ₹30 per employee per month, and a company with 10 or fewer employees pays nothing for Core. Growth and Enterprise are quoted for your team. All editions are priced in INR; see the pricing page for what each includes.",
   },
   aiFaq,
 ];

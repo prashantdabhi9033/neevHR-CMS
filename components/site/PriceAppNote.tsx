@@ -10,7 +10,7 @@ export function PriceAppNote({ className = "" }: { className?: string }) {
   return (
     <p className={`text-sm text-body ${className}`}>
       <Link href="/pricing" className="font-medium text-ink hover:text-brand">
-        Core edition ₹{core?.pricePerDay} per employee per day
+        Core edition ₹{core?.pricePerMonth} per employee per month
       </Link>
       <span aria-hidden="true"> · </span>
       First {FREE_EMPLOYEES} employees free
