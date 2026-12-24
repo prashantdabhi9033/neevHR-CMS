@@ -708,7 +708,7 @@ export const guides: Guide[] = [
         id: "neevhr",
         title: "Where NeevHR fits",
         body: [
-          "NeevHR runs for companies from 10 to 5,000+ employees, and a company with 10 or fewer employees pays nothing for Core. If you expect to grow, operate in several states, or need attendance and approvals alongside payroll, NeevHR is worth evaluating.",
+          "NeevHR runs for companies from 10 to 5,000+ employees. If you expect to grow, operate in several states, or need attendance and approvals alongside payroll, NeevHR is worth evaluating.",
         ],
       },
     ],

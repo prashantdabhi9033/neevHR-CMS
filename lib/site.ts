@@ -129,7 +129,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "How does NeevHR pricing work?",
-    a: "Core is ₹30 per employee per month, and a company with 10 or fewer employees pays nothing for Core. Growth and Enterprise are quoted for your team. All editions are priced in INR; see the pricing page for what each includes.",
+    a: "Core is ₹30 per employee per month. Growth and Enterprise are quoted for your team. All editions are priced in INR; see the pricing page for what each includes.",
   },
   aiFaq,
 ];
@@ -147,7 +147,7 @@ export const faqGroups: { group: string; items: FaqItem[] }[] = [
       faqs[2],
       {
         q: "Is NeevHR suitable for small and medium businesses?",
-        a: "Yes. NeevHR runs for companies from 10 to 5,000+ employees, and a company with 10 or fewer employees pays nothing for Core. The guide for small businesses on this site explains what to check first.",
+        a: "Yes. NeevHR runs for companies from 10 to 5,000+ employees. The guide for small businesses on this site explains what to check first.",
       },
       {
         q: "Is NeevHR the best HRMS software in India?",

@@ -83,9 +83,6 @@ export const editions: Edition[] = [
   },
 ];
 
-/** Owner pricing, 25 Nov 2026: a company's first 10 employees are free (shown with the published Core price). */
-export const FREE_EMPLOYEES = 10;
-
 export const editionName = (k: EditionKey) => editions.find((e) => e.key === k)!.name;
 
 export function isEditionKey(v: unknown): v is EditionKey {
@@ -453,7 +450,7 @@ export const quoteFactors = [
   { t: "Implementation", b: "Implementation scope and any fee are set out in the quote, based on entities, data migration and integrations." },
   { t: "Integrations", b: "Standard integrations (biometric ADMS, CSV import and export, API keys, webhooks) are part of the platform. Custom integration work is quoted separately." },
   { t: "Support", b: "The support model during implementation and after go-live is described in your quote." },
-  { t: "Company size", b: "There is no minimum headcount: NeevHR runs for companies from 10 to 5,000+ employees, and a company with 10 or fewer employees pays nothing for Core. Tell us your headcount and we will suggest an edition." },
+  { t: "Company size", b: "There is no minimum headcount: NeevHR runs for companies from 10 to 5,000+ employees. Tell us your headcount and we will suggest an edition." },
   { t: "Changing edition", b: "Start on the edition you need today and move up as you grow. Your data and configuration stay as they are." },
   { t: "Trial", b: "We run a guided demo on a structure close to yours. A trial or pilot can be discussed for your case." },
 ];
@@ -465,11 +462,7 @@ export const pricingFaqs: FaqItem[] = [
   },
   {
     q: "How much does NeevHR cost?",
-    a: "Core is ₹30 per employee per month, and your first 10 employees are free. Growth is quoted on your headcount and entities, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
-  },
-  {
-    q: "What does \"first 10 employees free\" mean?",
-    a: "On Core you pay only for employees beyond the first 10. A company with 10 or fewer employees pays nothing for Core.",
+    a: "Core is ₹30 per employee per month. Growth is quoted on your headcount and entities, and Enterprise on your scope (entities, integrations and support). AI runs on prepaid credits, separate from the edition.",
   },
   {
     q: "Is payroll included in every edition?",

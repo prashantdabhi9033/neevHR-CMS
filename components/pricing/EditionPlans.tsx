@@ -5,7 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { track } from "@/lib/track";
-import { FREE_EMPLOYEES, editions, featureGroups, type Cell, type Feature } from "@/lib/pricing";
+import { editions, featureGroups, type Cell, type Feature } from "@/lib/pricing";
 
 // Edition cards: the promise and the highlights first, so the three can be read side by side. The full list of what an
 // edition adds sits under one collapsible heading per module, and each feature opens in place to its description.
@@ -136,10 +136,7 @@ export function EditionPlans() {
                       <span className="text-4xl font-bold tracking-tight text-ink">₹{e.pricePerMonth}</span>
                       <span className="text-sm font-medium text-body">per employee per month</span>
                     </p>
-                    <p className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-accent-tint px-2.5 py-1 text-xs font-semibold text-accent-dark">
-                      <Icon name="check" className="h-3 w-3" strokeWidth={3} />
-                      First {FREE_EMPLOYEES} employees free
-                    </p>
+                    <p className="mt-1 text-xs font-medium text-muted">Priced in INR</p>
                   </>
                 ) : (
                   <>

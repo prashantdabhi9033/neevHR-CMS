@@ -28,7 +28,7 @@ const facts: [string, string][] = [
   ["Market", "India only: INR, the Indian financial year and Indian statutory law"],
   ["Built for", "Growing Indian companies, from 10 to 5,000+ employees"],
   ["Hosting", "India (Mumbai)"],
-  ["Pricing", "Core at ₹30 per employee per month, first 10 employees free; Growth and Enterprise quoted"],
+  ["Pricing", "Core at ₹30 per employee per month; Growth and Enterprise quoted"],
   ["Languages", "English, with Hindi in employee self-service, notifications and the mobile app"],
   ["Contact", `${site.email}, ${site.phone}`],
 ];

@@ -12,7 +12,7 @@ function cards(): Record<string, Card> {
     pricing: {
       eyebrow: "Pricing",
       title: "Core, Growth and Enterprise editions",
-      sub: "Priced in INR, with India statutory payroll in every edition. The first 10 employees are free on Core.",
+      sub: "Priced in INR, with India statutory payroll in every edition.",
     },
     tools: {
       eyebrow: "Free HR and payroll calculators",
