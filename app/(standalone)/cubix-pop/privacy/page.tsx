@@ -28,7 +28,7 @@ export default function CubixPopPrivacyPage() {
       <style>{css}</style>
       <main>
         <h1>Cubix Pop: Privacy Policy</h1>
-        <p><em>Last updated: 10 Dec 2026</em></p>
+        <p><em>Last updated: 25 Dec 2026</em></p>
 
         <p>
           This policy explains how the mobile game <strong>Cubix Pop: Block Puzzle</strong> (&ldquo;the app&rdquo;,
@@ -70,10 +70,14 @@ export default function CubixPopPrivacyPage() {
           Google may collect and process:
         </p>
         <ul>
-          <li>your device&rsquo;s advertising ID and other device identifiers</li>
+          <li>device identifiers (in versions before 1.0.1, this can include your device&rsquo;s advertising ID)</li>
           <li>approximate location derived from your IP address</li>
           <li>information about ad interactions, app activity, and device and diagnostic data</li>
         </ul>
+        <p>
+          Because children may play, from version 1.0.1 the app marks every ad request as child-directed and asks only for
+          ads rated &ldquo;G&rdquo; (suitable for general audiences). Ads requested this way are not personalised.
+        </p>
         <p>
           In regions where consent is required (such as the EEA, the UK and Switzerland), the app asks for your consent
           before personalised ads are shown, and a &ldquo;Privacy choices&rdquo; button appears in the app&rsquo;s
@@ -104,8 +108,14 @@ export default function CubixPopPrivacyPage() {
 
         <h2>Children</h2>
         <p>
-          The app is not directed at children under 13, and we do not knowingly collect personal information from them.
-          If you believe a child has used the app and data about them was collected, contact us and we will help.
+          The app is a puzzle game for a general audience, which includes children aged 9 and over. It does not ask
+          anyone for a name, email address, age or other contact details, and it has no accounts, chat or purchases. The
+          only data sent from the device is what Google AdMob needs to show ads, as described above, and from version
+          1.0.1 those ads are child-directed, not personalised and limited to a &ldquo;G&rdquo; rating.
+        </p>
+        <p>
+          If you are a parent or guardian and have a question, or want us to help with data about your child, email us at{" "}
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
         </p>
 
         <h2>Your rights and choices</h2>
