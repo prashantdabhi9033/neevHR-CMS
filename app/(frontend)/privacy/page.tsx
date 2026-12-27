@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMeta({
 // Facts in this policy were checked against the product, the mobile app and the
 // hosting setup on 17 Oct 2026. Update `lastUpdated` whenever the substance changes,
 // and keep the sub-processor table in step with what is actually configured.
-const lastUpdated = "12 Dec 2026";
+const lastUpdated = "27 Dec 2026";
 
 // Legal entity and registered address confirmed by the owner on 17 Oct 2026.
 // OWNER TO CONFIRM: the named Grievance Officer (IT Rules 2011, rule 5(9)); until then a role-based contact.
@@ -170,6 +170,11 @@ export default function PrivacyPage() {
                 [
                   "Name, work email, company, phone, role, company size, current HR system, requirement, preferred demo date and your message",
                   "You, through the demo or contact form",
+                  "To respond to your enquiry, arrange a demo and follow up about NeevHR",
+                ],
+                [
+                  "Name, work email, phone, company, company size, current payroll method and planned start",
+                  "You, through a NeevHR form on Facebook or Instagram (Meta passes your answers to us)",
                   "To respond to your enquiry, arrange a demo and follow up about NeevHR",
                 ],
                 [
