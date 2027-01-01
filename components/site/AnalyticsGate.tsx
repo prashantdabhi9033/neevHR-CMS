@@ -59,7 +59,8 @@ export function AnalyticsGate({ id }: { id: string }) {
           gtag('js', new Date());
           gtag('config', '${id}', {
             send_page_view: false,
-            anonymize_ip: true
+            anonymize_ip: true,
+            ...(window.__neevAnonId ? { client_id: window.__neevAnonId } : {})
           });
           var q = window.__neevGaQueue || [];
           window.__neevGaQueue = [];

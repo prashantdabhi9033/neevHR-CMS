@@ -72,8 +72,9 @@ export default function DpdpPage() {
           <Section title="2. What we collect on this website">
             <p>
               Only the contact details you choose to share in the demo or contact form, and, if you accept analytics
-              cookies, usage statistics from Google Analytics. Analytics stays off until you accept it, and you can
-              change that choice from &ldquo;Cookie settings&rdquo; in the footer. We do not send your name, email or
+              cookies, usage statistics from Google Analytics. Until you choose, we only count page visits, without
+              cookies and without passing on your IP address, and if you reject we do not count them. You can change
+              that choice from &ldquo;Cookie settings&rdquo; in the footer. We do not send your name, email or
               phone number to analytics.
             </p>
           </Section>

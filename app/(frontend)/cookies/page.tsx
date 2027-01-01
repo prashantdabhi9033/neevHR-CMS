@@ -15,13 +15,14 @@ export const metadata: Metadata = pageMeta({
   path: "/cookies",
 });
 
-// Checked against the code on 12 Dec 2026: GA4 and Google Ads conversion measurement behind the consent banner
+// Checked against the code on 01 Jan 2027: the cookie-free page count before a choice
+// (components/site/AnonymousVisits.tsx, app/api/visit/route.ts), GA4 and Google Ads conversion measurement behind the consent banner
 // (components/site/Analytics.tsx, AnalyticsGate.tsx, CookieConsent.tsx,
 // lib/consent.ts), the lead pop-up storage keys (components/site/LeadPopup.tsx)
 // and the Payload admin session cookie. Keep this table in step with what the
 // site sets. If what analytics collects changes, raise CONSENT_VERSION in
 // lib/consent.ts so every visitor is asked again.
-const lastUpdated = "12 Dec 2026";
+const lastUpdated = "01 Jan 2027";
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -109,7 +110,14 @@ export default function CookiesPage() {
               The storage needed for the Website to work as you would expect (your cookie choice, the pop-up memory and
               the admin session) does not require consent. Analytics and ad measurement cookies are optional and are set
               only if you agree. On your first visit a banner asks you to accept or reject them; rejecting is as easy as
-              accepting, and until you choose, Google Analytics is not loaded and no analytics or advertising cookie is set.
+              accepting, and until you choose, Google Analytics is not loaded in your browser and no analytics or
+              advertising cookie is set.
+            </p>
+            <p>
+              Until you choose, we count page visits without cookies. Our server tells Google Analytics that a page was
+              opened, with the page address, its title, the website you came from and a random number. The number is kept
+              only in the open page, not saved on your device, and is gone when you reload or close it. We do not pass
+              on your IP address or browser details. If you reject, this count stops as well.
             </p>
             <p>You can change your choice at any time:</p>
             <ul className="list-disc space-y-1 pl-5">

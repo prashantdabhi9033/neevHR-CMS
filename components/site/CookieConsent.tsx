@@ -80,8 +80,9 @@ export function CookieConsent() {
         Cookies on this website
       </h2>
       <p id={descId} className="mt-1.5 text-sm leading-relaxed text-body">
-        With your consent, we use Google Analytics cookies to count visits and see which pages help, and Google Ads
-        cookies to see which of our ads lead to demo requests. No ad personalisation. Read our{" "}
+        With your consent, we use Google Analytics cookies to see which pages help, and Google Ads cookies to see which
+        of our ads lead to demo requests. No ad personalisation. Until you choose, we only count page visits
+        anonymously, without cookies; Reject stops that too. Read our{" "}
         <Link href="/cookies" className="font-medium text-brand underline underline-offset-2">
           Cookie Policy
         </Link>

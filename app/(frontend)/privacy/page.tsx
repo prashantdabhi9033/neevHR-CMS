@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMeta({
 // Facts in this policy were checked against the product, the mobile app and the
 // hosting setup on 17 Oct 2026. Update `lastUpdated` whenever the substance changes,
 // and keep the sub-processor table in step with what is actually configured.
-const lastUpdated = "27 Dec 2026";
+const lastUpdated = "01 Jan 2027";
 
 // Legal entity and registered address confirmed by the owner on 17 Oct 2026.
 // OWNER TO CONFIRM: the named Grievance Officer (IT Rules 2011, rule 5(9)); until then a role-based contact.
@@ -179,8 +179,13 @@ export default function PrivacyPage() {
                 ],
                 [
                   "Pages visited, referring page, approximate location, device and browser type",
-                  "Google Analytics, with IP anonymisation switched on",
+                  "Google Analytics, with IP anonymisation switched on, if you accept cookies",
                   "To understand how the Website is used and improve it",
+                ],
+                [
+                  "Pages opened, the website you came from and a random number that is not saved on your device",
+                  "Our server, without cookies, until you choose in the cookie banner. Not collected if you reject",
+                  "To count visits to the Website",
                 ],
                 [
                   "A note in your browser that you closed our pop-up",
@@ -435,7 +440,9 @@ export default function PrivacyPage() {
             />
             <p>
               We do not use retargeting, ad personalisation or cross-site tracking cookies. Analytics and Google Ads
-              measurement cookies are set only after you accept them in the cookie banner, and you can change that choice at any time from &ldquo;Cookie settings&rdquo; in
+              measurement cookies are set only after you accept them in the cookie banner. Until you choose, our server
+              counts page visits in Google Analytics without cookies and without passing on your IP address; if you
+              reject, it does not. You can change that choice at any time from &ldquo;Cookie settings&rdquo; in
               the footer. You can also block or delete cookies in your browser settings, or opt out of Google Analytics with Google&apos;s browser add-on. Blocking essential cookies will stop
               you from signing in to the Platform. Our{" "}
               <Link href="/cookies" className="font-medium text-brand hover:underline">
